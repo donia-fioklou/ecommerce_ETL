@@ -1,0 +1,4 @@
+,lignes_lues,lignes_rejetees,lignes_chargees,taux_rejet_%
+clients,10,2,8,20.0
+commandes,10,5,5,50.0
+produits,10,4,6,40.0

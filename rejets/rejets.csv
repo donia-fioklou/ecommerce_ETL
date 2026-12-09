@@ -1,0 +1,12 @@
+source,id,motif_rejet
+clients,C005,doublon e-mail
+clients,C008,doublon e-mail
+commandes,O003,montant manquant ou illisible
+commandes,O004,montant negatif
+commandes,O005,montant manquant ou illisible
+commandes,O006,client inexistant
+commandes,O009,doublon order_id
+produits,P004,prix manquant ou illisible
+produits,P006,prix negatif
+produits,P007,prix manquant ou illisible
+produits,P002,doublon product_id

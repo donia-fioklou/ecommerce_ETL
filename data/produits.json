@@ -1,0 +1,12 @@
+[
+  {"product_id": "P001", "name": "T-shirt coton", "category": "vetements", "price": 19.90},
+  {"product_id": "P002", "name": "Sneakers", "category": "chaussures", "price": 59.00},
+  {"product_id": "P003", "name": "Sac a dos", "category": "accessoires", "price": 89.50},
+  {"product_id": "P004", "name": "Casquette", "category": "accessoires", "price": null},
+  {"product_id": "P005", "name": "Montre connectee", "category": "high-tech", "price": "129.90"},
+  {"product_id": "P006", "name": "Echarpe", "category": "vetements", "price": -12.00},
+  {"product_id": "P007", "name": "Lunettes de soleil", "category": "accessoires", "price": "n/a"},
+  {"product_id": "P008", "name": "Bonnet", "category": "vetements", "price": 14.50},
+  {"product_id": "P002", "name": "Sneakers", "category": "chaussures", "price": 59.00},
+  {"product_id": "P010", "name": "Ceinture cuir", "category": "accessoires", "price": 0}
+]
