@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: raw_ecommerce
+    schema: raw
+    tables:
+      - name: stores
+      - name: customers
+      - name: products_a
+      - name: products_b
+      - name: products_c
+      - name: stock
+      - name: orders
+      - name: returns

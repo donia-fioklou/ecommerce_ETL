@@ -1,0 +1,516 @@
+code_barres;libelle;marque;categorie;couleur;taille;prix;remise;taux_remise
+37600ABC89800;Casquette Arca gris;Kaori;accessoires;gris;TU;14,50;non;
+3760170971599;Pantalon tailleur Prism beige;Nordal;vêtements;beige;38;94.90;non;
+3760246804943;Bonnet Orion gris;Vestia;accessoires;gris;TU;27.99;non;
+3760169910981;Derbies Echo vert olive;Kaori;chaussures;olive;42;50,00;non;
+3760992310743;Sandales Lumen rouge;Kaori;chaussures;rouge;41;111.00;non;
+3760694154775;Robe midi Coda gris;Kaori;Vêtements;gris;42;98,50;non;
+3760570094492;Portefeuille Reef camel;Montclair;accessoires;camel;;55,90;non;
+3760924581661;Montre Haze noir;Montclair;accessoires;noir;TU;12,90;oui;25%
+3760615965749;Lunettes de soleil Zenith beige;Brisa;accessoires;beige;TU;46,50;non;
+3760917257870;Montre Dune gris;Vestia;accessoires;gris;TU;21,99;non;
+3760122195882;Short Reef vert olive;Kaori;vêtements;olive;48;70,99;non;
+3760331093580;Bottines Pulse beige;Montclair;Chaussures;beige;36;136.99;non;
+3760686950729;Mocassins Gala noir;Brisa;chaussures;noir;42;0,00;oui;10 %
+3760792887247;Pantalon cargo Reef rouge;Brisa;vêtements;rouge;46;59,00;non;
+3760212191817;Casquette Fjord rouge;Kaori;accessoires;rouge;TU;53,99;non;
+3760540401305;Sneakers Coda blanc;Nordal;chaussures;blanc;;119,99;non;
+3760777811250;Jean slim Jade vert olive;Vestia;vêtements;olive;48;33,00;non;
+3760814148851;Casquette Onyx noir;Nordal;accessoires;noir;;36,99;non;
+3760515528761;Chaussettes Cobalt noir;Brisa;accessoires;noir;;16,90;oui;30%
+3760487335336;Bermuda Zephyr bleu marine;Brisa;vêtements;marine;48;97,99;non;
+3760104224944;Chaussures de running Tundra gris;Vestia;chaussures;gris;45;144,00;non;
+3760573663473;Chaussures de running Tundra gris;Vestia;chaussures;gris;39;144.00;non;
+3760477883298;Jean slim Nox blanc;Brisa;Vêtements;blanc;38;36,50;oui;30%
+3760631298180;Chaussures de running Flex blanc;Brisa;chaussures;blanc;45;96,99;non;
+3760708349081;Pantalon cargo Reef rouge;Brisa;vêtements;rouge;44;59,00;non;
+3760950297901;Mocassins Delta blanc;Montclair;chaussures;blanc;42;73,00;oui;15%
+3760811555157;Bottines Fjord bleu marine;Vestia;chaussures;marine;39;65,50;non;
+3760009982987;Jupe plissée Ember bleu marine;Nordal;vêtements;marine;40;57,90;non;
+3760663099755;Chaussures de running Cobalt bleu marine;Vestia;chaussures;marine;39;120,99;non;
+3760436043817;Jupe plissée Zephyr vert olive;Nordal;vêtements;olive;34;33,50;non;
+3760893015662;Ceinture Aero vert olive;Vestia;accessoires;olive;TU;20,90;non;
+3760689466692;Jupe plissée Cobalt rouge;Vestia;vêtements;rouge;34;54,00;oui;30%
+3760745167563;Pantalon chino Coda beige;Brisa;vêtements;beige;48;78,00;oui;30%
+3760326680658;Bottines Terra blanc;Kaori;chaussures;blanc;47;106,00;non;
+3760255614335;Mocassins Wave camel;Brisa;chaussures;camel;46;60,99;non;
+3760994321389;Short Zenith camel;Nordal;vêtements;camel;42;84,00;oui;10%
+3760976007089;Pantalon tailleur Solis camel;Vestia;vêtements;camel;42;85,99;oui;30%
+3760364652624;Pantalon chino Velvet beige;Nordal;vêtements;beige;42;84,99;non;
+3760298486449;Bottines Coda rouge;Nordal;chaussures;rouge;37;68,99;oui;10 %
+3760484434858;Short Reef vert olive;Kaori;vêtements;olive;34;70,99;non;
+3760273770693;Robe midi Vega noir;Nordal;vêtements;noir;38;22,50;oui;40%
+3760324289556;Écharpe Arca rouge;Brisa;accessoires;rouge;TU;11.50;oui;15%
+3760292367256;Sandales Lumen rouge;Kaori;chaussures;rouge;47;111,00;non;
+3760506813067;Pantalon cargo Arca gris;Nordal;vêtements;gris;38;41,50;non;
+3760238833562;Écharpe Atlas rouge;Vestia;accessoires;rouge;TU;23,99;non;
+3760644165219;Bottines Fjord bleu marine;Vestia;chaussures;marine;;65,50;non;
+3760824418524;Bottines Terra blanc;Kaori;chaussures;blanc;36;106,00;non;
+3760303416041;Bottines Pulse beige;Montclair;chaussures;beige;39;136,99;non;
+3760689310643;Jupe plissée Kilo rouge;Vestia;vêtements;rouge;44;42,99;non;
+3760727973526;Short Zenith camel;Nordal;vêtements;camel;36;84,00;oui;10 %
+3760377963748;Mocassins Delta blanc;Montclair;chaussures;blanc;40;73,00;oui;15%
+3760083317774;Bonnet Tundra blanc;Vestia;accessoires;blanc;TU;57,90;oui;40 %
+3760674205039;Bonnet Quartz bleu marine;Brisa;accessoires;marine;TU;13,99;non;
+3760268122858;Jean slim Velvet rouge;Kaori;Vêtements;rouge;44;21,00;non;
+3760132927626;Jupe plissée Quartz camel;Montclair;vêtements;camel;38;29,00;oui;25%
+3760017716680;Short Reef vert olive;Kaori;vêtements;olive;36;70,99;non;
+3760404111210;Bermuda Arca bleu marine;Kaori;vêtements;marine;40;43,50;non;
+3760879766144;Bottines Tundra camel;Kaori;chaussures;camel;39;131.00;non;
+3760538815800;Pantalon cargo Arca gris;Nordal;vêtements;gris;36;41,50;non;
+3760980782927;Bottines Fjord bleu marine;Vestia;chaussures;marine;36;65,50;non;
+3760441045400;Ceinture Nova vert olive;Brisa;accessoires;olive;;55,99;non;
+3760677058441;Mocassins Wave camel;Brisa;chaussures;camel;47;60,99;non;
+3760617734084;Short Prism beige;Vestia;vêtements;beige;40;83,90;non;
+3760960165559;Montre Urban rouge;Brisa;accessoires;rouge;;40,99;non;
+3760233817116;Mocassins Gala noir;Brisa;chaussures;noir;39;60.99;oui;10%
+3760257465713;Jupe plissée Quartz camel;Montclair;vêtements;camel;46;29,00;oui;25%
+3760538823577;Mocassins Delta blanc;Montclair;chaussures;blanc;45;73,00;oui;15%
+3760444378604;Baskets Cirrus blanc;Nordal;chaussures;blanc;36;65,99;non;
+3760790774174;Jupe plissée Kilo rouge;Vestia;vêtements;rouge;38;42,99;non;
+3760184760127;Bonnet Terra vert olive;Brisa;accessoires;olive;TU;11,00;non;
+3760824707338;Pantalon cargo Aero blanc;Nordal;vêtements;blanc;42;70.99;non;
+3760174989064;Derbies Mistral gris;Kaori;chaussures;gris;47;116,99;non;
+3760518371968;Chaussettes Cirrus beige;Nordal;accessoires;beige;TU;39,99;oui;25%
+3760772909105;Sandales Iris rouge;Vestia;chaussures;rouge;38;90,90;non;
+3760369852623;Jupe plissée Zephyr vert olive;Nordal;vêtements;olive;44;33,50;non;
+3760747468446;Pantalon cargo Brio beige;Kaori;vêtements;beige;42;19,90;non;
+3760123293297;Derbies Mistral gris;Kaori;chaussures;gris;42;116,99;non;
+3760178048828;Sandales Haze noir;Nordal;chaussures;noir;42;137,50;oui;25%
+3760727858328;Robe midi Atlas vert olive;Brisa;vêtements;olive;44;74.90;non;
+3760991320224;Short Mistral blanc;Brisa;vêtements;blanc;34;23,00;non;
+3760089026953;Gants Urban camel;Montclair;Accessoires;camel;;9,50;non;
+3760025543292;Jean slim Nox blanc;Brisa;Vêtements;blanc;48;36,50;oui;30 %
+3760454255179;Chaussures de running Fjord blanc;Montclair;chaussures;blanc;40;85,00;non;
+3760067279708;Jean slim Jade vert olive;Vestia;vêtements;olive;44;33,00;non;
+3760880264929;Mocassins Alba vert olive;Kaori;Chaussures;olive;46;85,90;oui;20 %
+3760246826129;Mocassins Gala noir;Brisa;chaussures;noir;46;60,99;oui;10 %
+3760990517441;Short Pulse rouge;Kaori;vêtements;rouge;42;79.99;non;
+3760375491601;Pantalon chino Luna bleu marine;Kaori;vêtements;marine;44;32,90;non;
+3760291817448;Montre Cobalt gris;Brisa;accessoires;gris;TU;34,50;oui;40%
+3760251865014;Montre Echo rouge;Nordal;accessoires;rouge;TU;10,50;non;
+3760919459210;Mocassins Gala rouge;Montclair;chaussures;rouge;42;74.50;non;
+3760117304541;Bottines Tundra camel;Kaori;chaussures;camel;43;131.00;non;
+3760473936653;Pantalon tailleur Zephyr blanc;Montclair;vêtements;blanc;38;39,50;non;
+3760980771129;Jupe plissée Ember bleu marine;Nordal;vêtements;marine;38;57,90;non;
+3760589219787;Bonnet Bora noir;Montclair;Accessoires;noir;TU;17.00;non;
+3760820271536;Mocassins Gala rouge;Montclair;chaussures;rouge;38;74,50;non;
+3760287065396;Pantalon tailleur Zephyr blanc;Montclair;vêtements;blanc;36;39,50;non;
+3760135379279;Robe midi Atlas vert olive;Brisa;vêtements;olive;36;74.90;non;
+3760104132904;Mocassins Zenith noir;Montclair;chaussures;noir;44;66,50;non;
+3760831903051;Pantalon chino Velvet beige;Nordal;vêtements;beige;44;84,99;non;
+3760376864237;Écharpe Jade rouge;Kaori;accessoires;rouge;TU;53,99;non;
+3760095579306;Écharpe Sierra vert olive;Montclair;accessoires;olive;;41,00;non;
+3760583226125;Jean slim Jade vert olive;Vestia;vêtements;olive;46;33,00;non;
+3760394525110;Jean slim Velvet rouge;Kaori;vêtements;rouge;40;21,00;non;
+3760234970940;Short Urban bleu marine;Nordal;vêtements;marine;44;90,50;non;
+3760972711003;Robe midi Vega noir;Nordal;vêtements;noir;36;22,50;oui;40%
+3760660312666;Mocassins Gala noir;Brisa;chaussures;noir;40;60,99;oui;10 %
+3760421675214;Mocassins Gala rouge;Montclair;chaussures;rouge;40;74,50;non;
+3760131240139;Sac à dos Urban blanc;Montclair;accessoires;blanc;;32,99;oui;25%
+3760134825289;Chaussures de running Fjord blanc;Montclair;Chaussures;blanc;38;85.00;non;
+3760529392365;Pantalon cargo Arca gris;Nordal;vêtements;gris;42;41.50;non;
+3760414934090;Casquette Tundra blanc;Kaori;accessoires;blanc;;33,99;non;
+3760447683156;Sac à dos Cobalt bleu marine;Vestia;accessoires;marine;;59,99;non;
+3760908573958;Bermuda Zephyr bleu marine;Brisa;vêtements;marine;34;97,99;non;
+3760764121799;Sandales Iris rouge;Vestia;Chaussures;rouge;42;90,90;non;
+3760949084628;Pantalon chino Velvet beige;Nordal;vêtements;beige;36;84,99;non;
+3760015591500;Ceinture Onyx blanc;Brisa;accessoires;blanc;TU;26,90;non;
+3760439516400;Baskets Cirrus blanc;Nordal;Chaussures;blanc;42;65,99;non;
+3760386914007;Écharpe Cirrus beige;Montclair;Accessoires;beige;TU;37,50;non;
+3760938535124;;Vestia;vêtements;noir;38;42,50;non;
+3760921186456;Portefeuille Orion vert olive;Vestia;accessoires;olive;;0,00;non;
+37600ABC89800;Casquette Arca gris;Kaori;accessoires;gris;TU;14,50;non;
+3760169115157;Robe midi Arca beige;Nordal;vêtements;beige;46;54.50;non;
+3760248001999;Jupe plissée Kilo rouge;Vestia;vêtements;rouge;42;42,99;non;
+3760338276498;Derbies Echo vert olive;Kaori;chaussures;olive;41;50,00;non;
+3760490361094;Mocassins Alba vert olive;Kaori;chaussures;olive;45;85,90;oui;20 %
+3760198289621;Pantalon tailleur Jade blanc;Kaori;vêtements;blanc;40;33,50;non;
+3760451166539;Pantalon tailleur Urban gris;Kaori;vêtements;gris;38;34.50;oui;10 %
+3760267842641;Jean slim Fjord noir;Vestia;Vêtements;noir;34;42,50;non;
+3760529265126;Portefeuille Cobalt bleu marine;Nordal;accessoires;marine;;48,50;non;
+3760908294563;Casquette Alba bleu marine;Montclair;accessoires;marine;TU;35,00;non;
+3760088606033;Pantalon tailleur Bora gris;Vestia;vêtements;gris;46;76,00;oui;15%
+3760085162440;Bottines Tundra camel;Kaori;chaussures;camel;44;131,00;non;
+3760871712958;Chaussures de running Cobalt bleu marine;Vestia;chaussures;marine;47;120,99;non;
+37600ABC56267;Pantalon tailleur Solis camel;Vestia;vêtements;camel;36;85,99;oui;30 %
+3760850017036;Pantalon cargo Brio beige;Kaori;vêtements;beige;46;19,90;non;
+3760548261871;Pantalon chino Coda beige;Brisa;vêtements;beige;38;78,00;oui;30%
+3760784365210;Short Brio rouge;Nordal;vêtements;rouge;40;80.50;non;
+3760844736943;Mocassins Gala rouge;Montclair;chaussures;rouge;45;74,50;non;
+3760872001020;Montre Jade rouge;Nordal;accessoires;rouge;;19,50;non;
+3760930716231;Bottines Pulse beige;Montclair;chaussures;beige;37;136,99;non;
+3760443408388;Chaussures de running Tundra gris;Vestia;chaussures;gris;36;144.00;non;
+3760356468943;Jean slim Jade vert olive;Vestia;vêtements;olive;42;-33,00;non;
+3760872304282;Chaussures de running Flex blanc;Brisa;chaussures;blanc;47;96,99;non;
+3760183409409;Lunettes de soleil Terra gris;Kaori;accessoires;gris;TU;36,00;non;
+3760048845854;Gants Prism blanc;Montclair;accessoires;blanc;TU;25,99;non;
+3760784957026;Chaussures de running Flex blanc;Brisa;chaussures;blanc;40;96,99;non;
+3760953819308;Ceinture Vega rouge;Nordal;accessoires;rouge;;54,50;non;
+3760463862832;Robe midi Coda gris;Kaori;vêtements;gris;44;98.50;non;
+3760928125304;Jupe plissée Cobalt rouge;Vestia;vêtements;rouge;36;54,00;oui;30 %
+3760603855649;Montre Luna vert olive;Brisa;accessoires;olive;TU;25,00;non;
+3760638072479;Ceinture Onyx beige;Brisa;accessoires;beige;;37,90;non;
+3760745164487;Jean slim Velvet rouge;Kaori;vêtements;rouge;48;21,00;non;
+3760760050222;Sandales Iris rouge;Vestia;chaussures;rouge;43;90,90;non;
+3760358522865;Mocassins Gala noir;Brisa;chaussures;noir;36;60,99;oui;10 %
+3760006046835;Bottines Terra blanc;Kaori;chaussures;blanc;46;106,00;non;
+3760039782182;Jean slim Fjord noir;Vestia;Vêtements;noir;40;42.50;non;
+3760035272847;Pantalon tailleur Bora gris;Vestia;vêtements;gris;36;76,00;oui;15 %
+3760754197148;Short Pulse rouge;Kaori;vêtements;rouge;34;79.99;non;
+3760195526866;Pantalon chino Velvet beige;Nordal;vêtements;beige;46;84,99;non;
+3760196631514;Bottines Pulse beige;Montclair;chaussures;beige;43;136,99;non;
+3760933528565;Jean slim Fjord noir;Vestia;vêtements;noir;48;42,50;non;
+3760209836141;Sandales Haze noir;Nordal;chaussures;noir;45;137,50;oui;150%
+3760912187370;Sandales Lumen rouge;Kaori;chaussures;rouge;39;111,00;non;
+3760388615032;Jupe plissée Kilo rouge;Vestia;vêtements;rouge;36;42,99;non;
+3760282727503;Jean slim Delta camel;Kaori;vêtements;camel;38;60,00;non;
+3760611411585;Portefeuille Ember noir;Nordal;accessoires;noir;;36,00;non;
+3760372755133;Chaussures de running Fjord blanc;Montclair;Chaussures;blanc;42;85,00;non;
+3760312683939;Baskets Cirrus blanc;Nordal;chaussures;blanc;44;65,99;non;
+3760608815792;Ceinture Wave camel;Kaori;accessoires;camel;TU;52,00;non;
+3760114270085;Robe midi Vega noir;Nordal;Vêtements;noir;40;22,50;oui;40%
+3760175065804;Short Urban bleu marine;Nordal;Vêtements;marine;48;90,50;non;
+3760382053465;Sac à dos Kilo vert olive;Nordal;accessoires;olive;;10,50;non;
+3760053449344;Pantalon chino Coda beige;Brisa;vêtements;beige;44;78,00;oui;30%
+3760163545318;Sac à dos Arca vert olive;Montclair;Accessoires;olive;TU;45,90;non;
+3760966722848;Bonnet Pulse beige;Montclair;accessoires;beige;TU;46,99;non;
+3760672843189;Chaussures de running Flex blanc;Brisa;chaussures;blanc;46;96,99;non;
+3760688010728;Sneakers Arca beige;Kaori;Chaussures;beige;44;128,50;oui;15%
+3760927408316;Jupe plissée Cobalt rouge;Vestia;vêtements;rouge;48;54,00;oui;30 %
+3760629344295;Mocassins Zenith noir;Montclair;chaussures;noir;37;66,50;non;
+3760879766144;Bottines Tundra camel;Kaori;chaussures;camel;39;131.00;non;
+3760078659407;Chaussures de running Fjord blanc;Montclair;Chaussures;blanc;44;85,00;non;
+3760511255951;Chaussettes Umbra rouge;Vestia;accessoires;rouge;TU;59,90;non;
+3760342028021;Écharpe Prism gris;Montclair;accessoires;gris;;49,99;non;
+3760351808300;Mocassins Alba vert olive;Kaori;chaussures;olive;47;85,90;oui;20 %
+3760332406198;Sandales Haze noir;Nordal;chaussures;noir;38;137,50;oui;25 %
+3760447558935;Bottines Terra blanc;Kaori;chaussures;blanc;43;106,00;non;
+3760638225479;Mocassins Delta blanc;Montclair;chaussures;blanc;46;73,00;oui;15%
+3760172018254;Mocassins Nox rouge;Vestia;chaussures;rouge;38;117,00;non;
+3760286169132;Short Mistral blanc;Brisa;Vêtements;blanc;42;23,00;non;
+3760515118030;Bottines Terra blanc;Kaori;Chaussures;blanc;40;106,00;non;
+376063082164;Chaussettes Luna gris;Brisa;accessoires;gris;;56,90;non;
+3760684511946;Chaussures de running Fjord blanc;Montclair;chaussures;blanc;37;85.00;non;
+3760864531351;Pantalon tailleur Jade blanc;Kaori;vêtements;blanc;38;33,50;non;
+3760626689634;Portefeuille Vega gris;Kaori;accessoires;gris;TU;52,99;non;
+3760468677882;Lunettes de soleil Iris rouge;Kaori;accessoires;rouge;;16,00;oui;20 %
+3760008893901;Jean slim Velvet rouge;Kaori;vêtements;rouge;38;21,00;non;
+3760079786584;Pantalon chino Velvet beige;Nordal;vêtements;beige;34;84.99;non;
+3760637447384;Chaussettes Nox blanc;Vestia;accessoires;blanc;TU;39,50;non;
+3760377902952;Pantalon tailleur Bora gris;Vestia;vêtements;gris;44;76,00;oui;15%
+3760179731637;Montre Kilo blanc;Kaori;accessoires;blanc;;53,00;non;
+3760696310117;Pantalon tailleur Zephyr blanc;Montclair;vêtements;blanc;48;39,50;non;
+3760305487353;Jupe plissée Cobalt rouge;Vestia;vêtements;rouge;46;54,00;oui;30 %
+3760438984064;Jupe plissée Kilo rouge;Vestia;vêtements;rouge;40;42,99;non;
+3760038276200;Pantalon chino Luna bleu marine;Kaori;vêtements;marine;NC;32,90;non;
+3760818179837;Pantalon cargo Aero blanc;Nordal;vêtements;blanc;36;70,99;non;
+3760834101089;Sneakers Coda blanc;Nordal;chaussures;blanc;42;119,99;non;
+3760208204125;Chaussures de running Cobalt bleu marine;Vestia;chaussures;marine;45;120,99;non;
+3760610561052;Mocassins Delta blanc;Montclair;chaussures;blanc;39;73.00;oui;15%
+3760437493314;Baskets Cirrus blanc;Nordal;chaussures;blanc;47;65,99;non;
+3760251865014;Montre Echo rouge;Nordal;accessoires;rouge;TU;10,50;non;
+3760454659038;Robe midi Arca beige;Nordal;Vêtements;beige;;54,50;non;
+37600ABC61797;Short Pulse rouge;Kaori;vêtements;rouge;38;79,99;non;
+3760974385011;Bottines Coda rouge;Nordal;chaussures;rouge;39;68,99;oui;10 %
+3760167069810;Robe midi Atlas vert olive;Brisa;vêtements;olive;34;74,90;non;
+3760957750775;Montre Nova bleu marine;Kaori;accessoires;marine;;51.00;oui;30%
+3760928329214;Sandales Lumen rouge;Kaori;Chaussures;rouge;40;111,00;oui;
+3760519307645;Pantalon tailleur Jade blanc;Kaori;vêtements;blanc;46;33.50;non;
+3760239866644;Chaussettes Urban vert olive;Brisa;Accessoires;olive;TU;59,90;non;
+3760816159961;Mocassins Gala noir;Brisa;chaussures;noir;44;60,99;oui;10 %
+3760026956107;Robe midi Coda gris;Kaori;Vêtements;gris;38;98,50;non;
+3760876966073;Sandales Iris rouge;Vestia;chaussures;rouge;47;90,90;non;
+3760960165559;Montre Urban rouge;Brisa;accessoires;rouge;;40,99;non;
+3760682412948;Bottines Tundra camel;Kaori;chaussures;camel;41;131,00;non;
+3760976880866;Short Brio rouge;Nordal;vêtements;rouge;42;80,50;non;
+3760558360885;Chaussettes Solis vert olive;Brisa;accessoires;olive;;52,00;non;
+3760886168450;Bottines Fjord bleu marine;Vestia;chaussures;marine;37;65,50;non;
+3760870092877;Sneakers Coda blanc;Nordal;chaussures;blanc;40;119,99;non;
+3760307917056;Bonnet Kilo beige;Nordal;Accessoires;beige;;53,99;non;
+3760745595526;Sac à dos Solis bleu marine;Kaori;accessoires;marine;TU;35.99;oui;10%
+3760841431698;Jupe plissée Cobalt rouge;Vestia;vêtements;rouge;38;54,00;oui;30%
+3760936263623;Short Zephyr noir;Brisa;vêtements;noir;36;57,00;non;
+3760267967610;Bottines Jade camel;Brisa;chaussures;camel;44;56,00;non;
+3760838841509;Short Mistral blanc;Brisa;vêtements;blanc;40;23,00;non;
+3760428559845;Sneakers Coda blanc;Nordal;Chaussures;blanc;37;119,99;non;
+3760164068366;Jupe plissée Ember bleu marine;Nordal;vêtements;marine;36;57.90;non;
+3760616784110;Short Pulse rouge;Kaori;vêtements;rouge;36;79,99;non;
+3760576482774;Sneakers Arca beige;Kaori;chaussures;beige;47;128,50;oui;15%
+3760089127612;Robe midi Arca beige;Nordal;vêtements;beige;40;54,50;non;
+3760388631650;Mocassins Gala rouge;Montclair;chaussures;rouge;43;74,50;non;
+3760192974684;Robe midi Bora beige;Nordal;vêtements;beige;40;31,90;non;
+3760529265126;Portefeuille Cobalt bleu marine;Nordal;accessoires;marine;;48,50;non;
+3760462198765;Mocassins Zenith noir;Montclair;Chaussures;noir;46;66,50;non;
+3760389232542;Gants Terra vert olive;Nordal;accessoires;olive;TU;17.99;oui;10 %
+3760237183866;Short Prism beige;Vestia;vêtements;beige;34;83,90;non;
+3760443617827;Bottines Coda rouge;Nordal;chaussures;rouge;45;68,99;oui;10%
+3760987240529;Chaussettes Gala blanc;Brisa;accessoires;blanc;;56,50;non;
+3760425249688;Gants Umbra noir;Nordal;accessoires;noir;;38.00;non;
+3760801697942;Jean slim Delta camel;Kaori;vêtements;camel;40;60,00;non;
+3760504096677;Jean slim Velvet rouge;Kaori;Vêtements;rouge;34;21.00;non;
+3760767721071;Short Zenith camel;Nordal;vêtements;camel;34;84,00;oui;10%
+3760758666671;Pantalon chino Velvet beige;Nordal;vêtements;beige;48;84.99;non;
+3760070059397;Chaussures de running Flex blanc;Brisa;chaussures;blanc;39;96,99;non;
+3760184991019;Mocassins Delta blanc;Montclair;chaussures;blanc;38;73,00;oui;15 %
+3760783207689;Derbies Mistral gris;Kaori;chaussures;gris;46;116,99;non;
+3760915792205;Pantalon tailleur Prism beige;Nordal;vêtements;beige;36;94,90;non;
+3760576013718;Robe midi Bora beige;Nordal;vêtements;beige;NC;31,90;non;
+3760322255249;Bottines Fjord bleu marine;Vestia;chaussures;marine;46;65,50;non;
+3760749765253;Derbies Echo vert olive;Kaori;chaussures;olive;40;50,00;non;
+3760428457622;Gants Yucca noir;Kaori;accessoires;noir;TU;48,99;non;
+3760954312716;Baskets Cirrus blanc;Nordal;chaussures;blanc;39;65,99;non;
+3760972711003;Robe midi Vega noir;Nordal;vêtements;noir;36;22,50;oui;40%
+3760414562477;Pantalon tailleur Solis camel;Vestia;vêtements;camel;34;85,99;oui;30%
+3760426142117;Short Dune beige;Montclair;vêtements;beige;46;65,99;oui;25 %
+3760061348721;Chaussures de running Cobalt bleu marine;Vestia;chaussures;marine;36;120,99;non;
+3760585951391;Montre Nox beige;Vestia;accessoires;beige;TU;13,99;oui;10%
+3760130763097;Pantalon chino Coda beige;Brisa;vêtements;beige;46;78,00;oui;30%
+3760833153713;Lunettes de soleil Dune vert olive;Vestia;accessoires;olive;;9,90;oui;25%
+3760113924057;Baskets Sierra bleu marine;Brisa;chaussures;marine;38;54.90;non;
+3760661555741;Sneakers Coda blanc;Nordal;chaussures;blanc;39;119,99;non;
+3760334185589;Sandales Lumen rouge;Kaori;chaussures;rouge;37;111,00;non;
+3760821801329;Bottines Terra blanc;Kaori;chaussures;blanc;42;106,00;non;
+3760436587021;Bonnet Terra noir;Brisa;accessoires;noir;TU;42,90;non;
+3760922534997;Bottines Coda rouge;Nordal;Chaussures;rouge;38;68,99;oui;10%
+3760268485632;Jean slim Fjord noir;Vestia;vêtements;noir;42;42,50;non;
+3760720917718;Pantalon chino Luna bleu marine;Kaori;vêtements;marine;40;32,90;non;
+3760384242621;Chaussettes Orion rouge;Vestia;accessoires;rouge;;49,99;non;
+3760291722018;Pantalon tailleur Zephyr blanc;Montclair;vêtements;blanc;44;39,50;non;
+3760909565877;Bonnet Cobalt noir;Vestia;accessoires;noir;TU;48,50;non;
+3760141588849;Mocassins Alba vert olive;Kaori;chaussures;olive;39;85,90;oui;20%
+3760946627699;Mocassins Wave camel;Brisa;chaussures;camel;36;60.99;non;
+3760712217147;Lunettes de soleil Quartz gris;Brisa;accessoires;gris;;40,90;non;
+3760187848136;Sandales Lumen rouge;Kaori;chaussures;rouge;44;111,00;non;
+3760611179928;Short Prism beige;Vestia;vêtements;beige;36;83,90;non;
+3760181257729;Short Pulse rouge;Kaori;Vêtements;rouge;40;79,99;non;
+3760103830702;Portefeuille Ember blanc;Montclair;accessoires;blanc;;38,90;non;
+3760352867979;Gants Flex camel;Kaori;accessoires;camel;TU;43,50;non;
+3760771303010;Pantalon chino Coda beige;Brisa;Vêtements;beige;36;78,00;oui;30 %
+3760965128986;;Kaori;chaussures;camel;45;131,00;non;
+3760585391029;Pantalon cargo Brio beige;Kaori;vêtements;beige;48;19,90;non;
+3760940581034;Mocassins Wave camel;Brisa;chaussures;camel;44;60,99;non;
+3760235233310;Short Prism beige;Vestia;vêtements;beige;42;83,90;non;
+3760950092568;Pantalon tailleur Zephyr blanc;Montclair;vêtements;blanc;46;39.50;non;
+3760761258757;Bottines Jade camel;Brisa;chaussures;camel;43;56,00;non;
+3760719036468;Bottines Jade camel;Brisa;chaussures;camel;39;56,00;non;
+3760809653698;Derbies Echo vert olive;Kaori;chaussures;olive;39;50,00;non;
+3760538815800;Pantalon cargo Arca gris;Nordal;vêtements;gris;36;41,50;non;
+3760528259263;Short Zenith camel;Nordal;vêtements;camel;40;84,00;oui;10%
+3760940614688;Chaussures de running Tundra gris;Vestia;chaussures;gris;40;144,00;non;
+3760968069156;Chaussures de running Fjord blanc;Montclair;chaussures;blanc;43;85,00;non;
+3760218952603;Short Reef rouge;Montclair;vêtements;rouge;48;72,99;non;
+3760449563043;Baskets Cirrus blanc;Nordal;chaussures;blanc;38;65.99;non;
+3760188542712;Short Brio rouge;Nordal;vêtements;rouge;48;80,50;non;
+3760801577107;Bottines Pulse beige;Montclair;chaussures;beige;42;136,99;non;
+3760071478401;Sac à dos Zephyr blanc;Vestia;accessoires;blanc;TU;27,90;non;
+3760675359397;Baskets Sierra bleu marine;Brisa;chaussures;marine;40;54,90;non;
+3760635410656;Mocassins Gala noir;Brisa;chaussures;noir;38;60,99;oui;
+3760589783103;Bottines Coda rouge;Nordal;chaussures;rouge;44;68,99;oui;10%
+3760414008227;Short Pulse rouge;Kaori;vêtements;rouge;44;79,99;non;
+3760433456856;Mocassins Gala noir;Brisa;chaussures;noir;43;60,99;oui;10 %
+3760920414482;Mocassins Gala noir;Brisa;chaussures;noir;45;60,99;oui;10 %
+3760411884039;Short Reef rouge;Montclair;vêtements;rouge;42;72.99;non;
+3760917257870;Montre Dune gris;Vestia;accessoires;gris;TU;21,99;non;
+3760462785798;Sandales Lumen rouge;Kaori;chaussures;rouge;46;111,00;non;
+3760513944556;Sneakers Arca beige;Kaori;chaussures;beige;46;128,50;oui;15 %
+3760459811509;Robe midi Vega noir;Nordal;vêtements;noir;44;22,50;oui;40%
+3760199785788;Short Dune beige;Montclair;vêtements;beige;36;65,99;oui;25%
+3760465305504;Chaussures de running Tundra gris;Vestia;chaussures;gris;38;144,00;non;
+3760519473548;Gants Fjord noir;Montclair;accessoires;noir;;32,99;oui;10%
+3760237258908;Short Mistral blanc;Brisa;vêtements;blanc;48;23,00;non;
+3760117304541;Bottines Tundra camel;Kaori;chaussures;camel;43;131.00;non;
+3760213819673;Chaussures de running Flex blanc;Brisa;chaussures;blanc;41;96,99;non;
+3760216226355;Sneakers Coda blanc;Nordal;chaussures;blanc;47;119,99;non;
+3760123483575;Jupe plissée Quartz camel;Montclair;vêtements;camel;34;29,00;oui;25%
+3760935154946;Chaussettes Arca blanc;Brisa;Accessoires;blanc;TU;45.99;non;
+3760125415086;Pantalon tailleur Solis camel;Vestia;vêtements;camel;46;85.99;oui;30 %
+3760086397889;Sneakers Coda blanc;Nordal;Chaussures;blanc;45;119,99;non;
+3760945041465;Mocassins Alba vert olive;Kaori;chaussures;olive;44;85,90;oui;20%
+3760544247770;Sandales Lumen rouge;Kaori;chaussures;rouge;38;111,00;non;
+3760529041430;Jean slim Jade vert olive;Vestia;vêtements;olive;36;33,00;non;
+3760064631714;Pantalon chino Coda beige;Brisa;vêtements;beige;42;78,00;oui;30 %
+3760019079981;Chaussures de running Fjord blanc;Montclair;chaussures;blanc;41;85,00;non;
+3760174139438;Derbies Echo vert olive;Kaori;chaussures;olive;37;50,00;non;
+3760904621912;Chaussures de running Flex blanc;Brisa;chaussures;blanc;37;96,99;non;
+3760250950223;Robe midi Atlas vert olive;Brisa;vêtements;olive;42;74.90;non;
+3760972827339;Robe midi Bora beige;Nordal;vêtements;beige;48;31,90;non;
+3760948819429;Pantalon tailleur Prism beige;Nordal;Vêtements;beige;40;94,90;non;
+3760973032350;Ceinture Prism bleu marine;Vestia;accessoires;marine;TU;28,00;oui;50%
+3760529697422;Short Zephyr noir;Brisa;vêtements;noir;44;57,00;non;
+3760000218030;Short Brio rouge;Nordal;vêtements;rouge;38;80,50;non;
+3760221615199;Gants Flex vert olive;Montclair;accessoires;olive;TU;31,50;non;
+3760455125365;Bottines Tundra camel;Kaori;chaussures;camel;38;131,00;non;
+3760811919881;Bermuda Arca bleu marine;Kaori;vêtements;marine;44;43,50;non;
+3760674205039;Bonnet Quartz bleu marine;Brisa;accessoires;marine;TU;13,99;non;
+3760123324489;Derbies Mistral gris;Kaori;chaussures;gris;39;116.99;non;
+3760981736493;Bottines Jade camel;Brisa;chaussures;camel;40;56,00;non;
+3760131260649;Sneakers Arca beige;Kaori;chaussures;beige;45;128,50;oui;15 %
+3760894620391;Short Dune beige;Montclair;Vêtements;beige;48;65,99;oui;25%
+3760274281006;Mocassins Nox rouge;Vestia;chaussures;rouge;40;117.00;non;
+3760608859376;Short Reef rouge;Montclair;vêtements;rouge;38;72,99;non;
+3760314923217;Short Urban bleu marine;Nordal;vêtements;marine;38;90,50;non;
+3760529697422;Short Zephyr noir;Brisa;vêtements;noir;44;57,00;non;
+3760813701705;Baskets Sierra bleu marine;Brisa;chaussures;marine;46;54,90;non;
+3760767130316;Jean slim Velvet rouge;Kaori;vêtements;rouge;46;21.00;non;
+3760048845854;Gants Prism blanc;Montclair;accessoires;blanc;TU;25,99;non;
+3760744780329;Casquette Wave noir;Brisa;Accessoires;noir;;10,99;non;
+3760849755932;Pantalon chino Luna bleu marine;Kaori;vêtements;marine;38;32,90;non;
+3760446651231;Baskets Sierra bleu marine;Brisa;chaussures;marine;45;54,90;non;
+3760068467494;Lunettes de soleil Lumen blanc;Nordal;accessoires;blanc;TU;47.90;non;
+3760763775818;Short Reef vert olive;Kaori;vêtements;olive;38;70,99;non;
+3760805909485;Pantalon cargo Aero blanc;Nordal;vêtements;blanc;38;70.99;non;
+3760388848744;Bottines Tundra camel;Kaori;chaussures;camel;42;131.00;non;
+3760403397387;Ceinture Bora bleu marine;Nordal;accessoires;marine;TU;19,90;non;
+3760981326816;Jupe plissée Kilo rouge;Vestia;vêtements;rouge;NC;42,99;non;
+3760590052038;Bonnet Flex rouge;Vestia;accessoires;rouge;;11,00;oui;40 %
+3760560492307;Mocassins Gala rouge;Montclair;chaussures;rouge;47;74,50;non;
+3760706914212;Robe midi Atlas vert olive;Brisa;Vêtements;olive;46;74,90;non;
+3760551684797;Ceinture Solis vert olive;Vestia;accessoires;olive;TU;31,90;non;
+3760084206497;Pantalon tailleur Urban gris;Kaori;vêtements;gris;34;34.50;oui;10 %
+3760877265991;Lunettes de soleil Jade bleu marine;Nordal;accessoires;marine;;41,00;non;
+3760638109861;Short Zephyr noir;Brisa;vêtements;noir;46;57,00;non;
+3760767790213;Bottines Jade camel;Brisa;chaussures;camel;38;56.00;non;
+3760811355931;Robe midi Vega noir;Nordal;vêtements;noir;34;22,50;oui;40 %
+3760772928472;Gants Fjord vert olive;Kaori;accessoires;olive;;20,90;non;
+3760728953138;Pantalon chino Luna bleu marine;Kaori;vêtements;marine;34;32,90;non;
+3760926442830;Jupe plissée Zephyr vert olive;Nordal;Vêtements;olive;40;33,50;non;
+3760631654023;Sandales Iris rouge;Vestia;chaussures;rouge;;90.90;non;
+3760897367743;;Nordal;vêtements;blanc;34;70,99;non;
+3760256083970;Chaussures de running Cobalt bleu marine;Vestia;chaussures;marine;41;120.99;non;
+3760455125365;Bottines Tundra camel;Kaori;chaussures;camel;38;131,00;non;
+3760190479709;Ceinture Coda bleu marine;Montclair;accessoires;marine;;9,90;oui;25%
+3760644952932;Mocassins Wave camel;Brisa;Chaussures;camel;43;60,99;non;
+3760258682713;Pantalon cargo Brio beige;Kaori;vêtements;beige;40;19,90;non;
+3760949436892;Pantalon cargo Reef rouge;Brisa;vêtements;rouge;40;59,00;non;
+3760690533031;Short Zephyr noir;Brisa;vêtements;noir;34;57,00;non;
+3760778124700;Short Reef vert olive;Kaori;vêtements;olive;40;70,99;non;
+3760203070053;Lunettes de soleil Ember camel;Vestia;accessoires;camel;TU;47,99;non;
+3760137089053;Bonnet Fjord camel;Montclair;accessoires;camel;TU;50,50;oui;25 %
+3760210237029;Mocassins Alba vert olive;Kaori;chaussures;olive;42;85,90;oui;20%
+3760137303722;Mocassins Alba vert olive;Kaori;Chaussures;olive;43;85,90;oui;20 %
+3760046227157;Jean slim Jade vert olive;Vestia;vêtements;olive;38;33,00;non;
+3760076307942;Pantalon tailleur Jade blanc;Kaori;vêtements;blanc;34;33,50;non;
+3760762172021;Pantalon tailleur Solis camel;Vestia;Vêtements;camel;38;85.99;oui;30%
+3760801697942;Jean slim Delta camel;Kaori;vêtements;camel;40;60,00;non;
+3760973965405;Pantalon cargo Arca gris;Nordal;vêtements;gris;40;41,50;non;
+3760328406119;Ceinture Tundra beige;Montclair;accessoires;beige;TU;0,00;oui;10%
+3760468353687;Short Zephyr noir;Brisa;vêtements;noir;48;57,00;non;
+3760882386070;Bottines Coda rouge;Nordal;chaussures;rouge;36;68,99;oui;10 %
+3760305477163;Derbies Echo vert olive;Kaori;chaussures;olive;43;50,00;non;
+3760669103128;Baskets Sierra bleu marine;Brisa;chaussures;marine;36;54.90;non;
+3760856019348;Robe midi Coda gris;Kaori;vêtements;gris;36;98,50;non;
+3760023739772;Pantalon cargo Reef rouge;Brisa;vêtements;rouge;34;59,00;non;
+3760005495238;Baskets Sierra bleu marine;Brisa;chaussures;marine;47;54,90;non;
+3760416012215;Chaussures de running Fjord blanc;Montclair;Chaussures;blanc;39;85.00;non;
+3760394388241;Sandales Iris rouge;Vestia;chaussures;rouge;41;90,90;non;
+3760303859428;Mocassins Nox rouge;Vestia;chaussures;rouge;44;117,00;non;
+3760029357109;Mocassins Wave camel;Brisa;chaussures;camel;37;60,99;non;
+3760519490842;Sac à dos Haze rouge;Kaori;accessoires;rouge;;59,50;non;
+3760957312331;Lunettes de soleil Quartz bleu marine;Montclair;Accessoires;marine;;42,50;non;
+3760027561782;Jean slim Nox blanc;Brisa;vêtements;blanc;34;36,50;oui;30 %
+3760912183723;Chaussures de running Tundra gris;Vestia;chaussures;gris;44;144,00;non;
+3760908353895;Short Mistral blanc;Brisa;vêtements;blanc;44;23.00;non;
+3760748931895;Pantalon cargo Reef rouge;Brisa;vêtements;rouge;38;59,00;non;
+3760415601434;Mocassins Delta blanc;Montclair;chaussures;blanc;41;73,00;oui;15 %
+3760228824372;Short Zenith camel;Nordal;Vêtements;camel;48;84,00;oui;10 %
+3760172124306;Derbies Echo vert olive;Kaori;chaussures;olive;47;50,00;non;
+3760595179143;Jean slim Delta camel;Kaori;vêtements;camel;36;60,00;non;
+3760998681823;Chaussettes Mistral beige;Nordal;Accessoires;beige;TU;14,90;oui;30%
+3760924581661;Montre Haze noir;Montclair;accessoires;noir;TU;12,90;oui;25%
+3760405181595;Derbies Echo vert olive;Kaori;chaussures;olive;44;50,00;non;
+3760023888562;Jupe plissée Zephyr vert olive;Nordal;vêtements;olive;48;33,50;non;
+3760743034249;Bottines Terra blanc;Kaori;chaussures;blanc;41;106,00;non;
+3760433456856;Mocassins Gala noir;Brisa;chaussures;noir;43;60,99;oui;10 %
+3760678731282;Pantalon tailleur Jade blanc;Kaori;vêtements;blanc;36;33,50;non;
+3760400571056;Jupe plissée Ember bleu marine;Nordal;vêtements;marine;46;57,90;non;
+3760560062432;Gants Cirrus bleu marine;Montclair;accessoires;marine;TU;53,90;non;
+3760568073355;Pantalon tailleur Urban gris;Kaori;vêtements;gris;44;34,50;oui;10%
+3760463926008;Sandales Haze noir;Nordal;chaussures;noir;40;137,50;oui;25%
+3760685688753;Mocassins Gala rouge;Montclair;chaussures;rouge;46;74,50;non;
+3760504613744;Short Urban bleu marine;Nordal;vêtements;marine;34;90,50;non;
+3760131260649;Sneakers Arca beige;Kaori;chaussures;beige;45;128,50;oui;15 %
+3760042770985;Bottines Coda rouge;Nordal;chaussures;rouge;41;68,99;oui;10 %
+3760298590153;Robe midi Bora beige;Nordal;vêtements;beige;46;31,90;non;
+3760389280482;Pantalon tailleur Urban gris;Kaori;vêtements;gris;46;34,50;oui;10 %
+3760536587228;Lunettes de soleil Sierra beige;Montclair;accessoires;beige;TU;51,99;non;
+3760851910169;Baskets Sierra bleu marine;Brisa;chaussures;marine;44;54,90;non;
+3760930204066;Mocassins Zenith noir;Montclair;chaussures;noir;38;66,50;non;
+3760921186456;Portefeuille Orion vert olive;Vestia;accessoires;olive;;0,00;non;
+3760967048510;Robe midi Atlas vert olive;Brisa;vêtements;olive;40;74,90;non;
+3760579429813;Portefeuille Tundra rouge;Brisa;Accessoires;rouge;;28,00;non;
+3760975389186;Bonnet Zenith vert olive;Brisa;accessoires;olive;;12,90;non;
+3760920035861;Gants Arca rouge;Brisa;accessoires;rouge;TU;38,50;non;
+3760511675964;Pantalon chino Coda beige;Brisa;vêtements;beige;34;78,00;oui;30%
+3760210824328;Gants Aero camel;Brisa;accessoires;camel;TU;51,50;non;
+3760055291446;Mocassins Zenith noir;Montclair;chaussures;noir;41;66,50;non;
+3760498965263;Ceinture Kilo rouge;Kaori;accessoires;rouge;TU;46,00;non;
+3760269997745;Bottines Coda rouge;Nordal;chaussures;rouge;46;68.99;oui;10 %
+3760270329849;Mocassins Gala rouge;Montclair;chaussures;rouge;39;74,50;oui;abc
+3760498813502;Bottines Jade camel;Brisa;chaussures;camel;45;56,00;non;
+3760114520173;Derbies Echo vert olive;Kaori;chaussures;olive;38;50,00;non;
+3760263983072;Derbies Mistral gris;Kaori;chaussures;gris;44;116,99;non;
+3760229837210;Pantalon tailleur Urban gris;Kaori;vêtements;gris;36;34,50;oui;10 %
+3760258005918;Short Reef vert olive;Kaori;vêtements;olive;44;70,99;non;
+3760323206417;Lunettes de soleil Kilo gris;Montclair;accessoires;gris;;53,90;non;
+3760976884703;Pantalon cargo Arca gris;Nordal;vêtements;gris;46;41,50;non;
+3760130420372;Gants Luna camel;Brisa;accessoires;camel;TU;20,50;non;
+3760963916011;Jupe plissée Cobalt rouge;Vestia;vêtements;rouge;44;54,00;oui;30 %
+3760311746062;Short Dune beige;Montclair;vêtements;beige;38;65,99;oui;25 %
+3760842331898;Mocassins Nox rouge;Vestia;chaussures;rouge;39;117.00;non;
+3760849448988;Jupe plissée Ember bleu marine;Nordal;vêtements;marine;44;57,90;non;
+3760962829282;Bottines Terra blanc;Kaori;chaussures;blanc;39;106,00;non;
+3760723585921;Robe midi Arca beige;Nordal;vêtements;beige;34;54,50;non;
+3760776196020;Baskets Cirrus blanc;Nordal;chaussures;blanc;45;65,99;non;
+3760209121032;Sandales Haze noir;Nordal;Chaussures;noir;41;137,50;oui;25 %
+3760390391917;Sac à dos Dune vert olive;Brisa;accessoires;olive;;25,99;non;
+3760578782834;Pantalon chino Luna bleu marine;Kaori;vêtements;marine;42;32,90;non;
+3760721571513;Écharpe Vega rouge;Brisa;accessoires;rouge;TU;27,50;non;
+3760386208113;Robe midi Coda gris;Kaori;vêtements;gris;46;98,50;non;
+3760337526556;Mocassins Delta blanc;Montclair;chaussures;blanc;43;73.00;oui;15 %
+3760560103036;Lunettes de soleil Yucca vert olive;Montclair;accessoires;olive;;27,00;oui;40%
+3760256453995;Sneakers Coda blanc;Nordal;chaussures;blanc;38;119,99;non;
+3760772082877;Mocassins Wave camel;Brisa;chaussures;camel;42;60,99;non;
+3760374411815;Mocassins Delta blanc;Montclair;chaussures;blanc;36;73,00;oui;15 %
+3760320712027;Baskets Sierra bleu marine;Brisa;chaussures;marine;39;54,90;non;
+3760032873955;Pantalon tailleur Bora gris;Vestia;vêtements;gris;38;76,00;oui;15%
+3760666452502;Sac à dos Orion rouge;Brisa;accessoires;rouge;TU;32,90;oui;20 %
+3760214732711;Sneakers Coda blanc;Nordal;chaussures;blanc;41;119,99;non;
+3760586327522;Robe midi Atlas vert olive;Brisa;vêtements;olive;38;74,90;non;
+3760876149322;Montre Arca bleu marine;Vestia;Accessoires;marine;TU;14,90;oui;50%
+3760031956673;Bottines Terra blanc;Kaori;chaussures;blanc;45;106,00;non;
+3760314524988;Short Brio rouge;Nordal;vêtements;rouge;44;80.50;non;
+3760363221999;Sandales Lumen rouge;Kaori;chaussures;rouge;36;111,00;non;
+3760978291844;Jean slim Fjord noir;Vestia;vêtements;noir;46;42,50;non;
+3760876281534;Bottines Coda rouge;Nordal;chaussures;rouge;42;68,99;oui;10%
+3760629368291;Pantalon tailleur Zephyr blanc;Montclair;vêtements;blanc;34;39,50;non;
+3760911470169;Sneakers Arca beige;Kaori;chaussures;beige;36;128.50;oui;15 %
+3760800444240;Sneakers Coda blanc;Nordal;chaussures;blanc;43;119,99;oui;150%
+3760850251225;Baskets Sierra bleu marine;Brisa;chaussures;marine;43;54,90;non;
+3760648538996;Sandales Iris rouge;Vestia;chaussures;rouge;46;90.90;non;
+3760371951017;Sneakers Arca beige;Kaori;chaussures;beige;43;128,50;oui;15 %
+3760865657678;Derbies Mistral gris;Kaori;chaussures;gris;43;116,99;non;
+3760519916335;Bermuda Zephyr bleu marine;Brisa;vêtements;marine;42;97,99;non;
+3760090999741;Bottines Jade camel;Brisa;Chaussures;camel;47;56,00;non;
+3760792356682;Lunettes de soleil Echo beige;Kaori;Accessoires;beige;TU;27,50;non;
+3760376059466;Sandales Haze noir;Nordal;chaussures;noir;46;137,50;oui;25 %
+3760992225924;Jean slim Delta camel;Kaori;Vêtements;camel;42;60,00;non;
+3760778692476;Mocassins Wave camel;Brisa;chaussures;camel;38;60,99;non;
+3760818558144;Short Zephyr noir;Brisa;vêtements;noir;42;57,00;non;
+3760419172688;Bermuda Arca bleu marine;Kaori;vêtements;marine;42;43,50;non;
+3760241744268;Bermuda Zephyr bleu marine;Brisa;Vêtements;marine;36;97,99;non;
+3760306626829;Jean slim Delta camel;Kaori;vêtements;camel;44;60,00;non;
+3760787907646;Pantalon tailleur Urban gris;Kaori;Vêtements;gris;48;34,50;oui;10%
+3760187587899;Montre Pulse rouge;Montclair;accessoires;rouge;TU;14.00;non;
+3760091758927;Bottines Pulse beige;Montclair;chaussures;beige;45;136,99;non;
+3760714878780;Mocassins Nox rouge;Vestia;chaussures;rouge;37;117,00;non;
+3760552687254;Sneakers Arca beige;Kaori;Chaussures;beige;41;128,50;oui;15%
+37600ABC54270;Écharpe Tundra vert olive;Nordal;Accessoires;olive;;26,90;non;
+3760616632855;Short Reef rouge;Montclair;Vêtements;rouge;36;72,99;non;
+3760459593269;Robe midi Atlas vert olive;Brisa;vêtements;olive;48;74,90;non;
+3760273030476;Short Reef rouge;Montclair;vêtements;rouge;34;72,99;non;
+3760338657105;Jean slim Delta camel;Kaori;vêtements;camel;34;60,00;non;
+3760467355149;Robe midi Bora beige;Nordal;vêtements;beige;42;31.90;non;
+3760359584039;Écharpe Cirrus blanc;Nordal;accessoires;blanc;TU;16,99;oui;10 %
+3760184839731;Pantalon tailleur Bora gris;Vestia;vêtements;gris;48;76,00;oui;15 %
+3760351723160;Jupe plissée Quartz camel;Montclair;vêtements;camel;48;29.00;oui;25 %

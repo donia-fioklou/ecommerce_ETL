@@ -1,0 +1,4385 @@
+[
+ {
+  "ean": "3760416012215",
+  "name": "Chaussures de running Fjord blanc",
+  "category": "chaussures",
+  "size_eu": 39,
+  "price": "85.00",
+  "on_sale": false,
+  "supplier_ref": "B-40350"
+ },
+ {
+  "ean": "3760038158216",
+  "name": "BOTTINES TERRA BLANC",
+  "category": "chaussures",
+  "size_eu": "44",
+  "price": "106.00",
+  "on_sale": false,
+  "supplier_ref": "B-79309"
+ },
+ {
+  "ean": "3760123293297",
+  "name": "Derbies Mistral gris",
+  "category": "chaussures",
+  "size_eu": "42",
+  "price": 116.99,
+  "on_sale": false,
+  "supplier_ref": "B-13951"
+ },
+ {
+  "ean": "3760672843189",
+  "name": "Chaussures de running Flex blanc",
+  "category": "chaussures",
+  "size_eu": 46,
+  "price": 96.99,
+  "on_sale": false,
+  "supplier_ref": "B-65132"
+ },
+ {
+  "ean": "3760248001999",
+  "name": "JUPE PLISSÉE KILO ROUGE",
+  "category": "vetements",
+  "size_eu": 42,
+  "price": "42.99",
+  "on_sale": false,
+  "supplier_ref": "B-11298"
+ },
+ {
+  "ean": "3760745167563",
+  "name": "Pantalon chino Coda beige",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": "78,00€ (-30%)",
+  "on_sale": true,
+  "supplier_ref": "B-68531"
+ },
+ {
+  "ean": "3760269997745",
+  "name": "Bottines Coda rouge",
+  "category": "chaussures",
+  "size_eu": 47,
+  "price": "68.99€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-97374"
+ },
+ {
+  "ean": "3760348936535",
+  "name": "SHORT ZEPHYR NOIR",
+  "category": "vetements",
+  "size_eu": 40,
+  "price": "57.00",
+  "on_sale": false,
+  "supplier_ref": "B-13152"
+ },
+ {
+  "ean": "3760380631313",
+  "name": "Bottines Jade camel",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "56.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-48046"
+ },
+ {
+  "ean": "3760465183508",
+  "name": "BASKETS CIRRUS BLANC",
+  "category": "chaussures",
+  "size_eu": 37,
+  "price": "65.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-24049"
+ },
+ {
+  "ean": "3760631654023",
+  "name": "SANDALES IRIS ROUGE",
+  "category": "chaussures",
+  "size_eu": "44",
+  "price": "90.90 €",
+  "on_sale": false,
+  "supplier_ref": "B-80598"
+ },
+ {
+  "ean": "3760920414482",
+  "name": "MOCASSINS GALA NOIR",
+  "category": "chaussures",
+  "size_eu": 45,
+  "price": "60.99€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-56640"
+ },
+ {
+  "ean": "3760404385918",
+  "name": "Mocassins Nox rouge",
+  "category": "chaussures",
+  "size_eu": 47,
+  "price": -19.9,
+  "on_sale": false,
+  "supplier_ref": "B-19870"
+ },
+ {
+  "ean": "3760437493314",
+  "name": "BASKETS CIRRUS BLANC",
+  "category": "chaussures",
+  "size_eu": 47,
+  "price": "65.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-49684"
+ },
+ {
+  "ean": "3760901072663",
+  "name": "Bermuda Arca bleu marine",
+  "category": "vetements",
+  "size_eu": 46,
+  "price": 43.5,
+  "on_sale": false,
+  "supplier_ref": "B-74339"
+ },
+ {
+  "ean": "3760382226920",
+  "name": "SHORT BRIO ROUGE",
+  "category": "vetements",
+  "size_eu": "34",
+  "price": 80.5,
+  "on_sale": false,
+  "supplier_ref": "B-60882"
+ },
+ {
+  "ean": "3760779190674",
+  "name": "DERBIES MISTRAL GRIS",
+  "category": "chaussures",
+  "size_eu": 36,
+  "price": "116.99",
+  "on_sale": false,
+  "supplier_ref": "B-23935"
+ },
+ {
+  "ean": "3760123483575",
+  "name": "JUPE PLISSÉE QUARTZ CAMEL",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": "29,00€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-85916"
+ },
+ {
+  "ean": "3760130420372",
+  "name": "GANTS LUNA CAMEL",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "20,50",
+  "on_sale": false,
+  "supplier_ref": "B-35741"
+ },
+ {
+  "ean": "3760298590153",
+  "name": "ROBE MIDI BORA BEIGE",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": 31.9,
+  "on_sale": false,
+  "supplier_ref": "B-16437"
+ },
+ {
+  "ean": "3760414562477",
+  "name": "PANTALON TAILLEUR SOLIS CAMEL",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": "85,99€ (-30%)",
+  "on_sale": true,
+  "supplier_ref": "B-58407"
+ },
+ {
+  "ean": "3760729880020",
+  "name": "Jupe plissée Quartz camel",
+  "category": "vetements",
+  "size_eu": 42,
+  "price": "29.00€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-53481"
+ },
+ {
+  "ean": "3760976884703",
+  "name": "PANTALON CARGO ARCA GRIS",
+  "category": "vetements",
+  "size_eu": 46,
+  "price": 41.5,
+  "on_sale": false,
+  "supplier_ref": "B-97474"
+ },
+ {
+  "ean": "3760337526556",
+  "name": "MOCASSINS DELTA BLANC",
+  "category": "chaussures",
+  "size_eu": 43,
+  "price": "73.00€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-57942"
+ },
+ {
+  "ean": "3760793173912",
+  "name": "BONNET ZENITH BLEU MARINE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "43.00€ (-20%)",
+  "on_sale": true,
+  "supplier_ref": "B-47622"
+ },
+ {
+  "ean": "3760130241151",
+  "name": "Mocassins Gala rouge",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": 74.5,
+  "on_sale": false,
+  "supplier_ref": "B-32931"
+ },
+ {
+  "ean": "3760256453995",
+  "name": "Sneakers Coda blanc",
+  "category": "chaussures",
+  "size_eu": "40",
+  "price": "119,99",
+  "on_sale": false,
+  "supplier_ref": "B-23430"
+ },
+ {
+  "ean": "3760801577107",
+  "name": "BOTTINES PULSE BEIGE",
+  "category": "chaussures",
+  "size_eu": 42,
+  "price": "136.99",
+  "on_sale": false,
+  "supplier_ref": "B-40439"
+ },
+ {
+  "ean": "3760717914775",
+  "name": "JEAN SLIM NOX BLANC",
+  "category": "vetements",
+  "size_eu": 44,
+  "price": "36,50€ (-30%)",
+  "on_sale": true,
+  "supplier_ref": "B-31612"
+ },
+ {
+  "ean": "3760876966073",
+  "name": "SANDALES IRIS ROUGE",
+  "category": "chaussures",
+  "size_eu": 47,
+  "price": "90,90",
+  "on_sale": false,
+  "supplier_ref": "B-76764"
+ },
+ {
+  "ean": "3760280266240",
+  "name": "Jean slim Velvet rouge",
+  "category": "vetements",
+  "size_eu": "36",
+  "price": "21.00",
+  "on_sale": false,
+  "supplier_ref": "B-81196"
+ },
+ {
+  "ean": "3760210237029",
+  "name": "Mocassins Alba vert olive",
+  "category": "chaussures",
+  "size_eu": 42,
+  "price": "85.90€ (-20%)",
+  "on_sale": true,
+  "supplier_ref": "B-55696"
+ },
+ {
+  "ean": "3760076307942",
+  "name": "PANTALON TAILLEUR JADE BLANC",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": "33.50",
+  "on_sale": false,
+  "supplier_ref": "B-89251"
+ },
+ {
+  "ean": "3760608815792",
+  "name": "Ceinture Wave camel",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "52.00",
+  "on_sale": false,
+  "supplier_ref": "B-20407"
+ },
+ {
+  "ean": "3760117304541",
+  "name": "BOTTINES TUNDRA CAMEL",
+  "category": "chaussures",
+  "size_eu": 43,
+  "price": "131,00",
+  "on_sale": false,
+  "supplier_ref": "B-24805"
+ },
+ {
+  "ean": "3760071478401",
+  "name": "SAC À DOS ZEPHYR BLANC",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "27.90 €",
+  "on_sale": false,
+  "supplier_ref": "B-16234"
+ },
+ {
+  "ean": "3760377902952",
+  "name": "Pantalon tailleur Bora gris",
+  "category": "vetements",
+  "size_eu": 44,
+  "price": "76,00€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-51045"
+ },
+ {
+  "ean": "3760764121799",
+  "name": "Sandales Iris rouge",
+  "category": "chaussures",
+  "size_eu": 44,
+  "price": "90,90",
+  "on_sale": false,
+  "supplier_ref": "B-24156"
+ },
+ {
+  "ean": "3760761258757",
+  "name": "Bottines Jade camel",
+  "category": "chaussures",
+  "size_eu": 43,
+  "price": 56.0,
+  "on_sale": false,
+  "supplier_ref": "B-26797"
+ },
+ {
+  "ean": "3760841431698",
+  "name": "Jupe plissée Cobalt rouge",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": "54.00€ (-30%)",
+  "on_sale": true,
+  "supplier_ref": "B-18955"
+ },
+ {
+  "ean": "3760732491435",
+  "name": "MOCASSINS ZENITH NOIR",
+  "category": "chaussures",
+  "size_eu": "45",
+  "price": "66.50",
+  "on_sale": false,
+  "supplier_ref": "B-51716"
+ },
+ {
+  "ean": "3760303859428",
+  "name": "Mocassins Nox rouge",
+  "category": "chaussures",
+  "size_eu": "44",
+  "price": "117.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-52868"
+ },
+ {
+  "ean": "3760468353687",
+  "name": "Short Zephyr noir",
+  "category": "vetements",
+  "size_eu": "48",
+  "price": "57.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-61220"
+ },
+ {
+  "ean": "3760313270329",
+  "name": "Short Prism beige",
+  "category": "vetements",
+  "size_eu": 44,
+  "price": "83.90",
+  "on_sale": false,
+  "supplier_ref": "B-81571"
+ },
+ {
+  "ean": "3760307401807",
+  "name": "BONNET EMBER ROUGE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": 24.5,
+  "on_sale": false,
+  "supplier_ref": "B-96681"
+ },
+ {
+  "ean": "3760123324489",
+  "name": "DERBIES MISTRAL GRIS",
+  "category": "chaussures",
+  "size_eu": 39,
+  "price": "116.99",
+  "on_sale": false,
+  "supplier_ref": "B-65784"
+ },
+ {
+  "ean": "3760126602539",
+  "name": "Robe midi Coda gris",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": 98.5,
+  "on_sale": false,
+  "supplier_ref": "B-49655"
+ },
+ {
+  "ean": "3760498196544",
+  "name": "Pantalon chino Velvet beige",
+  "category": "vetements",
+  "size_eu": "38",
+  "price": "84.99",
+  "on_sale": false,
+  "supplier_ref": "B-98688"
+ },
+ {
+  "ean": "3760070059397",
+  "name": "CHAUSSURES DE RUNNING FLEX BLANC",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "96.99",
+  "on_sale": false,
+  "supplier_ref": "B-16544"
+ },
+ {
+  "ean": "3760477883298",
+  "name": "Jean slim Nox blanc",
+  "category": "vetements",
+  "size_eu": "38",
+  "price": "36.50€ (-30%)",
+  "on_sale": true,
+  "supplier_ref": "B-34564"
+ },
+ {
+  "ean": "3760705508924",
+  "name": "Pantalon cargo Aero blanc",
+  "category": "vetements",
+  "size_eu": 40,
+  "price": 70.99,
+  "on_sale": false,
+  "supplier_ref": "B-26072"
+ },
+ {
+  "ean": "3760782458914",
+  "name": "Bonnet Reef camel",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": 54.9,
+  "on_sale": false,
+  "supplier_ref": "B-30117"
+ },
+ {
+  "ean": "3760083630927",
+  "name": "Robe midi Bora beige",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": "31,90",
+  "on_sale": false,
+  "supplier_ref": "B-14306"
+ },
+ {
+  "ean": "3760439516400",
+  "name": "Baskets Cirrus blanc",
+  "category": "chaussures",
+  "size_eu": 42,
+  "price": "65.99",
+  "on_sale": false,
+  "supplier_ref": "B-42178"
+ },
+ {
+  "ean": "3760560103036",
+  "name": "LUNETTES DE SOLEIL YUCCA VERT OLIVE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "27.00€ (-40%)",
+  "on_sale": true,
+  "supplier_ref": "B-46044"
+ },
+ {
+  "ean": "3760427207440",
+  "name": "DERBIES ECHO VERT OLIVE",
+  "category": "chaussures",
+  "size_eu": "36",
+  "price": "50,00 €",
+  "on_sale": false,
+  "supplier_ref": "B-79329"
+ },
+ {
+  "ean": "3760688010728",
+  "name": "Sneakers Arca beige",
+  "category": "chaussures",
+  "size_eu": 45,
+  "price": "128.50€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-49816"
+ },
+ {
+  "ean": "3760487335336",
+  "name": "BERMUDA ZEPHYR BLEU MARINE",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": "97.99",
+  "on_sale": false,
+  "supplier_ref": "B-72981"
+ },
+ {
+  "ean": "3760804618197",
+  "name": "SAC À DOS BORA NOIR",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "39.00€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-93217"
+ },
+ {
+  "ean": "3760897367743",
+  "name": "Pantalon cargo Aero blanc",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": 70.99,
+  "on_sale": false,
+  "supplier_ref": "B-60216"
+ },
+ {
+  "ean": "3760468677882",
+  "name": "LUNETTES DE SOLEIL IRIS ROUGE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "16.00€ (-20%)",
+  "on_sale": true,
+  "supplier_ref": "B-24613"
+ },
+ {
+  "ean": "3760911470169",
+  "name": "SNEAKERS ARCA BEIGE",
+  "category": "chaussures",
+  "size_eu": "36",
+  "price": "128.50€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-99481"
+ },
+ {
+  "ean": "3760506813067",
+  "name": "Pantalon cargo Arca gris",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": "41,50",
+  "on_sale": false,
+  "supplier_ref": "B-20226"
+ },
+ {
+  "ean": "3760436043817",
+  "name": "JUPE PLISSÉE ZEPHYR VERT OLIVE",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": 33.5,
+  "on_sale": false,
+  "supplier_ref": "B-10636"
+ },
+ {
+  "ean": "3760386914007",
+  "name": "Écharpe Cirrus beige",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "37.50",
+  "on_sale": false,
+  "supplier_ref": "B-16323"
+ },
+ {
+  "ean": "3760359182488",
+  "name": "Robe midi Vega noir",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": "22,50€ (-40%)",
+  "on_sale": true,
+  "supplier_ref": "B-35120"
+ },
+ {
+  "ean": "3760992225924",
+  "name": "JEAN SLIM DELTA CAMEL",
+  "category": "vetements",
+  "size_eu": 42,
+  "price": "60.00",
+  "on_sale": false,
+  "supplier_ref": "B-15941"
+ },
+ {
+  "ean": "3760515118030",
+  "name": "BOTTINES TERRA BLANC",
+  "category": "chaussures",
+  "size_eu": 40,
+  "price": 106.0,
+  "on_sale": false,
+  "supplier_ref": "B-63354"
+ },
+ {
+  "ean": "3760363221999",
+  "name": "Sandales Lumen rouge",
+  "category": "chaussures",
+  "size_eu": 38,
+  "price": 111.0,
+  "on_sale": false,
+  "supplier_ref": "B-13173"
+ },
+ {
+  "ean": "3760721299097",
+  "name": "Short Urban bleu marine",
+  "category": "vetements",
+  "size_eu": 42,
+  "price": 90.5,
+  "on_sale": false,
+  "supplier_ref": "B-41315"
+ },
+ {
+  "ean": "3760772082877",
+  "name": "Mocassins Wave camel",
+  "category": "chaussures",
+  "size_eu": 42,
+  "price": "60.99",
+  "on_sale": false,
+  "supplier_ref": "B-40609"
+ },
+ {
+  "ean": "3760555019748",
+  "name": "SHORT PULSE ROUGE",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": "79.99",
+  "on_sale": false,
+  "supplier_ref": "B-47046"
+ },
+ {
+  "ean": "3760214732711",
+  "name": "Sneakers Coda blanc",
+  "category": "chaussures",
+  "size_eu": 40,
+  "price": "119.99",
+  "on_sale": false,
+  "supplier_ref": "B-61966"
+ },
+ {
+  "ean": "3760672133648",
+  "name": "Sneakers Arca beige",
+  "category": "chaussures",
+  "size_eu": "40",
+  "price": "128.50€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-46596"
+ },
+ {
+  "ean": "3760300687161",
+  "name": "PANTALON TAILLEUR JADE BLANC",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": "33,50",
+  "on_sale": false,
+  "supplier_ref": "B-47395"
+ },
+ {
+  "ean": "3760414008227",
+  "name": "SHORT PULSE ROUGE",
+  "category": "vetements",
+  "size_eu": 44,
+  "price": 79.99,
+  "on_sale": false,
+  "supplier_ref": "B-10386"
+ },
+ {
+  "ean": "3760017716680",
+  "name": "Short Reef vert olive",
+  "category": "vetements",
+  "size_eu": 36,
+  "price": "70.99",
+  "on_sale": false,
+  "supplier_ref": "B-65696"
+ },
+ {
+  "ean": "3760178048828",
+  "name": "Sandales Haze noir",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "137.50€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-57734"
+ },
+ {
+  "ean": "3760607279175",
+  "name": "JUPE PLISSÉE ZEPHYR VERT OLIVE",
+  "category": "vetements",
+  "size_eu": 36,
+  "price": "33.50",
+  "on_sale": false,
+  "supplier_ref": "B-13443"
+ },
+ {
+  "ean": "3760671938312",
+  "name": "SHORT MISTRAL BLANC",
+  "category": "vetements",
+  "size_eu": 36,
+  "price": "23.00",
+  "on_sale": false,
+  "supplier_ref": "B-24805"
+ },
+ {
+  "ean": "3760210824328",
+  "name": "Gants Aero camel",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "51.50 €",
+  "on_sale": false,
+  "supplier_ref": "B-81785"
+ },
+ {
+  "ean": "3760267842641",
+  "name": "JEAN SLIM FJORD NOIR",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": 42.5,
+  "on_sale": false,
+  "supplier_ref": "B-44484"
+ },
+ {
+  "ean": "3760441045400",
+  "name": "CEINTURE NOVA VERT OLIVE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "55.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-28983"
+ },
+ {
+  "ean": "3760529697422",
+  "name": "Short Zephyr noir",
+  "category": "vetements",
+  "size_eu": 44,
+  "price": "57.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-90778"
+ },
+ {
+  "ean": "3760190479709",
+  "name": "CEINTURE CODA BLEU MARINE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "9.90€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-16629"
+ },
+ {
+  "ean": "3760466179883",
+  "name": "CASQUETTE REEF BLANC",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "37.90",
+  "on_sale": false,
+  "supplier_ref": "B-78271"
+ },
+ {
+  "ean": "3760287901373",
+  "name": "CHAUSSURES DE RUNNING TUNDRA GRIS",
+  "category": "chaussures",
+  "size_eu": 45,
+  "price": 144.0,
+  "on_sale": false,
+  "supplier_ref": "B-40008"
+ },
+ {
+  "ean": "3760638225479",
+  "name": "MOCASSINS DELTA BLANC",
+  "category": "chaussures",
+  "size_eu": 46,
+  "price": "73.00€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-76550"
+ },
+ {
+  "ean": "3760928329214",
+  "name": "Sandales Lumen rouge",
+  "category": "chaussures",
+  "size_eu": "40",
+  "price": "111.00",
+  "on_sale": false,
+  "supplier_ref": "B-38406"
+ },
+ {
+  "ean": "3760005495238",
+  "name": "Baskets Sierra bleu marine",
+  "category": "chaussures",
+  "size_eu": "47",
+  "price": "54,90 €",
+  "on_sale": false,
+  "supplier_ref": "B-20897"
+ },
+ {
+  "ean": "3760778692476",
+  "name": "Mocassins Wave camel",
+  "category": "chaussures",
+  "size_eu": 38,
+  "price": "60.99",
+  "on_sale": false,
+  "supplier_ref": "B-94938"
+ },
+ {
+  "ean": "3760374424907",
+  "name": "Chaussures de running Tundra gris",
+  "category": "chaussures",
+  "size_eu": 47,
+  "price": "144.00",
+  "on_sale": false,
+  "supplier_ref": "B-47363"
+ },
+ {
+  "ean": "3760558360885",
+  "name": "Chaussettes Solis vert olive",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": 52.0,
+  "on_sale": false,
+  "supplier_ref": "B-56031"
+ },
+ {
+  "ean": "3760175434174",
+  "name": "SAC À DOS ALBA VERT OLIVE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "43.50",
+  "on_sale": false,
+  "supplier_ref": "B-32948"
+ },
+ {
+  "ean": "3760921186456",
+  "name": "Portefeuille Orion vert olive",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "54.99",
+  "on_sale": false,
+  "supplier_ref": "B-44199"
+ },
+ {
+  "ean": "3760978291844",
+  "name": "Jean slim Fjord noir",
+  "category": "vetements",
+  "size_eu": 46,
+  "price": "42.50",
+  "on_sale": false,
+  "supplier_ref": "B-18808"
+ },
+ {
+  "ean": "3760677058441",
+  "name": "MOCASSINS WAVE CAMEL",
+  "category": "chaussures",
+  "size_eu": 47,
+  "price": 60.99,
+  "on_sale": false,
+  "supplier_ref": "B-65342"
+ },
+ {
+  "ean": "3760312683939",
+  "name": "Baskets Cirrus blanc",
+  "category": "chaussures",
+  "size_eu": 44,
+  "price": 65.99,
+  "on_sale": false,
+  "supplier_ref": "B-29860"
+ },
+ {
+  "ean": "376084473694",
+  "name": "Mocassins Gala rouge",
+  "category": "chaussures",
+  "size_eu": 44,
+  "price": "74.50",
+  "on_sale": false,
+  "supplier_ref": "B-54241"
+ },
+ {
+  "ean": "3760389232542",
+  "name": "Gants Terra vert olive",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": null,
+  "on_sale": true,
+  "supplier_ref": "B-58141"
+ },
+ {
+  "ean": "3760987240529",
+  "name": "CHAUSSETTES GALA BLANC",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "56,50",
+  "on_sale": false,
+  "supplier_ref": "B-76170"
+ },
+ {
+  "ean": "3760376864237",
+  "name": "Écharpe Jade rouge",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": 53.99,
+  "on_sale": false,
+  "supplier_ref": "B-39112"
+ },
+ {
+  "ean": "3760326680658",
+  "name": "BOTTINES TERRA BLANC",
+  "category": "chaussures",
+  "size_eu": 47,
+  "price": "106.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-53339"
+ },
+ {
+  "ean": "3760026956107",
+  "name": "Robe midi Coda gris",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": "98.50 €",
+  "on_sale": false,
+  "supplier_ref": "B-43820"
+ },
+ {
+  "ean": "3760362617137",
+  "name": "SANDALES HAZE NOIR",
+  "category": "chaussures",
+  "size_eu": 47,
+  "price": "137,50€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-26984"
+ },
+ {
+  "ean": "3760727973526",
+  "name": "SHORT ZENITH CAMEL",
+  "category": "vetements",
+  "size_eu": 40,
+  "price": "84,00€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-49095"
+ },
+ {
+  "ean": "3760723585921",
+  "name": "ROBE MIDI ARCA BEIGE",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": "54.50",
+  "on_sale": false,
+  "supplier_ref": "B-21901"
+ },
+ {
+  "ean": "3760758666671",
+  "name": "PANTALON CHINO VELVET BEIGE",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": "84.99",
+  "on_sale": false,
+  "supplier_ref": "B-91654"
+ },
+ {
+  "ean": "3760751901786",
+  "name": "Lunettes de soleil Onyx noir",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "34,99 €",
+  "on_sale": false,
+  "supplier_ref": "B-25040"
+ },
+ {
+  "ean": "3760838841509",
+  "name": "SHORT MISTRAL BLANC",
+  "category": "vetements",
+  "size_eu": "40",
+  "price": 23.0,
+  "on_sale": false,
+  "supplier_ref": "B-54104"
+ },
+ {
+  "ean": "3760098784813",
+  "name": "MOCASSINS ZENITH NOIR",
+  "category": "chaussures",
+  "size_eu": 39,
+  "price": "66,50",
+  "on_sale": false,
+  "supplier_ref": "B-13771"
+ },
+ {
+  "ean": "3760198972790",
+  "name": "SANDALES LUMEN ROUGE",
+  "category": "chaussures",
+  "size_eu": 43,
+  "price": "111.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-98423"
+ },
+ {
+  "ean": "3760369067188",
+  "name": "SHORT REEF ROUGE",
+  "category": "vetements",
+  "size_eu": 44,
+  "price": "72.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-19951"
+ },
+ {
+  "ean": "3760599651096",
+  "name": "Mocassins Gala noir",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "60,99€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-38630"
+ },
+ {
+  "ean": "3760565826527",
+  "name": "SAC À DOS LUNA CAMEL",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": 19.0,
+  "on_sale": false,
+  "supplier_ref": "B-28064"
+ },
+ {
+  "ean": "3760142443826",
+  "name": "Bermuda Arca bleu marine",
+  "category": "vetements",
+  "size_eu": "48",
+  "price": "43.50",
+  "on_sale": false,
+  "supplier_ref": "B-64399"
+ },
+ {
+  "ean": "3760851910169",
+  "name": "BASKETS SIERRA BLEU MARINE",
+  "category": "chaussures",
+  "size_eu": 44,
+  "price": "54.90",
+  "on_sale": false,
+  "supplier_ref": "B-50841"
+ },
+ {
+  "ean": "3760792887247",
+  "name": "PANTALON CARGO REEF ROUGE",
+  "category": "vetements",
+  "size_eu": 46,
+  "price": 59.0,
+  "on_sale": false,
+  "supplier_ref": "B-63456"
+ },
+ {
+  "ean": "3760712217147",
+  "name": "Lunettes de soleil Quartz gris",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "40.90 €",
+  "on_sale": false,
+  "supplier_ref": "B-11341"
+ },
+ {
+  "ean": "3760888214360",
+  "name": "Montre Solis noir",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "57.50€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-36927"
+ },
+ {
+  "ean": "3760940362176",
+  "name": "Bermuda Zephyr bleu marine",
+  "category": "vetements",
+  "size_eu": 46,
+  "price": "97.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-98458"
+ },
+ {
+  "ean": "3760268122858",
+  "name": "JEAN SLIM VELVET ROUGE",
+  "category": "vetements",
+  "size_eu": "44",
+  "price": "21.00",
+  "on_sale": false,
+  "supplier_ref": "B-48288"
+ },
+ {
+  "ean": "3760067279708",
+  "name": "JEAN SLIM JADE VERT OLIVE",
+  "category": "vetements",
+  "size_eu": "NC",
+  "price": "33,00",
+  "on_sale": false,
+  "supplier_ref": "B-15918"
+ },
+ {
+  "ean": "3760179838510",
+  "name": "Jupe plissée Zephyr vert olive",
+  "category": "vetements",
+  "size_eu": "42",
+  "price": "33,50",
+  "on_sale": false,
+  "supplier_ref": "B-52145"
+ },
+ {
+  "ean": "3760745595526",
+  "name": "Sac à dos Solis bleu marine",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "35.99€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-78476"
+ },
+ {
+  "ean": "3760164068366",
+  "name": "JUPE PLISSÉE EMBER BLEU MARINE",
+  "category": "vetements",
+  "size_eu": 36,
+  "price": "57,90",
+  "on_sale": false,
+  "supplier_ref": "B-67634"
+ },
+ {
+  "ean": "3760415601434",
+  "name": "Mocassins Delta blanc",
+  "category": "chaussures",
+  "size_eu": 40,
+  "price": "73.00€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-60869"
+ },
+ {
+  "ean": "3760196631514",
+  "name": "BOTTINES PULSE BEIGE",
+  "category": "chaussures",
+  "size_eu": 43,
+  "price": "136.99",
+  "on_sale": false,
+  "supplier_ref": "B-65159"
+ },
+ {
+  "ean": "3760760488568",
+  "name": "Chaussures de running Tundra gris",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": 144.0,
+  "on_sale": false,
+  "supplier_ref": "B-62618"
+ },
+ {
+  "ean": "3760865657678",
+  "name": "Derbies Mistral gris",
+  "category": "chaussures",
+  "size_eu": 43,
+  "price": "116.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-17601"
+ },
+ {
+  "ean": "3760421204940",
+  "name": "CEINTURE SOLIS ROUGE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "18.99€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-72063"
+ },
+ {
+  "ean": "3760025543292",
+  "name": "JEAN SLIM NOX BLANC",
+  "category": "vetements",
+  "size_eu": null,
+  "price": "36.50€ (-30%)",
+  "on_sale": true,
+  "supplier_ref": "B-21656"
+ },
+ {
+  "ean": "3760635410656",
+  "name": "MOCASSINS GALA NOIR",
+  "category": "chaussures",
+  "size_eu": 38,
+  "price": "60.99€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-98989"
+ },
+ {
+  "ean": "3760700612787",
+  "name": "Montre Quartz noir",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "48.00€ (-50%)",
+  "on_sale": true,
+  "supplier_ref": "B-51396"
+ },
+ {
+  "ean": "3760082876517",
+  "name": "BOTTINES TUNDRA CAMEL",
+  "category": "chaussures",
+  "size_eu": 36,
+  "price": "131.00",
+  "on_sale": false,
+  "supplier_ref": "B-20933"
+ },
+ {
+  "ean": "3760760488568",
+  "name": "Chaussures de running Tundra gris",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": 144.0,
+  "on_sale": false,
+  "supplier_ref": "B-62618"
+ },
+ {
+  "ean": "3760111652303",
+  "name": "ÉCHARPE AERO ROUGE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "25,99 €",
+  "on_sale": false,
+  "supplier_ref": "B-96382"
+ },
+ {
+  "ean": "3760118405407",
+  "name": "MONTRE BORA BLEU MARINE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "29.99€ (-40%)",
+  "on_sale": true,
+  "supplier_ref": "B-36997"
+ },
+ {
+  "ean": "3760981736493",
+  "name": "BOTTINES JADE CAMEL",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "56.00",
+  "on_sale": false,
+  "supplier_ref": "B-74757"
+ },
+ {
+  "ean": "3760029357109",
+  "name": "Mocassins Wave camel",
+  "category": "chaussures",
+  "size_eu": 37,
+  "price": "60.99",
+  "on_sale": false,
+  "supplier_ref": "B-11146"
+ },
+ {
+  "ean": "3760798525501",
+  "name": "Gants Quartz gris",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": 33.5,
+  "on_sale": false,
+  "supplier_ref": "B-69783"
+ },
+ {
+  "ean": "3760022399182",
+  "name": "Mocassins Nox rouge",
+  "category": "chaussures",
+  "size_eu": "36",
+  "price": "117.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-65854"
+ },
+ {
+  "ean": "3760078659407",
+  "name": "Chaussures de running Fjord blanc",
+  "category": "chaussures",
+  "size_eu": 44,
+  "price": 85.0,
+  "on_sale": false,
+  "supplier_ref": "B-97369"
+ },
+ {
+  "ean": "3760637796185",
+  "name": "CHAUSSURES DE RUNNING FLEX BLANC",
+  "category": "chaussures",
+  "size_eu": 44,
+  "price": "96.99",
+  "on_sale": false,
+  "supplier_ref": "B-35396"
+ },
+ {
+  "ean": "3760358522865",
+  "name": "MOCASSINS GALA NOIR",
+  "category": "chaussures",
+  "size_eu": 36,
+  "price": "60.99€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-15711"
+ },
+ {
+  "ean": "3760038276200",
+  "name": "PANTALON CHINO LUNA BLEU MARINE",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": 32.9,
+  "on_sale": false,
+  "supplier_ref": "B-24021"
+ },
+ {
+  "ean": "3760416012215",
+  "name": "Chaussures de running Fjord blanc",
+  "category": "chaussures",
+  "size_eu": 39,
+  "price": "85.00",
+  "on_sale": false,
+  "supplier_ref": "B-40350"
+ },
+ {
+  "ean": "3760147800457",
+  "name": "Mocassins Delta blanc",
+  "category": "chaussures",
+  "size_eu": 37,
+  "price": "73.00€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-47162"
+ },
+ {
+  "ean": "3760290888654",
+  "name": "SAC À DOS DUNE GRIS",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "42.50€ (-20%)",
+  "on_sale": true,
+  "supplier_ref": "B-73267"
+ },
+ {
+  "ean": "3760443617827",
+  "name": "BOTTINES CODA ROUGE",
+  "category": "chaussures",
+  "size_eu": 47,
+  "price": "68.99€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-32422"
+ },
+ {
+  "ean": "3760274281006",
+  "name": "Mocassins Nox rouge",
+  "category": "chaussures",
+  "size_eu": 40,
+  "price": "117.00",
+  "on_sale": false,
+  "supplier_ref": "B-21099"
+ },
+ {
+  "ean": "3760338958554",
+  "name": "ROBE MIDI ARCA BEIGE",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": 54.5,
+  "on_sale": false,
+  "supplier_ref": "B-93144"
+ },
+ {
+  "ean": "3760602264145",
+  "name": "JEAN SLIM DELTA CAMEL",
+  "category": "vetements",
+  "size_eu": "46",
+  "price": "60.00",
+  "on_sale": false,
+  "supplier_ref": "B-50516"
+ },
+ {
+  "ean": "3760079786584",
+  "name": "Pantalon chino Velvet beige",
+  "category": "vetements",
+  "size_eu": "34",
+  "price": "84.99",
+  "on_sale": false,
+  "supplier_ref": "B-98978"
+ },
+ {
+  "ean": "3760728953138",
+  "name": "Pantalon chino Luna bleu marine",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": "32.90",
+  "on_sale": false,
+  "supplier_ref": "B-58704"
+ },
+ {
+  "ean": "3760030203693",
+  "name": "PANTALON TAILLEUR PRISM BEIGE",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": "94.90",
+  "on_sale": false,
+  "supplier_ref": "B-58285"
+ },
+ {
+  "ean": "3760629344295",
+  "name": "MOCASSINS ZENITH NOIR",
+  "category": "chaussures",
+  "size_eu": 37,
+  "price": "66.50",
+  "on_sale": false,
+  "supplier_ref": "B-36930"
+ },
+ {
+  "ean": "3760113924057",
+  "name": "Baskets Sierra bleu marine",
+  "category": "chaussures",
+  "size_eu": 38,
+  "price": "54.90",
+  "on_sale": false,
+  "supplier_ref": "B-46399"
+ },
+ {
+  "ean": "3760062329576",
+  "name": "Bottines Tundra camel",
+  "category": "chaussures",
+  "size_eu": 37,
+  "price": "131.00",
+  "on_sale": false,
+  "supplier_ref": "B-25621"
+ },
+ {
+  "ean": "3760772928472",
+  "name": "GANTS FJORD VERT OLIVE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "20.90",
+  "on_sale": false,
+  "supplier_ref": "B-29797"
+ },
+ {
+  "ean": "3760800444240",
+  "name": "Sneakers Coda blanc",
+  "category": "chaussures",
+  "size_eu": 43,
+  "price": 119.99,
+  "on_sale": false,
+  "supplier_ref": "B-33501"
+ },
+ {
+  "ean": "3760029426362",
+  "name": "LUNETTES DE SOLEIL SIERRA GRIS",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "20,00€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-62324"
+ },
+ {
+  "ean": "3760256083970",
+  "name": "Chaussures de running Cobalt bleu marine",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "120,99 €",
+  "on_sale": false,
+  "supplier_ref": "B-22702"
+ },
+ {
+  "ean": "3760175065804",
+  "name": "Short Urban bleu marine",
+  "category": "vetements",
+  "size_eu": "48",
+  "price": 90.5,
+  "on_sale": false,
+  "supplier_ref": "B-71854"
+ },
+ {
+  "ean": "3760662604653",
+  "name": "Bottines Tundra camel",
+  "category": "chaussures",
+  "size_eu": 46,
+  "price": "131.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-26305"
+ },
+ {
+  "ean": "3760616784110",
+  "name": "Short Pulse rouge",
+  "category": "vetements",
+  "size_eu": 36,
+  "price": "79.99",
+  "on_sale": false,
+  "supplier_ref": "B-74122"
+ },
+ {
+  "ean": "3760447354285",
+  "name": "SHORT ZENITH CAMEL",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": "84.00€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-97080"
+ },
+ {
+  "ean": "3760589219787",
+  "name": "Bonnet Bora noir",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "17.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-71659"
+ },
+ {
+  "ean": "3760352867979",
+  "name": "Gants Flex camel",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "43.50 €",
+  "on_sale": false,
+  "supplier_ref": "B-75338"
+ },
+ {
+  "ean": "3760750890661",
+  "name": "Pantalon tailleur Prism beige",
+  "category": "vetements",
+  "size_eu": 42,
+  "price": "94,90 €",
+  "on_sale": false,
+  "supplier_ref": "B-79183"
+ },
+ {
+  "ean": "3760714878780",
+  "name": "MOCASSINS NOX ROUGE",
+  "category": "chaussures",
+  "size_eu": 37,
+  "price": "117.00",
+  "on_sale": false,
+  "supplier_ref": "B-60727"
+ },
+ {
+  "ean": "3760661555741",
+  "name": "Sneakers Coda blanc",
+  "category": "chaussures",
+  "size_eu": 39,
+  "price": 119.99,
+  "on_sale": false,
+  "supplier_ref": "B-26699"
+ },
+ {
+  "ean": "3760377963748",
+  "name": "MOCASSINS DELTA BLANC",
+  "category": "chaussures",
+  "size_eu": 40,
+  "price": "73.00€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-38525"
+ },
+ {
+  "ean": "3760954312716",
+  "name": "BASKETS CIRRUS BLANC",
+  "category": "chaussures",
+  "size_eu": 39,
+  "price": "65,99",
+  "on_sale": false,
+  "supplier_ref": "B-66068"
+ },
+ {
+  "ean": "3760192360548",
+  "name": "PANTALON TAILLEUR SOLIS CAMEL",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": "85.99€ (-30%)",
+  "on_sale": true,
+  "supplier_ref": "B-25523"
+ },
+ {
+  "ean": "3760933528565",
+  "name": "JEAN SLIM FJORD NOIR",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": "42.50",
+  "on_sale": false,
+  "supplier_ref": "B-16151"
+ },
+ {
+  "ean": "3760305477163",
+  "name": "DERBIES ECHO VERT OLIVE",
+  "category": "chaussures",
+  "size_eu": "43",
+  "price": "50.00",
+  "on_sale": false,
+  "supplier_ref": "B-99169"
+ },
+ {
+  "ean": "3760314923217",
+  "name": "Short Urban bleu marine",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": "90,50",
+  "on_sale": false,
+  "supplier_ref": "B-85379"
+ },
+ {
+  "ean": "3760390273466",
+  "name": "Casquette Sierra blanc",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "51,00 €",
+  "on_sale": false,
+  "supplier_ref": "B-18964"
+ },
+ {
+  "ean": "3760965128986",
+  "name": "Bottines Tundra camel",
+  "category": "chaussures",
+  "size_eu": 46,
+  "price": "131.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-51608"
+ },
+ {
+  "ean": "3760908573958",
+  "name": "Bermuda Zephyr bleu marine",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": 97.99,
+  "on_sale": false,
+  "supplier_ref": "B-27900"
+ },
+ {
+  "ean": "3760083317774",
+  "name": "BONNET TUNDRA BLANC",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "57,90€ (-40%)",
+  "on_sale": true,
+  "supplier_ref": "B-69421"
+ },
+ {
+  "ean": "3760079616300",
+  "name": "JUPE PLISSÉE ZEPHYR VERT OLIVE",
+  "category": "vetements",
+  "size_eu": 40,
+  "price": "33.50",
+  "on_sale": false,
+  "supplier_ref": "B-85101"
+ },
+ {
+  "ean": "3760648096120",
+  "name": "Lunettes de soleil Dune bleu marine",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "22,00 €",
+  "on_sale": false,
+  "supplier_ref": "B-68250"
+ },
+ {
+  "ean": "3760250950223",
+  "name": "ROBE MIDI ATLAS VERT OLIVE",
+  "category": "vetements",
+  "size_eu": 42,
+  "price": 74.9,
+  "on_sale": false,
+  "supplier_ref": "B-81635"
+ },
+ {
+  "ean": "3760748931895",
+  "name": "PANTALON CARGO REEF ROUGE",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": "59,00",
+  "on_sale": false,
+  "supplier_ref": "B-65999"
+ },
+ {
+  "ean": "3760187587899",
+  "name": "Montre Pulse rouge",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "14.00",
+  "on_sale": false,
+  "supplier_ref": "B-48583"
+ },
+ {
+  "ean": "3760648538996",
+  "name": "SANDALES IRIS ROUGE",
+  "category": "chaussures",
+  "size_eu": 46,
+  "price": 90.9,
+  "on_sale": false,
+  "supplier_ref": "B-46487"
+ },
+ {
+  "ean": "3760467355149",
+  "name": "Robe midi Bora beige",
+  "category": "vetements",
+  "size_eu": "42",
+  "price": "31.90 €",
+  "on_sale": false,
+  "supplier_ref": "B-61301"
+ },
+ {
+  "ean": "3760627229051",
+  "name": "Portefeuille Zephyr gris",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "18.99",
+  "on_sale": false,
+  "supplier_ref": "B-48862"
+ },
+ {
+  "ean": "3760184760127",
+  "name": "Bonnet Terra vert olive",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "11,00",
+  "on_sale": false,
+  "supplier_ref": "B-97258"
+ },
+ {
+  "ean": "3760513944556",
+  "name": "Sneakers Arca beige",
+  "category": "chaussures",
+  "size_eu": 46,
+  "price": "128.50€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-46859"
+ },
+ {
+  "ean": "3760811919881",
+  "name": "Bermuda Arca bleu marine",
+  "category": "vetements",
+  "size_eu": 44,
+  "price": 43.5,
+  "on_sale": false,
+  "supplier_ref": "B-51332"
+ },
+ {
+  "ean": "3760671085498",
+  "name": "Chaussures de running Cobalt bleu marine",
+  "category": "chaussures",
+  "size_eu": "37",
+  "price": "120.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-56442"
+ },
+ {
+  "ean": "3760529392365",
+  "name": "Pantalon cargo Arca gris",
+  "category": "vetements",
+  "size_eu": 42,
+  "price": "41.50",
+  "on_sale": false,
+  "supplier_ref": "B-37168"
+ },
+ {
+  "ean": "3760799474914",
+  "name": "BOTTINES JADE CAMEL",
+  "category": "chaussures",
+  "size_eu": 46,
+  "price": "56.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-61993"
+ },
+ {
+  "ean": "3760629368291",
+  "name": "Pantalon tailleur Zephyr blanc",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": "39,50 €",
+  "on_sale": false,
+  "supplier_ref": "B-91028"
+ },
+ {
+  "ean": "3760436587021",
+  "name": "Bonnet Terra noir",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "42.90",
+  "on_sale": false,
+  "supplier_ref": "B-24258"
+ },
+ {
+  "ean": "3760017572538",
+  "name": "Portefeuille Lumen rouge",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "52,50 €",
+  "on_sale": false,
+  "supplier_ref": "B-15886"
+ },
+ {
+  "ean": "3760049979879",
+  "name": "Lunettes de soleil Lumen rouge",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": 22.9,
+  "on_sale": false,
+  "supplier_ref": "B-71528"
+ },
+ {
+  "ean": "3760336760814",
+  "name": "CHAUSSURES DE RUNNING FLEX BLANC",
+  "category": "chaussures",
+  "size_eu": "42",
+  "price": "96.99",
+  "on_sale": false,
+  "supplier_ref": "B-54043"
+ },
+ {
+  "ean": "3760321265171",
+  "name": "Pantalon tailleur Prism beige",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": "94.90",
+  "on_sale": false,
+  "supplier_ref": "B-48916"
+ },
+ {
+  "ean": "3760332406198",
+  "name": "Sandales Haze noir",
+  "category": "chaussures",
+  "size_eu": 38,
+  "price": "137.50€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-93173"
+ },
+ {
+  "ean": "3760834101089",
+  "name": "Sneakers Coda blanc",
+  "category": "chaussures",
+  "size_eu": 42,
+  "price": "119.99",
+  "on_sale": false,
+  "supplier_ref": "B-65365"
+ },
+ {
+  "ean": "3760056796285",
+  "name": "Derbies Mistral gris",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "116.99",
+  "on_sale": false,
+  "supplier_ref": "B-13671"
+ },
+ {
+  "ean": "3760877265991",
+  "name": "LUNETTES DE SOLEIL JADE BLEU MARINE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "41.00",
+  "on_sale": false,
+  "supplier_ref": "B-91663"
+ },
+ {
+  "ean": "3760924581661",
+  "name": "MONTRE HAZE NOIR",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "12.90€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-43806"
+ },
+ {
+  "ean": "3760922534997",
+  "name": "BOTTINES CODA ROUGE",
+  "category": "chaussures",
+  "size_eu": 38,
+  "price": "68.99€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-80238"
+ },
+ {
+  "ean": "3760175144899",
+  "name": "ÉCHARPE UMBRA CAMEL",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "55.00",
+  "on_sale": false,
+  "supplier_ref": "B-94232"
+ },
+ {
+  "ean": "3760800343116",
+  "name": "MOCASSINS ALBA VERT OLIVE",
+  "category": "chaussures",
+  "size_eu": 38,
+  "price": "85.90€ (-20%)",
+  "on_sale": true,
+  "supplier_ref": "B-46808"
+ },
+ {
+  "ean": "3760814148851",
+  "name": "CASQUETTE ONYX NOIR",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "36.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-84460"
+ },
+ {
+  "ean": "3760019079981",
+  "name": "Chaussures de running Fjord blanc",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "85.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-39709"
+ },
+ {
+  "ean": "3760805909485",
+  "name": "Pantalon cargo Aero blanc",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": "70.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-18763"
+ },
+ {
+  "ean": "3760141588849",
+  "name": "MOCASSINS ALBA VERT OLIVE",
+  "category": "chaussures",
+  "size_eu": 39,
+  "price": "85,90€ (-20%)",
+  "on_sale": true,
+  "supplier_ref": "B-64607"
+ },
+ {
+  "ean": "3760801763012",
+  "name": "SHORT ZENITH CAMEL",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": "84.00€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-75400"
+ },
+ {
+  "ean": "3760631298180",
+  "name": "CHAUSSURES DE RUNNING FLEX BLANC",
+  "category": "chaussures",
+  "size_eu": 45,
+  "price": "96.99",
+  "on_sale": false,
+  "supplier_ref": "B-52730"
+ },
+ {
+  "ean": "3760744780329",
+  "name": "Casquette Wave noir",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": 10.99,
+  "on_sale": false,
+  "supplier_ref": "B-92463"
+ },
+ {
+  "ean": "3760184839731",
+  "name": "PANTALON TAILLEUR BORA GRIS",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": "76,00€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-70524"
+ },
+ {
+  "ean": "3760811355931",
+  "name": "Robe midi Vega noir",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": "22,50€ (-40%)",
+  "on_sale": true,
+  "supplier_ref": "B-24862"
+ },
+ {
+  "ean": "3760432301768",
+  "name": "Jupe plissée Ember bleu marine",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": "57.90 €",
+  "on_sale": false,
+  "supplier_ref": "B-47643"
+ },
+ {
+  "ean": "3760405181595",
+  "name": "Derbies Echo vert olive",
+  "category": "chaussures",
+  "size_eu": 44,
+  "price": 50.0,
+  "on_sale": false,
+  "supplier_ref": "B-14538"
+ },
+ {
+  "ean": "3760850017036",
+  "name": "Pantalon cargo Brio beige",
+  "category": "vetements",
+  "size_eu": 46,
+  "price": 19.9,
+  "on_sale": false,
+  "supplier_ref": "B-69220"
+ },
+ {
+  "ean": "3760644952932",
+  "name": "MOCASSINS WAVE CAMEL",
+  "category": "chaussures",
+  "size_eu": 45,
+  "price": "60.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-12362"
+ },
+ {
+  "ean": "3760666452502",
+  "name": "SAC À DOS ORION ROUGE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "32.90€ (-20%)",
+  "on_sale": true,
+  "supplier_ref": "B-90053"
+ },
+ {
+  "ean": "3760205110566",
+  "name": "MOCASSINS NOX ROUGE",
+  "category": "chaussures",
+  "size_eu": 42,
+  "price": 117.0,
+  "on_sale": false,
+  "supplier_ref": "B-39986"
+ },
+ {
+  "ean": "3760649610363",
+  "name": "SHORT ZEPHYR NOIR",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": "57.00",
+  "on_sale": false,
+  "supplier_ref": "B-37313"
+ },
+ {
+  "ean": "3760637447384",
+  "name": "Chaussettes Nox blanc",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "39,50 €",
+  "on_sale": false,
+  "supplier_ref": "B-68402"
+ },
+ {
+  "ean": "3760908353895",
+  "name": "SHORT MISTRAL BLANC",
+  "category": "vetements",
+  "size_eu": "48",
+  "price": 23.0,
+  "on_sale": false,
+  "supplier_ref": "B-17902"
+ },
+ {
+  "ean": "3760957749175",
+  "name": "PANTALON TAILLEUR PRISM BEIGE",
+  "category": "vetements",
+  "size_eu": null,
+  "price": 94.9,
+  "on_sale": false,
+  "supplier_ref": "B-93849"
+ },
+ {
+  "ean": "3760978808073",
+  "name": "SNEAKERS ARCA BEIGE",
+  "category": "chaussures",
+  "size_eu": "42",
+  "price": "128.50€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-65736"
+ },
+ {
+  "ean": "3760783207689",
+  "name": "DERBIES MISTRAL GRIS",
+  "category": "chaussures",
+  "size_eu": "NC",
+  "price": "116,99",
+  "on_sale": false,
+  "supplier_ref": "B-86153"
+ },
+ {
+  "ean": "3760372789800",
+  "name": "Casquette Arca gris",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "14.50 €",
+  "on_sale": false,
+  "supplier_ref": "B-60927"
+ },
+ {
+  "ean": "3760628353786",
+  "name": "Bottines Tundra camel",
+  "category": "chaussures",
+  "size_eu": 40,
+  "price": "131,00 €",
+  "on_sale": false,
+  "supplier_ref": "B-27376"
+ },
+ {
+  "ean": "3760169910981",
+  "name": "Derbies Echo vert olive",
+  "category": "chaussures",
+  "size_eu": 43,
+  "price": "50.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-42491"
+ },
+ {
+  "ean": "3760304504839",
+  "name": "Sandales Iris rouge",
+  "category": "chaussures",
+  "size_eu": 36,
+  "price": "90.90 €",
+  "on_sale": false,
+  "supplier_ref": "B-81575"
+ },
+ {
+  "ean": "3760524713219",
+  "name": "Montre Yucca vert olive",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": 22.9,
+  "on_sale": false,
+  "supplier_ref": "B-43314"
+ },
+ {
+  "ean": "3760342028021",
+  "name": "ÉCHARPE PRISM GRIS",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": 49.99,
+  "on_sale": false,
+  "supplier_ref": "B-99043"
+ },
+ {
+  "ean": "3760783426387",
+  "name": "PANTALON CARGO BRIO BEIGE",
+  "category": "vetements",
+  "size_eu": 36,
+  "price": 19.9,
+  "on_sale": false,
+  "supplier_ref": "B-29441"
+ },
+ {
+  "ean": "3760551684797",
+  "name": "Ceinture Solis vert olive",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "31.90",
+  "on_sale": false,
+  "supplier_ref": "B-62493"
+ },
+ {
+  "ean": "3760824707338",
+  "name": "PANTALON CARGO AERO BLANC",
+  "category": "vetements",
+  "size_eu": 46,
+  "price": 70.99,
+  "on_sale": false,
+  "supplier_ref": "B-88250"
+ },
+ {
+  "ean": "3760089127612",
+  "name": "ROBE MIDI ARCA BEIGE",
+  "category": "vetements",
+  "size_eu": "44",
+  "price": "54.50",
+  "on_sale": false,
+  "supplier_ref": "B-81706"
+ },
+ {
+  "ean": "3760433456856",
+  "name": "Mocassins Gala noir",
+  "category": "chaussures",
+  "size_eu": 43,
+  "price": "60,99€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-32010"
+ },
+ {
+  "ean": "3760221615199",
+  "name": "Gants Flex vert olive",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "31.50 €",
+  "on_sale": false,
+  "supplier_ref": "B-44474"
+ },
+ {
+  "ean": "3760130420372",
+  "name": "GANTS LUNA CAMEL",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "20,50",
+  "on_sale": false,
+  "supplier_ref": "B-35741"
+ },
+ {
+  "ean": "3760919459210",
+  "name": "Mocassins Gala rouge",
+  "category": "chaussures",
+  "size_eu": 42,
+  "price": 74.5,
+  "on_sale": false,
+  "supplier_ref": "B-19015"
+ },
+ {
+  "ean": "3760663099755",
+  "name": "Chaussures de running Cobalt bleu marine",
+  "category": "chaussures",
+  "size_eu": 39,
+  "price": "120.99",
+  "on_sale": false,
+  "supplier_ref": "B-80815"
+ },
+ {
+  "ean": "3760511858015",
+  "name": "Mocassins Nox rouge",
+  "category": "chaussures",
+  "size_eu": 46,
+  "price": 117.0,
+  "on_sale": false,
+  "supplier_ref": "B-21209"
+ },
+ {
+  "ean": "3760629878820",
+  "name": "",
+  "category": "vetements",
+  "size_eu": 42,
+  "price": "54,50",
+  "on_sale": false,
+  "supplier_ref": "B-42049"
+ },
+ {
+  "ean": "3760322255249",
+  "name": "BOTTINES FJORD BLEU MARINE",
+  "category": "chaussures",
+  "size_eu": 46,
+  "price": 65.5,
+  "on_sale": false,
+  "supplier_ref": "B-32001"
+ },
+ {
+  "ean": "3760850017036",
+  "name": "Pantalon cargo Brio beige",
+  "category": "vetements",
+  "size_eu": 46,
+  "price": 19.9,
+  "on_sale": false,
+  "supplier_ref": "B-69220"
+ },
+ {
+  "ean": "3760549298210",
+  "name": "BASKETS SIERRA BLEU MARINE",
+  "category": "chaussures",
+  "size_eu": "37",
+  "price": 54.9,
+  "on_sale": false,
+  "supplier_ref": "B-75494"
+ },
+ {
+  "ean": "3760893981899",
+  "name": "MOCASSINS WAVE CAMEL",
+  "category": "chaussures",
+  "size_eu": 39,
+  "price": "60,99",
+  "on_sale": false,
+  "supplier_ref": "B-82443"
+ },
+ {
+  "ean": "3760170971599",
+  "name": "PANTALON TAILLEUR PRISM BEIGE",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": -19.9,
+  "on_sale": false,
+  "supplier_ref": "B-93939"
+ },
+ {
+  "ean": "3760856019348",
+  "name": "ROBE MIDI CODA GRIS",
+  "category": "vetements",
+  "size_eu": 36,
+  "price": "98.50",
+  "on_sale": false,
+  "supplier_ref": "B-10489"
+ },
+ {
+  "ean": "3760927408316",
+  "name": "Jupe plissée Cobalt rouge",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": "54.00€ (-30%)",
+  "on_sale": true,
+  "supplier_ref": "B-89266"
+ },
+ {
+  "ean": "3760322402476",
+  "name": "Écharpe Onyx gris",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "35.90€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-47432"
+ },
+ {
+  "ean": "3760779455223",
+  "name": "CASQUETTE QUARTZ BLEU MARINE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "9.50",
+  "on_sale": false,
+  "supplier_ref": "B-68344"
+ },
+ {
+  "ean": "3760389280482",
+  "name": "Pantalon tailleur Urban gris",
+  "category": "vetements",
+  "size_eu": 46,
+  "price": "34.50€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-63024"
+ },
+ {
+  "ean": "3760237258908",
+  "name": "Short Mistral blanc",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": "23.00",
+  "on_sale": false,
+  "supplier_ref": "B-24273"
+ },
+ {
+  "ean": "3760258005918",
+  "name": "SHORT REEF VERT OLIVE",
+  "category": "vetements",
+  "size_eu": 44,
+  "price": "70.99",
+  "on_sale": false,
+  "supplier_ref": "B-75961"
+ },
+ {
+  "ean": "3760719036468",
+  "name": "Bottines Jade camel",
+  "category": "chaussures",
+  "size_eu": 39,
+  "price": 56.0,
+  "on_sale": false,
+  "supplier_ref": "B-28350"
+ },
+ {
+  "ean": "376081834572",
+  "name": "Lunettes de soleil Lumen gris",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "25.99",
+  "on_sale": false,
+  "supplier_ref": "B-96922"
+ },
+ {
+  "ean": "3760940581034",
+  "name": "MOCASSINS WAVE CAMEL",
+  "category": "chaussures",
+  "size_eu": 44,
+  "price": "60.99",
+  "on_sale": false,
+  "supplier_ref": "B-33102"
+ },
+ {
+  "ean": "3760079628099",
+  "name": "Pantalon cargo Aero blanc",
+  "category": "vetements",
+  "size_eu": 46,
+  "price": "70.99",
+  "on_sale": false,
+  "supplier_ref": "B-28410"
+ },
+ {
+  "ean": "3760743034249",
+  "name": "Bottines Terra blanc",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "106.00",
+  "on_sale": false,
+  "supplier_ref": "B-29746"
+ },
+ {
+  "ean": "3760108285187",
+  "name": "SHORT MISTRAL BLANC",
+  "category": "vetements",
+  "size_eu": 46,
+  "price": "23.00",
+  "on_sale": false,
+  "supplier_ref": "B-10787"
+ },
+ {
+  "ean": "3760296305186",
+  "name": "LUNETTES DE SOLEIL YUCCA BEIGE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "49,50€ (-30%)",
+  "on_sale": true,
+  "supplier_ref": "B-89042"
+ },
+ {
+  "ean": "3760137046599",
+  "name": "LUNETTES DE SOLEIL JADE CAMEL",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": 37.9,
+  "on_sale": false,
+  "supplier_ref": "B-63664"
+ },
+ {
+  "ean": "3760774099415",
+  "name": "Short Dune beige",
+  "category": "vetements",
+  "size_eu": "38",
+  "price": "65.99€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-55831"
+ },
+ {
+  "ean": "376037195101",
+  "name": "SNEAKERS ARCA BEIGE",
+  "category": "chaussures",
+  "size_eu": 43,
+  "price": "128.50€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-54451"
+ },
+ {
+  "ean": "3760981326816",
+  "name": "Jupe plissée Kilo rouge",
+  "category": "vetements",
+  "size_eu": "46",
+  "price": "42.99",
+  "on_sale": false,
+  "supplier_ref": "B-55575"
+ },
+ {
+  "ean": "3760910861647",
+  "name": "Mocassins Zenith noir",
+  "category": "chaussures",
+  "size_eu": 40,
+  "price": "66.50",
+  "on_sale": false,
+  "supplier_ref": "B-29125"
+ },
+ {
+  "ean": "3760035272847",
+  "name": "Pantalon tailleur Bora gris",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": "76.00€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-60968"
+ },
+ {
+  "ean": "3760425249688",
+  "name": "Gants Umbra noir",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": 38.0,
+  "on_sale": false,
+  "supplier_ref": "B-75967"
+ },
+ {
+  "ean": "3760061348721",
+  "name": "CHAUSSURES DE RUNNING COBALT BLEU MARINE",
+  "category": "chaussures",
+  "size_eu": "36",
+  "price": "120.99",
+  "on_sale": false,
+  "supplier_ref": "B-85050"
+ },
+ {
+  "ean": "3760950297901",
+  "name": "Mocassins Delta blanc",
+  "category": "chaussures",
+  "size_eu": 43,
+  "price": "73,00€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-49265"
+ },
+ {
+  "ean": "3760377902952",
+  "name": "Pantalon tailleur Bora gris",
+  "category": "vetements",
+  "size_eu": 44,
+  "price": "76,00€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-51045"
+ },
+ {
+  "ean": "3760447683156",
+  "name": "Sac à dos Cobalt bleu marine",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "59.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-22154"
+ },
+ {
+  "ean": "3760188542712",
+  "name": "Short Brio rouge",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": 80.5,
+  "on_sale": false,
+  "supplier_ref": "B-89483"
+ },
+ {
+  "ean": "3760497671226",
+  "name": "JEAN SLIM JADE VERT OLIVE",
+  "category": "vetements",
+  "size_eu": "40",
+  "price": "33.00",
+  "on_sale": false,
+  "supplier_ref": "B-20455"
+ },
+ {
+  "ean": "3760273030476",
+  "name": "SHORT REEF ROUGE",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": "72.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-36438"
+ },
+ {
+  "ean": "3760755978951",
+  "name": "PANTALON TAILLEUR BORA GRIS",
+  "category": "vetements",
+  "size_eu": 40,
+  "price": "76.00€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-33204"
+ },
+ {
+  "ean": "3760809653698",
+  "name": "",
+  "category": "chaussures",
+  "size_eu": 39,
+  "price": "50.00",
+  "on_sale": false,
+  "supplier_ref": "B-57766"
+ },
+ {
+  "ean": "3760390391917",
+  "name": "Sac à dos Dune vert olive",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": 25.99,
+  "on_sale": false,
+  "supplier_ref": "B-76689"
+ },
+ {
+  "ean": "3760369852623",
+  "name": "JUPE PLISSÉE ZEPHYR VERT OLIVE",
+  "category": "vetements",
+  "size_eu": 40,
+  "price": "33.50",
+  "on_sale": false,
+  "supplier_ref": "B-79021"
+ },
+ {
+  "ean": "3760955543867",
+  "name": "Derbies Mistral gris",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "116.99",
+  "on_sale": false,
+  "supplier_ref": "B-47842"
+ },
+ {
+  "ean": "3760622466048",
+  "name": "MONTRE PRISM BLEU MARINE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "26.99€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-18866"
+ },
+ {
+  "ean": "3760430348765",
+  "name": "Bottines Fjord bleu marine",
+  "category": "chaussures",
+  "size_eu": 40,
+  "price": "65.50",
+  "on_sale": false,
+  "supplier_ref": "B-27903"
+ },
+ {
+  "ean": "3760685688753",
+  "name": "Mocassins Gala rouge",
+  "category": "chaussures",
+  "size_eu": 46,
+  "price": "74.50 €",
+  "on_sale": false,
+  "supplier_ref": "B-52443"
+ },
+ {
+  "ean": "3760046227157",
+  "name": "Jean slim Jade vert olive",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": "33.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-77938"
+ },
+ {
+  "ean": "3760908294563",
+  "name": "Casquette Alba bleu marine",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "35.00",
+  "on_sale": false,
+  "supplier_ref": "B-26565"
+ },
+ {
+  "ean": "3760439516400",
+  "name": "Baskets Cirrus blanc",
+  "category": "chaussures",
+  "size_eu": 42,
+  "price": "65.99",
+  "on_sale": false,
+  "supplier_ref": "B-42178"
+ },
+ {
+  "ean": "3760975389186",
+  "name": "Bonnet Zenith vert olive",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "12.90 €",
+  "on_sale": false,
+  "supplier_ref": "B-38125"
+ },
+ {
+  "ean": "3760338276498",
+  "name": "DERBIES ECHO VERT OLIVE",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "50,00",
+  "on_sale": false,
+  "supplier_ref": "B-60712"
+ },
+ {
+  "ean": "3760192974684",
+  "name": "Robe midi Bora beige",
+  "category": "vetements",
+  "size_eu": 40,
+  "price": "31.90",
+  "on_sale": false,
+  "supplier_ref": "B-11533"
+ },
+ {
+  "ean": "3760552687254",
+  "name": "Sneakers Arca beige",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "128.50€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-98950"
+ },
+ {
+  "ean": "3760684511946",
+  "name": "CHAUSSURES DE RUNNING FJORD BLANC",
+  "category": "chaussures",
+  "size_eu": 37,
+  "price": 85.0,
+  "on_sale": false,
+  "supplier_ref": "B-10004"
+ },
+ {
+  "ean": "3760344312807",
+  "name": "Robe midi Coda gris",
+  "category": "vetements",
+  "size_eu": 40,
+  "price": "98,50 €",
+  "on_sale": false,
+  "supplier_ref": "B-21984"
+ },
+ {
+  "ean": "3760062062954",
+  "name": "Montre Terra gris",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": 28.5,
+  "on_sale": false,
+  "supplier_ref": "B-21298"
+ },
+ {
+  "ean": "3760914686758",
+  "name": "BASKETS CIRRUS BLANC",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "65.99",
+  "on_sale": false,
+  "supplier_ref": "B-76711"
+ },
+ {
+  "ean": "3760131260649",
+  "name": "SNEAKERS ARCA BEIGE",
+  "category": "chaussures",
+  "size_eu": 45,
+  "price": "128.50€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-11705"
+ },
+ {
+  "ean": "3760904621912",
+  "name": "Chaussures de running Flex blanc",
+  "category": "chaussures",
+  "size_eu": 37,
+  "price": "96,99",
+  "on_sale": false,
+  "supplier_ref": "B-89710"
+ },
+ {
+  "ean": "3760992310743",
+  "name": "Sandales Lumen rouge",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": 111.0,
+  "on_sale": false,
+  "supplier_ref": "B-66676"
+ },
+ {
+  "ean": "3760817247193",
+  "name": "Jupe plissée Quartz camel",
+  "category": "vetements",
+  "size_eu": 36,
+  "price": "29,00€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-92547"
+ },
+ {
+  "ean": "3760388631650",
+  "name": "Mocassins Gala rouge",
+  "category": "chaussures",
+  "size_eu": 43,
+  "price": 74.5,
+  "on_sale": false,
+  "supplier_ref": "B-73031"
+ },
+ {
+  "ean": "3760066803294",
+  "name": "Short Prism beige",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": "83.90",
+  "on_sale": false,
+  "supplier_ref": "B-84747"
+ },
+ {
+  "ean": "3760212549199",
+  "name": "MOCASSINS ALBA VERT OLIVE",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "85.90€ (-20%)",
+  "on_sale": true,
+  "supplier_ref": "B-43029"
+ },
+ {
+  "ean": "3760876281534",
+  "name": "BOTTINES CODA ROUGE",
+  "category": "chaussures",
+  "size_eu": 42,
+  "price": "68.99€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-48792"
+ },
+ {
+  "ean": "3760792356682",
+  "name": "Lunettes de soleil Echo beige",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "27.50 €",
+  "on_sale": false,
+  "supplier_ref": "B-69385"
+ },
+ {
+  "ean": "3760973965405",
+  "name": "PANTALON CARGO ARCA GRIS",
+  "category": "vetements",
+  "size_eu": 40,
+  "price": "41.50",
+  "on_sale": false,
+  "supplier_ref": "B-38329"
+ },
+ {
+  "ean": "3760920462025",
+  "name": "PORTEFEUILLE YUCCA CAMEL",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "54.90 €",
+  "on_sale": false,
+  "supplier_ref": "B-77960"
+ },
+ {
+  "ean": "3760686950729",
+  "name": "MOCASSINS GALA NOIR",
+  "category": "chaussures",
+  "size_eu": "44",
+  "price": "60,99€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-77844"
+ },
+ {
+  "ean": "3760609261857",
+  "name": "SANDALES HAZE NOIR",
+  "category": "chaussures",
+  "size_eu": 39,
+  "price": "137.50€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-10274"
+ },
+ {
+  "ean": "3760611179928",
+  "name": "SHORT PRISM BEIGE",
+  "category": "vetements",
+  "size_eu": 36,
+  "price": "83.90",
+  "on_sale": false,
+  "supplier_ref": "B-29428"
+ },
+ {
+  "ean": "3760089127612",
+  "name": "ROBE MIDI ARCA BEIGE",
+  "category": "vetements",
+  "size_eu": "44",
+  "price": "54.50",
+  "on_sale": false,
+  "supplier_ref": "B-81706"
+ },
+ {
+  "ean": "3760257465713",
+  "name": "JUPE PLISSÉE QUARTZ CAMEL",
+  "category": "vetements",
+  "size_eu": "42",
+  "price": "29.00€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-73171"
+ },
+ {
+  "ean": "3760184991019",
+  "name": "Mocassins Delta blanc",
+  "category": "chaussures",
+  "size_eu": 38,
+  "price": "73.00€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-45792"
+ },
+ {
+  "ean": "3760361266176",
+  "name": "Chaussettes Fjord noir",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": 44.9,
+  "on_sale": false,
+  "supplier_ref": "B-73047"
+ },
+ {
+  "ean": "3760706914212",
+  "name": "ROBE MIDI ATLAS VERT OLIVE",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": "74.90",
+  "on_sale": false,
+  "supplier_ref": "B-29095"
+ },
+ {
+  "ean": "3760877265991",
+  "name": "LUNETTES DE SOLEIL JADE BLEU MARINE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "41.00",
+  "on_sale": false,
+  "supplier_ref": "B-91663"
+ },
+ {
+  "ean": "3760578782834",
+  "name": "Pantalon chino Luna bleu marine",
+  "category": "vetements",
+  "size_eu": 42,
+  "price": "32.90",
+  "on_sale": false,
+  "supplier_ref": "B-10095"
+ },
+ {
+  "ean": "3760468240505",
+  "name": "BERMUDA ARCA BLEU MARINE",
+  "category": "vetements",
+  "size_eu": 36,
+  "price": "43.50",
+  "on_sale": false,
+  "supplier_ref": "B-34587"
+ },
+ {
+  "ean": "3760056796285",
+  "name": "Derbies Mistral gris",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "116.99",
+  "on_sale": false,
+  "supplier_ref": "B-13671"
+ },
+ {
+  "ean": "3760689466692",
+  "name": "JUPE PLISSÉE COBALT ROUGE",
+  "category": "vetements",
+  "size_eu": "34",
+  "price": "54.00€ (-30%)",
+  "on_sale": true,
+  "supplier_ref": "B-23589"
+ },
+ {
+  "ean": "3760669103128",
+  "name": "BASKETS SIERRA BLEU MARINE",
+  "category": "chaussures",
+  "size_eu": 36,
+  "price": "54.90 €",
+  "on_sale": false,
+  "supplier_ref": "B-18413"
+ },
+ {
+  "ean": "3760147345415",
+  "name": "SHORT DUNE BEIGE",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": "65.99€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-58325"
+ },
+ {
+  "ean": "3760674205039",
+  "name": "BONNET QUARTZ BLEU MARINE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": 13.99,
+  "on_sale": false,
+  "supplier_ref": "B-24043"
+ },
+ {
+  "ean": "3760544081756",
+  "name": "Bottines Jade camel",
+  "category": "chaussures",
+  "size_eu": 37,
+  "price": "56.00",
+  "on_sale": false,
+  "supplier_ref": "B-57157"
+ },
+ {
+  "ean": "3760879766144",
+  "name": "BOTTINES TUNDRA CAMEL",
+  "category": "chaussures",
+  "size_eu": 39,
+  "price": "131.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-88418"
+ },
+ {
+  "ean": "3760436714687",
+  "name": "MOCASSINS ALBA VERT OLIVE",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "85,90€ (-20%)",
+  "on_sale": true,
+  "supplier_ref": "B-73262"
+ },
+ {
+  "ean": "3760682412948",
+  "name": "Bottines Tundra camel",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "131,00",
+  "on_sale": false,
+  "supplier_ref": "B-44004"
+ },
+ {
+  "ean": "3760270329849",
+  "name": "Mocassins Gala rouge",
+  "category": "chaussures",
+  "size_eu": 39,
+  "price": "74.50 €",
+  "on_sale": false,
+  "supplier_ref": "B-46825"
+ },
+ {
+  "ean": "3760042770985",
+  "name": "Bottines Coda rouge",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "68.99€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-76723"
+ },
+ {
+  "ean": "3760352943772",
+  "name": "Bottines Coda rouge",
+  "category": "chaussures",
+  "size_eu": "47",
+  "price": "68.99€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-51606"
+ },
+ {
+  "ean": "3760972827339",
+  "name": "Robe midi Bora beige",
+  "category": "vetements",
+  "size_eu": "48",
+  "price": 31.9,
+  "on_sale": false,
+  "supplier_ref": "B-96377"
+ },
+ {
+  "ean": "3760356468943",
+  "name": "JEAN SLIM JADE VERT OLIVE",
+  "category": "vetements",
+  "size_eu": 42,
+  "price": 33.0,
+  "on_sale": false,
+  "supplier_ref": "B-72534"
+ },
+ {
+  "ean": "3760966722848",
+  "name": "BONNET PULSE BEIGE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": 46.99,
+  "on_sale": false,
+  "supplier_ref": "B-51030"
+ },
+ {
+  "ean": "3760050434237",
+  "name": "CHAUSSURES DE RUNNING FJORD BLANC",
+  "category": "chaussures",
+  "size_eu": 45,
+  "price": "85,00 €",
+  "on_sale": false,
+  "supplier_ref": "B-84082"
+ },
+ {
+  "ean": "3760708349081",
+  "name": "PANTALON CARGO REEF ROUGE",
+  "category": "vetements",
+  "size_eu": 44,
+  "price": 59.0,
+  "on_sale": false,
+  "supplier_ref": "B-85251"
+ },
+ {
+  "ean": "3760474339149",
+  "name": "Bermuda Arca bleu marine",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": "43.50",
+  "on_sale": false,
+  "supplier_ref": "B-92368"
+ },
+ {
+  "ean": "3760811555157",
+  "name": "Bottines Fjord bleu marine",
+  "category": "chaussures",
+  "size_eu": 39,
+  "price": "65,50",
+  "on_sale": false,
+  "supplier_ref": "B-60038"
+ },
+ {
+  "ean": "3760780107807",
+  "name": "BONNET MISTRAL NOIR",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "44,99",
+  "on_sale": false,
+  "supplier_ref": "B-52024"
+ },
+ {
+  "ean": "3760404111210",
+  "name": "BERMUDA ARCA BLEU MARINE",
+  "category": "vetements",
+  "size_eu": 40,
+  "price": "43.50 €",
+  "on_sale": false,
+  "supplier_ref": "B-91228"
+ },
+ {
+  "ean": "3760960127816",
+  "name": "CASQUETTE FJORD BLANC",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": 26.5,
+  "on_sale": false,
+  "supplier_ref": "B-14496"
+ },
+ {
+  "ean": "3760721571513",
+  "name": "Écharpe Vega rouge",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "27.50",
+  "on_sale": false,
+  "supplier_ref": "B-26896"
+ },
+ {
+  "ean": "3760951306244",
+  "name": "SHORT PULSE ROUGE",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": "79.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-50604"
+ },
+ {
+  "ean": "3760579429813",
+  "name": "PORTEFEUILLE TUNDRA ROUGE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "28.00",
+  "on_sale": false,
+  "supplier_ref": "B-42435"
+ },
+ {
+  "ean": "3760501266080",
+  "name": "SAC À DOS NOVA CAMEL",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "21.50€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-13505"
+ },
+ {
+  "ean": "3760411884039",
+  "name": "SHORT REEF ROUGE",
+  "category": "vetements",
+  "size_eu": 42,
+  "price": 72.99,
+  "on_sale": false,
+  "supplier_ref": "B-21536"
+ },
+ {
+  "ean": "3760634274334",
+  "name": "Pantalon chino Luna bleu marine",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": "32.90 €",
+  "on_sale": false,
+  "supplier_ref": "B-12478"
+ },
+ {
+  "ean": "3760883406883",
+  "name": "MONTRE ATLAS BLANC",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "17.50 €",
+  "on_sale": false,
+  "supplier_ref": "B-65599"
+ },
+ {
+  "ean": "3760418301294",
+  "name": "Sandales Haze noir",
+  "category": "chaussures",
+  "size_eu": 44,
+  "price": "137.50€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-74272"
+ },
+ {
+  "ean": "3760722822836",
+  "name": "ÉCHARPE COBALT GRIS",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "57.90€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-84160"
+ },
+ {
+  "ean": "3760268485632",
+  "name": "JEAN SLIM FJORD NOIR",
+  "category": "vetements",
+  "size_eu": 42,
+  "price": "42.50 €",
+  "on_sale": false,
+  "supplier_ref": "B-26905"
+ },
+ {
+  "ean": "3760825902138",
+  "name": "Bottines Coda rouge",
+  "category": "chaussures",
+  "size_eu": 43,
+  "price": "68.99€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-38446"
+ },
+ {
+  "ean": "3760833153713",
+  "name": "Lunettes de soleil Dune vert olive",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "9,90€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-37539"
+ },
+ {
+  "ean": "3760813701705",
+  "name": "Baskets Sierra bleu marine",
+  "category": "chaussures",
+  "size_eu": "46",
+  "price": "54.90",
+  "on_sale": false,
+  "supplier_ref": "B-39570"
+ },
+ {
+  "ean": "3760351723160",
+  "name": "Jupe plissée Quartz camel",
+  "category": "vetements",
+  "size_eu": "44",
+  "price": "29.00€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-75985"
+ },
+ {
+  "ean": "3760132901107",
+  "name": "Mocassins Gala rouge",
+  "category": "chaussures",
+  "size_eu": 38,
+  "price": "74.50",
+  "on_sale": false,
+  "supplier_ref": "B-33025"
+ },
+ {
+  "ean": "3760462198765",
+  "name": "Mocassins Zenith noir",
+  "category": "chaussures",
+  "size_eu": 47,
+  "price": "66.50 €",
+  "on_sale": false,
+  "supplier_ref": "B-53583"
+ },
+ {
+  "ean": "3760953819308",
+  "name": "CEINTURE VEGA ROUGE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "54.50",
+  "on_sale": false,
+  "supplier_ref": "B-62232"
+ },
+ {
+  "ean": "3760216226355",
+  "name": "Sneakers Coda blanc",
+  "category": "chaussures",
+  "size_eu": 47,
+  "price": 119.99,
+  "on_sale": false,
+  "supplier_ref": "B-49248"
+ },
+ {
+  "ean": "3760724087998",
+  "name": "Bottines Pulse beige",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "136.99",
+  "on_sale": false,
+  "supplier_ref": "B-36051"
+ },
+ {
+  "ean": "3760213819673",
+  "name": "CHAUSSURES DE RUNNING FLEX BLANC",
+  "category": "chaussures",
+  "size_eu": 41,
+  "price": "96.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-25865"
+ },
+ {
+  "ean": "3760915792205",
+  "name": "Pantalon tailleur Prism beige",
+  "category": "vetements",
+  "size_eu": null,
+  "price": "94,90",
+  "on_sale": false,
+  "supplier_ref": "B-39167"
+ },
+ {
+  "ean": "3760462785798",
+  "name": "Sandales Lumen rouge",
+  "category": "chaussures",
+  "size_eu": 46,
+  "price": "111.00",
+  "on_sale": false,
+  "supplier_ref": "B-91996"
+ },
+ {
+  "ean": "3760463926008",
+  "name": "Sandales Haze noir",
+  "category": "chaussures",
+  "size_eu": 40,
+  "price": "137.50€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-32726"
+ },
+ {
+  "ean": "3760974385011",
+  "name": "Bottines Coda rouge",
+  "category": "chaussures",
+  "size_eu": 39,
+  "price": "68.99€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-97478"
+ },
+ {
+  "ean": "3760455125365",
+  "name": "BOTTINES TUNDRA CAMEL",
+  "category": "chaussures",
+  "size_eu": 36,
+  "price": 131.0,
+  "on_sale": false,
+  "supplier_ref": "B-36981"
+ },
+ {
+  "ean": "3760302922253",
+  "name": "Short Dune beige",
+  "category": "vetements",
+  "size_eu": 42,
+  "price": "65,99€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-52772"
+ },
+ {
+  "ean": "3760048845854",
+  "name": "GANTS PRISM BLANC",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "25.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-46642"
+ },
+ {
+  "ean": "3760972711003",
+  "name": "ROBE MIDI VEGA NOIR",
+  "category": "vetements",
+  "size_eu": "36",
+  "price": "22.50€ (-40%)",
+  "on_sale": true,
+  "supplier_ref": "B-30667"
+ },
+ {
+  "ean": "3760927588841",
+  "name": "BERMUDA ZEPHYR BLEU MARINE",
+  "category": "vetements",
+  "size_eu": 44,
+  "price": 97.99,
+  "on_sale": false,
+  "supplier_ref": "B-88971"
+ },
+ {
+  "ean": "3760690533031",
+  "name": "Short Zephyr noir",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": "57.00",
+  "on_sale": false,
+  "supplier_ref": "B-15109"
+ },
+ {
+  "ean": "3760555845675",
+  "name": "GANTS VEGA ROUGE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "57.00€ (-20%)",
+  "on_sale": true,
+  "supplier_ref": "B-42050"
+ },
+ {
+  "ean": "3760382053465",
+  "name": "Sac à dos Kilo vert olive",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "10.50 €",
+  "on_sale": false,
+  "supplier_ref": "B-95649"
+ },
+ {
+  "ean": "3760172124306",
+  "name": "Derbies Echo vert olive",
+  "category": "chaussures",
+  "size_eu": 47,
+  "price": "50.00",
+  "on_sale": false,
+  "supplier_ref": "B-96498"
+ },
+ {
+  "ean": "3760022439024",
+  "name": "PORTEFEUILLE CIRRUS NOIR",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "9.90€ (-40%)",
+  "on_sale": true,
+  "supplier_ref": "B-29677"
+ },
+ {
+  "ean": "3760350695529",
+  "name": "Pantalon cargo Brio beige",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": "19.90",
+  "on_sale": false,
+  "supplier_ref": "B-73273"
+ },
+ {
+  "ean": "3760980771129",
+  "name": "Jupe plissée Ember bleu marine",
+  "category": "vetements",
+  "size_eu": "38",
+  "price": "57.90",
+  "on_sale": false,
+  "supplier_ref": "B-86195"
+ },
+ {
+  "ean": "3760469024418",
+  "name": "Pantalon tailleur Prism beige",
+  "category": "vetements",
+  "size_eu": 44,
+  "price": 94.9,
+  "on_sale": false,
+  "supplier_ref": "B-38611"
+ },
+ {
+  "ean": "3760218952603",
+  "name": "SHORT REEF ROUGE",
+  "category": "vetements",
+  "size_eu": 46,
+  "price": 72.99,
+  "on_sale": false,
+  "supplier_ref": "B-34157"
+ },
+ {
+  "ean": "3760400571056",
+  "name": "JUPE PLISSÉE EMBER BLEU MARINE",
+  "category": "vetements",
+  "size_eu": 46,
+  "price": "57.90 €",
+  "on_sale": false,
+  "supplier_ref": "B-72922"
+ },
+ {
+  "ean": "3760443408388",
+  "name": "CHAUSSURES DE RUNNING TUNDRA GRIS",
+  "category": "chaussures",
+  "size_eu": "36",
+  "price": 144.0,
+  "on_sale": false,
+  "supplier_ref": "B-15575"
+ },
+ {
+  "ean": "3760754197148",
+  "name": "SHORT PULSE ROUGE",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": "79.99",
+  "on_sale": false,
+  "supplier_ref": "B-84938"
+ },
+ {
+  "ean": "3760603855649",
+  "name": "Montre Luna vert olive",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "25.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-30685"
+ },
+ {
+  "ean": "3760375089037",
+  "name": "Lunettes de soleil Gala blanc",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "12.99€ (-50%)",
+  "on_sale": true,
+  "supplier_ref": "B-57923"
+ },
+ {
+  "ean": "3760589627490",
+  "name": "MOCASSINS NOX ROUGE",
+  "category": "chaussures",
+  "size_eu": 45,
+  "price": "117.00",
+  "on_sale": false,
+  "supplier_ref": "B-26593"
+ },
+ {
+  "ean": "3760882386070",
+  "name": "Bottines Coda rouge",
+  "category": "chaussures",
+  "size_eu": "36",
+  "price": "68.99€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-26583"
+ },
+ {
+  "ean": "3760626689634",
+  "name": "PORTEFEUILLE VEGA GRIS",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "52.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-28788"
+ },
+ {
+  "ean": "3760447558935",
+  "name": "Bottines Terra blanc",
+  "category": "chaussures",
+  "size_eu": 43,
+  "price": "106.00",
+  "on_sale": false,
+  "supplier_ref": "B-71044"
+ },
+ {
+  "ean": "3760271079729",
+  "name": "Short Prism beige",
+  "category": "vetements",
+  "size_eu": 46,
+  "price": 83.9,
+  "on_sale": false,
+  "supplier_ref": "B-48017"
+ },
+ {
+  "ean": "3760784365210",
+  "name": "SHORT BRIO ROUGE",
+  "category": "vetements",
+  "size_eu": "40",
+  "price": "80.50",
+  "on_sale": false,
+  "supplier_ref": "B-78399"
+ },
+ {
+  "ean": "3760305487353",
+  "name": "Jupe plissée Cobalt rouge",
+  "category": "vetements",
+  "size_eu": 46,
+  "price": "54.00€ (-30%)",
+  "on_sale": true,
+  "supplier_ref": "B-74664"
+ },
+ {
+  "ean": "3760890515691",
+  "name": "",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": "43.50 €",
+  "on_sale": false,
+  "supplier_ref": "B-71877"
+ },
+ {
+  "ean": "3760606856919",
+  "name": "Casquette Onyx blanc",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "57.90€ (-40%)",
+  "on_sale": true,
+  "supplier_ref": "B-26262"
+ },
+ {
+  "ean": "3760818179837",
+  "name": "PANTALON CARGO AERO BLANC",
+  "category": "vetements",
+  "size_eu": "NC",
+  "price": "70.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-60759"
+ },
+ {
+  "ean": "3760744986653",
+  "name": "SHORT REEF VERT OLIVE",
+  "category": "vetements",
+  "size_eu": 46,
+  "price": "70,99",
+  "on_sale": false,
+  "supplier_ref": "B-89394"
+ },
+ {
+  "ean": "3760936263623",
+  "name": "SHORT ZEPHYR NOIR",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": "57.00",
+  "on_sale": false,
+  "supplier_ref": "B-84013"
+ },
+ {
+  "ean": "3760928125304",
+  "name": "Jupe plissée Cobalt rouge",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": "54.00€ (-30%)",
+  "on_sale": true,
+  "supplier_ref": "B-44812"
+ },
+ {
+  "ean": "3760394525110",
+  "name": "Jean slim Velvet rouge",
+  "category": "vetements",
+  "size_eu": 40,
+  "price": "21,00",
+  "on_sale": false,
+  "supplier_ref": "B-67031"
+ },
+ {
+  "ean": "3760523695226",
+  "name": "JEAN SLIM FJORD NOIR",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": "42.50",
+  "on_sale": false,
+  "supplier_ref": "B-13372"
+ },
+ {
+  "ean": "3760231851525",
+  "name": "JUPE PLISSÉE QUARTZ CAMEL",
+  "category": "vetements",
+  "size_eu": 44,
+  "price": "29.00€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-97051"
+ },
+ {
+  "ean": "3760229837210",
+  "name": "Pantalon tailleur Urban gris",
+  "category": "vetements",
+  "size_eu": 36,
+  "price": "34.50€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-72185"
+ },
+ {
+  "ean": "3760583226125",
+  "name": "JEAN SLIM JADE VERT OLIVE",
+  "category": "vetements",
+  "size_eu": 46,
+  "price": "33.00",
+  "on_sale": false,
+  "supplier_ref": "B-68370"
+ },
+ {
+  "ean": "3760000518260",
+  "name": "MOCASSINS WAVE CAMEL",
+  "category": "chaussures",
+  "size_eu": 45,
+  "price": 60.99,
+  "on_sale": false,
+  "supplier_ref": "B-55371"
+ },
+ {
+  "ean": "3760411884039",
+  "name": "SHORT REEF ROUGE",
+  "category": "vetements",
+  "size_eu": 42,
+  "price": 72.99,
+  "on_sale": false,
+  "supplier_ref": "B-21536"
+ },
+ {
+  "ean": "3760104224944",
+  "name": "CHAUSSURES DE RUNNING TUNDRA GRIS",
+  "category": "chaussures",
+  "size_eu": 45,
+  "price": "144.00",
+  "on_sale": false,
+  "supplier_ref": "B-57470"
+ },
+ {
+  "ean": "3760352220422",
+  "name": "JUPE PLISSÉE COBALT ROUGE",
+  "category": "vetements",
+  "size_eu": 42,
+  "price": "54.00€ (-30%)",
+  "on_sale": true,
+  "supplier_ref": "B-69650"
+ },
+ {
+  "ean": "3760560062432",
+  "name": "Gants Cirrus bleu marine",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "53.90 €",
+  "on_sale": false,
+  "supplier_ref": "B-84293"
+ },
+ {
+  "ean": "3760776196020",
+  "name": "BASKETS CIRRUS BLANC",
+  "category": "chaussures",
+  "size_eu": 45,
+  "price": "65,99 €",
+  "on_sale": false,
+  "supplier_ref": "B-10924"
+ },
+ {
+  "ean": "3760404053633",
+  "name": "ROBE MIDI BORA BEIGE",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": "31.90",
+  "on_sale": false,
+  "supplier_ref": "B-40093"
+ },
+ {
+  "ean": "3760135379279",
+  "name": "Robe midi Atlas vert olive",
+  "category": "vetements",
+  "size_eu": 36,
+  "price": "74,90",
+  "on_sale": false,
+  "supplier_ref": "B-41351"
+ },
+ {
+  "ean": "3760064631714",
+  "name": "Pantalon chino Coda beige",
+  "category": "vetements",
+  "size_eu": 42,
+  "price": "78,00€ (-30%)",
+  "on_sale": true,
+  "supplier_ref": "B-58495"
+ },
+ {
+  "ean": "3760409727263",
+  "name": "Chaussures de running Fjord blanc",
+  "category": "chaussures",
+  "size_eu": 36,
+  "price": "85.00",
+  "on_sale": false,
+  "supplier_ref": "B-48894"
+ },
+ {
+  "ean": "3760174139438",
+  "name": "DERBIES ECHO VERT OLIVE",
+  "category": "chaussures",
+  "size_eu": 36,
+  "price": "50.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-77954"
+ },
+ {
+  "ean": "3760831103406",
+  "name": "Mocassins Gala noir",
+  "category": "chaussures",
+  "size_eu": 47,
+  "price": "60.99€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-77930"
+ },
+ {
+  "ean": "3760694609084",
+  "name": "Pantalon cargo Arca gris",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": "41.50",
+  "on_sale": false,
+  "supplier_ref": "B-49415"
+ },
+ {
+  "ean": "3760931281929",
+  "name": "Pantalon cargo Brio beige",
+  "category": "vetements",
+  "size_eu": 44,
+  "price": 19.9,
+  "on_sale": false,
+  "supplier_ref": "B-97879"
+ },
+ {
+  "ean": "3760517624287",
+  "name": "Mocassins Delta blanc",
+  "category": "chaussures",
+  "size_eu": 47,
+  "price": "73.00€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-83794"
+ },
+ {
+  "ean": "3760772909105",
+  "name": "Sandales Iris rouge",
+  "category": "chaussures",
+  "size_eu": "38",
+  "price": 90.9,
+  "on_sale": false,
+  "supplier_ref": "B-12451"
+ },
+ {
+  "ean": "3760320712027",
+  "name": "BASKETS SIERRA BLEU MARINE",
+  "category": "chaussures",
+  "size_eu": 39,
+  "price": "54.90",
+  "on_sale": false,
+  "supplier_ref": "B-19018"
+ },
+ {
+  "ean": "3760473936653",
+  "name": "PANTALON TAILLEUR ZEPHYR BLANC",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": "39.50",
+  "on_sale": false,
+  "supplier_ref": "B-46685"
+ },
+ {
+  "ean": "3760713231555",
+  "name": "Baskets Cirrus blanc",
+  "category": "chaussures",
+  "size_eu": 43,
+  "price": "65,99",
+  "on_sale": false,
+  "supplier_ref": "B-53419"
+ },
+ {
+  "ean": "3760814439539",
+  "name": "JUPE PLISSÉE EMBER BLEU MARINE",
+  "category": "vetements",
+  "size_eu": "42",
+  "price": "57.90",
+  "on_sale": false,
+  "supplier_ref": "B-39550"
+ },
+ {
+  "ean": "3760375089037",
+  "name": "Lunettes de soleil Gala blanc",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "12.99€ (-50%)",
+  "on_sale": true,
+  "supplier_ref": "B-57923"
+ },
+ {
+  "ean": "3760519307645",
+  "name": "PANTALON TAILLEUR JADE BLANC",
+  "category": "vetements",
+  "size_eu": "42",
+  "price": "33.50",
+  "on_sale": false,
+  "supplier_ref": "B-79714"
+ },
+ {
+  "ean": "3760980782927",
+  "name": "Bottines Fjord bleu marine",
+  "category": "chaussures",
+  "size_eu": 36,
+  "price": "65.50 €",
+  "on_sale": false,
+  "supplier_ref": "B-35481"
+ },
+ {
+  "ean": "3760608859376",
+  "name": "SHORT REEF ROUGE",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": "72.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-17588"
+ },
+ {
+  "ean": "376081834572",
+  "name": "Lunettes de soleil Lumen gris",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "25.99",
+  "on_sale": false,
+  "supplier_ref": "B-96922"
+ },
+ {
+  "ean": "3760973032350",
+  "name": "Ceinture Prism bleu marine",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "28.00€ (-50%)",
+  "on_sale": true,
+  "supplier_ref": "B-53346"
+ },
+ {
+  "ean": "3760587723941",
+  "name": "SANDALES IRIS ROUGE",
+  "category": "chaussures",
+  "size_eu": "45",
+  "price": "90,90",
+  "on_sale": false,
+  "supplier_ref": "B-78568"
+ },
+ {
+  "ean": "3760638109861",
+  "name": "Short Zephyr noir",
+  "category": "vetements",
+  "size_eu": 46,
+  "price": "57,00",
+  "on_sale": false,
+  "supplier_ref": "B-14375"
+ },
+ {
+  "ean": "3760209836141",
+  "name": "Sandales Haze noir",
+  "category": "chaussures",
+  "size_eu": 45,
+  "price": "137.50€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-60468"
+ },
+ {
+  "ean": "3760521720630",
+  "name": "Chaussures de running Tundra gris",
+  "category": "chaussures",
+  "size_eu": 37,
+  "price": "144.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-83512"
+ },
+ {
+  "ean": "3760850251225",
+  "name": "BASKETS SIERRA BLEU MARINE",
+  "category": "chaussures",
+  "size_eu": 43,
+  "price": "54.90",
+  "on_sale": false,
+  "supplier_ref": "B-25659"
+ },
+ {
+  "ean": "376077130301",
+  "name": "PANTALON CHINO CODA BEIGE",
+  "category": "vetements",
+  "size_eu": "36",
+  "price": "78.00€ (-30%)",
+  "on_sale": true,
+  "supplier_ref": "B-89210"
+ },
+ {
+  "ean": "3760703765381",
+  "name": "SHORT URBAN BLEU MARINE",
+  "category": "vetements",
+  "size_eu": "36",
+  "price": "90.50",
+  "on_sale": false,
+  "supplier_ref": "B-88733"
+ },
+ {
+  "ean": "3760906059546",
+  "name": "Pantalon tailleur Urban gris",
+  "category": "vetements",
+  "size_eu": 40,
+  "price": "34.50€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-81237"
+ },
+ {
+  "ean": "3760528259263",
+  "name": "SHORT ZENITH CAMEL",
+  "category": "vetements",
+  "size_eu": "40",
+  "price": "84,00€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-97597"
+ },
+ {
+  "ean": "3760234970940",
+  "name": "Short Urban bleu marine",
+  "category": "vetements",
+  "size_eu": 42,
+  "price": "90.50",
+  "on_sale": false,
+  "supplier_ref": "B-87524"
+ },
+ {
+  "ean": "3760189494195",
+  "name": "CEINTURE VELVET CAMEL",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "9.50€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-74630"
+ },
+ {
+  "ean": "3760864531351",
+  "name": "Pantalon tailleur Jade blanc",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": "33.50",
+  "on_sale": false,
+  "supplier_ref": "B-58477"
+ },
+ {
+  "ean": "3760775071649",
+  "name": "Pantalon cargo Reef rouge",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": "59.00",
+  "on_sale": false,
+  "supplier_ref": "B-66075"
+ },
+ {
+  "ean": "3760394525110",
+  "name": "Jean slim Velvet rouge",
+  "category": "vetements",
+  "size_eu": 40,
+  "price": "21,00",
+  "on_sale": false,
+  "supplier_ref": "B-67031"
+ },
+ {
+  "ean": "3760374411815",
+  "name": "Mocassins Delta blanc",
+  "category": "chaussures",
+  "size_eu": 37,
+  "price": "73,00€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-19661"
+ },
+ {
+  "ean": "3760573663473",
+  "name": "CHAUSSURES DE RUNNING TUNDRA GRIS",
+  "category": "chaussures",
+  "size_eu": 39,
+  "price": 144.0,
+  "on_sale": false,
+  "supplier_ref": "B-32399"
+ },
+ {
+  "ean": "3760798779003",
+  "name": "SHORT DUNE BEIGE",
+  "category": "vetements",
+  "size_eu": 44,
+  "price": "65.99€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-97465"
+ },
+ {
+  "ean": "3760353036114",
+  "name": "JEAN SLIM NOX BLANC",
+  "category": "vetements",
+  "size_eu": 42,
+  "price": "36.50€ (-30%)",
+  "on_sale": true,
+  "supplier_ref": "B-43412"
+ },
+ {
+  "ean": "3760595179143",
+  "name": "Jean slim Delta camel",
+  "category": "vetements",
+  "size_eu": 36,
+  "price": "60.00",
+  "on_sale": false,
+  "supplier_ref": "B-41685"
+ },
+ {
+  "ean": "3760142423859",
+  "name": "BASKETS SIERRA BLEU MARINE",
+  "category": "chaussures",
+  "size_eu": "42",
+  "price": "54.90 €",
+  "on_sale": false,
+  "supplier_ref": "B-38199"
+ },
+ {
+  "ean": "3760524507979",
+  "name": "Pantalon cargo Arca gris",
+  "category": "vetements",
+  "size_eu": 48,
+  "price": "41.50",
+  "on_sale": false,
+  "supplier_ref": "B-64653"
+ },
+ {
+  "ean": "3760053449344",
+  "name": "Pantalon chino Coda beige",
+  "category": "vetements",
+  "size_eu": 44,
+  "price": "78.00€ (-30%)",
+  "on_sale": true,
+  "supplier_ref": "B-76372"
+ },
+ {
+  "ean": "3760675359397",
+  "name": "Baskets Sierra bleu marine",
+  "category": "chaussures",
+  "size_eu": "38",
+  "price": "54.90",
+  "on_sale": false,
+  "supplier_ref": "B-23696"
+ },
+ {
+  "ean": "3760187848136",
+  "name": "SANDALES LUMEN ROUGE",
+  "category": "chaussures",
+  "size_eu": 44,
+  "price": "111.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-78866"
+ },
+ {
+  "ean": "3760811527178",
+  "name": "JEAN SLIM JADE VERT OLIVE",
+  "category": "vetements",
+  "size_eu": "34",
+  "price": "33.00",
+  "on_sale": false,
+  "supplier_ref": "B-40303"
+ },
+ {
+  "ean": "3760957312331",
+  "name": "LUNETTES DE SOLEIL QUARTZ BLEU MARINE",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "42,50 €",
+  "on_sale": false,
+  "supplier_ref": "B-22349"
+ },
+ {
+  "ean": "3760576482774",
+  "name": "SNEAKERS ARCA BEIGE",
+  "category": "chaussures",
+  "size_eu": 47,
+  "price": "128.50€ (-15%)",
+  "on_sale": true,
+  "supplier_ref": "B-95648"
+ },
+ {
+  "ean": "3760519473548",
+  "name": "Gants Fjord noir",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "32.99€ (-10%)",
+  "on_sale": true,
+  "supplier_ref": "B-32514"
+ },
+ {
+  "ean": "3760008893901",
+  "name": "Jean slim Velvet rouge",
+  "category": "vetements",
+  "size_eu": 38,
+  "price": 21.0,
+  "on_sale": false,
+  "supplier_ref": "B-17891"
+ },
+ {
+  "ean": "3760913074051",
+  "name": "Lunettes de soleil Flex noir",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "34.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-40905"
+ },
+ {
+  "ean": "3760560062432",
+  "name": "Gants Cirrus bleu marine",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "53.90 €",
+  "on_sale": false,
+  "supplier_ref": "B-84293"
+ },
+ {
+  "ean": "3760227844562",
+  "name": "Casquette Atlas beige",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "36.90 €",
+  "on_sale": false,
+  "supplier_ref": "B-84569"
+ },
+ {
+  "ean": "3760462143086",
+  "name": "Pantalon chino Coda beige",
+  "category": "vetements",
+  "size_eu": 40,
+  "price": "78,00€ (-30%)",
+  "on_sale": true,
+  "supplier_ref": "B-17044"
+ },
+ {
+  "ean": "3760314524988",
+  "name": "SHORT BRIO ROUGE",
+  "category": "vetements",
+  "size_eu": 44,
+  "price": "80,50 €",
+  "on_sale": false,
+  "supplier_ref": "B-20852"
+ },
+ {
+  "ean": "3760818558144",
+  "name": "Short Zephyr noir",
+  "category": "vetements",
+  "size_eu": 42,
+  "price": "57.00",
+  "on_sale": false,
+  "supplier_ref": "B-99949"
+ },
+ {
+  "ean": "3760824418524",
+  "name": "Bottines Terra blanc",
+  "category": "chaussures",
+  "size_eu": 36,
+  "price": "106.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-95524"
+ },
+ {
+  "ean": "3760354189970",
+  "name": "Mocassins Gala rouge",
+  "category": "chaussures",
+  "size_eu": 44,
+  "price": "74.50 €",
+  "on_sale": false,
+  "supplier_ref": "B-24588"
+ },
+ {
+  "ean": "3760238833562",
+  "name": "Écharpe Atlas rouge",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "23.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-21120"
+ },
+ {
+  "ean": "3760689310643",
+  "name": "Jupe plissée Kilo rouge",
+  "category": "vetements",
+  "size_eu": 46,
+  "price": "42.99",
+  "on_sale": false,
+  "supplier_ref": "B-82584"
+ },
+ {
+  "ean": "3760369852623",
+  "name": "JUPE PLISSÉE ZEPHYR VERT OLIVE",
+  "category": "vetements",
+  "size_eu": 40,
+  "price": "33.50",
+  "on_sale": false,
+  "supplier_ref": "B-79021"
+ },
+ {
+  "ean": "3760291722018",
+  "name": "Pantalon tailleur Zephyr blanc",
+  "category": "vetements",
+  "size_eu": 44,
+  "price": "39.50",
+  "on_sale": false,
+  "supplier_ref": "B-52408"
+ },
+ {
+  "ean": "3760991597923",
+  "name": "ROBE MIDI VEGA NOIR",
+  "category": "vetements",
+  "size_eu": "NC",
+  "price": "22,50€ (-40%)",
+  "on_sale": true,
+  "supplier_ref": "B-44407"
+ },
+ {
+  "ean": "3760482639422",
+  "name": "Jupe plissée Kilo rouge",
+  "category": "vetements",
+  "size_eu": "34",
+  "price": "42,99",
+  "on_sale": false,
+  "supplier_ref": "B-58546"
+ },
+ {
+  "ean": "3760685858798",
+  "name": "Écharpe Velvet rouge",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "20.00 €",
+  "on_sale": false,
+  "supplier_ref": "B-68754"
+ },
+ {
+  "ean": "3760590052038",
+  "name": "Bonnet Flex rouge",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "11.00€ (-40%)",
+  "on_sale": true,
+  "supplier_ref": "B-38314"
+ },
+ {
+  "ean": "3760611411585",
+  "name": "Portefeuille Ember noir",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "36,00",
+  "on_sale": false,
+  "supplier_ref": "B-21676"
+ },
+ {
+  "ean": "3760140326398",
+  "name": "CHAUSSETTES MISTRAL CAMEL",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "46.00€ (-25%)",
+  "on_sale": true,
+  "supplier_ref": "B-69250"
+ },
+ {
+  "ean": "3760641844803",
+  "name": "Pantalon tailleur Zephyr blanc",
+  "category": "vetements",
+  "size_eu": "42",
+  "price": "39.50",
+  "on_sale": false,
+  "supplier_ref": "B-51408"
+ },
+ {
+  "ean": "3760027561782",
+  "name": "JEAN SLIM NOX BLANC",
+  "category": "vetements",
+  "size_eu": 34,
+  "price": "36.50€ (-30%)",
+  "on_sale": true,
+  "supplier_ref": "B-82002"
+ },
+ {
+  "ean": "3760960165559",
+  "name": "Montre Urban rouge",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "40.99",
+  "on_sale": false,
+  "supplier_ref": "B-48274"
+ },
+ {
+  "ean": "3760661800131",
+  "name": "LUNETTES DE SOLEIL PULSE CAMEL",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": "21.50€ (-50%)",
+  "on_sale": true,
+  "supplier_ref": "B-34571"
+ },
+ {
+  "ean": "3760949084628",
+  "name": "Pantalon chino Velvet beige",
+  "category": "vetements",
+  "size_eu": 36,
+  "price": "84.99 €",
+  "on_sale": false,
+  "supplier_ref": "B-79354"
+ },
+ {
+  "ean": "3760265448807",
+  "name": "Short Brio rouge",
+  "category": "vetements",
+  "size_eu": 36,
+  "price": "80.50",
+  "on_sale": false,
+  "supplier_ref": "B-24965"
+ },
+ {
+  "ean": "3760483852400",
+  "name": "LUNETTES DE SOLEIL ECHO NOIR",
+  "category": "accessoires",
+  "size_eu": null,
+  "price": 32.99,
+  "on_sale": false,
+  "supplier_ref": "B-69790"
+ },
+ {
+  "ean": "3760351808300",
+  "name": "Mocassins Alba vert olive",
+  "category": "chaussures",
+  "size_eu": 45,
+  "price": "85.90€ (-20%)",
+  "on_sale": true,
+  "supplier_ref": "B-46156"
+ },
+ {
+  "ean": "3760039782182",
+  "name": "JEAN SLIM FJORD NOIR",
+  "category": "vetements",
+  "size_eu": 40,
+  "price": "42.50 €",
+  "on_sale": false,
+  "supplier_ref": "B-58340"
+ }
+]

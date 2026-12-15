@@ -1,0 +1,14 @@
+2026-12-09 12:33:39 | success | durée 2.2s | lignes lues 3510 | lignes insérées 695
+    stores: lues 331, rejetées 18, insérées 0, mises à jour 0
+    products: lues 515, rejetées 40, insérées 0, mises à jour 0
+    customers: lues 802, rejetées 107, insérées 695, mises à jour 0
+    stock: lues 747, rejetées 78, insérées 0, mises à jour 0
+    orders: lues 815, rejetées 107, insérées 0, mises à jour 0
+    returns: lues 300, rejetées 70, insérées 0, mises à jour 0
+2026-12-09 14:19:20 | success | durée 4.8s | lignes lues 4423 | lignes insérées 939
+    stores: lues 331, rejetées 18, insérées 0, mises à jour 0
+    products: lues 1428, rejetées 96, insérées 244, mises à jour 35
+    customers: lues 802, rejetées 107, insérées 695, mises à jour 0
+    stock: lues 747, rejetées 78, insérées 0, mises à jour 0
+    orders: lues 815, rejetées 107, insérées 0, mises à jour 0
+    returns: lues 300, rejetées 70, insérées 0, mises à jour 0

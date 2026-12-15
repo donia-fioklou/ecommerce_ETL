@@ -1,0 +1,12 @@
+ecommerce_dbt: # Doit correspondre exactement à la valeur de "profile:" dans dbt_project.yml
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: ecommerce_etl
+      port: 5432
+      user: postgres
+      password: "{{ env_var('DB_PASSWORD') }}"
+      dbname: ecommerce_etl
+      schema: analytics
+      threads: 4

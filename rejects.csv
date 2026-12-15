@@ -1,0 +1,477 @@
+fichier,cle,raison,valeurs
+magasins.xlsx,MAG143,doublon : version plus ancienne,"MAG143 | Vestia Boulogne-Billancourt Marché | 8H-18H | lundi-samedi | 82 rue Saint-Michel, 92100 Boulogne-Billancourt | Magasin de centre-ville, accès PMR, parking visiteurs à proximité. | Élodie André | Paul Girard | 1016.0 | 2024-06-28 00:00:00 | 92100 | 92 | Boulogne-Billancourt | 7.0 | 20.0 | 7.0 | 20.0 | lundi-samedi | Élodie André"
+magasins.xlsx,MAG250,doublon : version plus ancienne,"MAG250 | Vestia Besançon Sud | 8H-18H | lundi-vendredi | 69 rue des Écoles, 25000 Besançon | Point de vente de proximité ; retrait de commandes en 2 h, atelier retouches. | Claire Rousseau |  | 359.0 | 2024-07-20 00:00:00 | 25000 | 25 | Besançon | 8.0 | 18.0 |  |  |  | Claire Rousseau"
+magasins.xlsx,MAG059,superficie invalide,"MAG059 | Vestia Rueil-Malmaison Marché | 8H-18H | lundi-samedi | 23 rue du Commerce, 92500 Rueil-Malmaison | Point de vente de proximité ; retrait de commandes en 2 h, atelier retouches. | Mathieu Dubois | Fatima Vidal |  | 2024-08-13 00:00:00 | 92500 | 92 | Rueil-Malmaison | 7.0 | 20.0 | 7.0 | 20.0 | lundi-samedi | Mathieu Dubois"
+magasins.xlsx,MAG281,doublon : version plus ancienne,"MAG281 | Vestia Bayonne Port 3 | 8H-18H | lundi-vendredi | 41 boulevard Victor Hugo, 64100 Bayonne | Boutique en galerie commerciale, vitrine sur rue, 3 cabines d'essayage. | Marie Mercier | Emma Garcia | 82.0 | 2024-09-03 00:00:00 | 64100 | 64 | Bayonne | 8.0 | 18.0 |  |  |  | Marie Mercier"
+magasins.xlsx,MAG037,superficie invalide,"MAG037 | Vestia Caen Ouest | 8H-18H | lundi-vendredi | 97 rue de la Liberté, 14000 Caen | Magasin de centre-ville, accès PMR, parking visiteurs à proximité. | Élodie Faure | Hugo Lemaire | -120.0 | 2024-10-07 00:00:00 | 14000 | 14 | Caen | 8.0 | 18.0 |  |  |  | Élodie Faure"
+magasins.xlsx,MAG175,adresse sans code postal,"MAG175 | Vestia Massy République 7 | 8H-18H | lundi-vendredi | 38 boulevard Victor Hugo, Massy | Magasin de centre-ville, accès PMR, parking visiteurs à proximité. | Lucas Thomas | Pierre Perrin | 90.0 | 2024-10-09 00:00:00 |  |  |  | 8.0 | 18.0 |  |  |  | Lucas Thomas"
+magasins.xlsx,MAG254,adresse sans code postal,"MAG254 | Vestia Saint-Denis Marché | 8H-18H | lundi-vendredi | 68 avenue Charles de Gaulle, Saint-Denis | Magasin récemment rénové, caisses automatiques, accueil poussettes. |  | Benoît Robert | 340.0 | 2024-11-02 00:00:00 |  |  |  | 8.0 | 18.0 |  |  |  | Benoît Robert"
+magasins.xlsx,MAG251,superficie invalide,"MAG251 | Vestia Nanterre Centre 6 | 8H-18H | lundi-samedi | 110 cours Lafayette, 92000 Nanterre | Boutique en zone commerciale, grand parking, rayon accessoires étendu. | Amélie Muller | Camille Morel |  | 2024-11-08 00:00:00 | 92000 | 92 | Nanterre | 7.0 | 20.0 | 7.0 | 20.0 | lundi-samedi | Amélie Muller"
+magasins.xlsx,MAG247,doublon : version plus ancienne,"MAG247 | Vestia Strasbourg Parc 2 | 8H-18H | lundi-vendredi | 15 rue Saint-Michel, 67000 Strasbourg | Point de vente de proximité ; retrait de commandes en 2 h, atelier retouches. | Benoît Da Silva |  | 1190.0 | 2024-11-13 00:00:00 | 67000 | 67 | Strasbourg | 8.0 | 18.0 |  |  |  | Benoît Da Silva"
+magasins.xlsx,MAG105,adresse sans code postal,"MAG105 | Vestia Lille Est | 8H-18H | lundi-vendredi | 115 rue Pasteur, Lille | Magasin récemment rénové, caisses automatiques, accueil poussettes. | Amélie Morin | Hugo Thomas | 988.0 | 2024-11-16 00:00:00 |  |  |  | 8.0 | 18.0 |  |  |  | Amélie Morin"
+magasins.xlsx,MAG213,adresse sans code postal,"MAG213 | Vestia Versailles Marché 4 | 8H-18H | lundi-vendredi | 46 avenue Charles de Gaulle, Versailles | Point de vente de proximité ; retrait de commandes en 2 h, atelier retouches. | Lucas Chevalier | Kevin Simon | 605.0 | 2024-12-07 00:00:00 |  |  |  | 8.0 | 18.0 |  |  |  | Lucas Chevalier"
+magasins.xlsx,MAG147,superficie invalide,"MAG147 | Vestia Vitry-sur-Seine Centre | 8H-18H | lundi-samedi | 34 rue du Commerce, 94400 Vitry-sur-Seine | Boutique en zone commerciale, grand parking, rayon accessoires étendu. |  | Thomas Vidal |  | 2024-12-13 00:00:00 | 94400 | 94 | Vitry-sur-Seine | 7.0 | 20.0 | 7.0 | 20.0 | lundi-samedi | Thomas Vidal"
+magasins.xlsx,MAG007,doublon : version plus ancienne,"MAG007 | Vestia Annecy Parc | 8H-18H | lundi-vendredi | 1 rue Nationale, 74000 Annecy | Boutique en galerie commerciale, vitrine sur rue, 3 cabines d'essayage. | Yanis Haddad | Yanis Henry | 1108.0 | 2024-12-14 00:00:00 | 74000 | 74 | Annecy | 8.0 | 18.0 |  |  |  | Yanis Haddad"
+magasins.xlsx,MAG094,doublon : version plus ancienne,"MAG094 | Vestia Clermont-Ferrand Halles | 8H-18H | lundi-vendredi | 140 boulevard Gambetta, 63000 Clermont-Ferrand | Magasin récemment rénové, caisses automatiques, accueil poussettes. | Romain Lemaire | Antoine Mathieu | 86.0 | 2025-01-09 00:00:00 | 63000 | 63 | Clermont-Ferrand | 8.0 | 18.0 |  |  |  | Romain Lemaire"
+magasins.xlsx,MAG104,superficie invalide,"MAG104 | Vestia Pantin Port | 8H-18H | lundi-samedi | 125 rue Saint-Michel, 93500 Pantin | Magasin de centre-ville, accès PMR, parking visiteurs à proximité. | Paul Dubois | David Lefebvre | 0.0 | 2025-01-20 00:00:00 | 93500 | 93 | Pantin | 7.0 | 20.0 | 7.0 | 20.0 | lundi-samedi | Paul Dubois"
+magasins.xlsx,MAG026,superficie invalide,"MAG026 | Vestia Rennes Sud | 8H-18H | lundi-vendredi | 13 rue Saint-Michel, 35000 Rennes | Magasin récemment rénové, caisses automatiques, accueil poussettes. | Chloé Henry | Hugo Garnier | 0.0 | 2025-01-25 00:00:00 | 35000 | 35 | Rennes | 8.0 | 18.0 |  |  |  | Chloé Henry"
+magasins.xlsx,MAG215,doublon : version plus ancienne,"MAG215 | Vestia Rouen Marché 9 | 8H-18H | lundi-vendredi | 17 rue de la République, 76000 Rouen | Magasin récemment rénové, caisses automatiques, accueil poussettes. | Inès Girard | Élodie Dumont | 1019.0 | 2025-02-04 00:00:00 | 76000 | 76 | Rouen | 8.0 | 18.0 |  |  |  | Inès Girard"
+magasins.xlsx,MAG092,adresse sans code postal,"MAG092 | Vestia Arras Parc | 8H-18H | lundi-vendredi | 23 place de la Mairie, Arras | Point de vente de proximité ; retrait de commandes en 2 h, atelier retouches. |  | Marie Benali | 1337.0 | 2025-02-06 00:00:00 |  |  |  | 8.0 | 18.0 |  |  |  | Marie Benali"
+produits_fournisseur_a.csv,37600ABC89800,code-barres invalide,"37600ABC89800 | Casquette arca gris | Kaori | accessoires | gris | TU | 14,50 | non |  | 14.5 | False |  |  | A"
+produits_fournisseur_a.csv,3760686950729,prix invalide,"3760686950729 | Mocassins gala noir | Brisa | chaussures | noir | 42 | 0,00 | oui | 10.0 | 0.0 | True | 0.0 | 42.0 | A"
+produits_fournisseur_a.csv,3760540401305,taille invalide,"3760540401305 | Sneakers coda blanc | Nordal | chaussures | blanc |  | 119,99 | non |  | 119.99 | False |  |  | A"
+produits_fournisseur_a.csv,3760644165219,taille invalide,"3760644165219 | Bottines fjord bleu marine | Vestia | chaussures | marine |  | 65,50 | non |  | 65.5 | False |  |  | A"
+produits_fournisseur_a.csv,3760938535124,libellé manquant,"3760938535124 |  | Vestia | vêtements | noir | 38 | 42,50 | non |  | 42.5 | False |  | 38.0 | A"
+produits_fournisseur_a.csv,3760921186456,prix invalide,"3760921186456 | Portefeuille orion vert olive | Vestia | accessoires | olive |  | 0,00 | non |  | 0.0 | False |  |  | A"
+produits_fournisseur_a.csv,37600ABC89800,code-barres invalide,"37600ABC89800 | Casquette arca gris | Kaori | accessoires | gris | TU | 14,50 | non |  | 14.5 | False |  |  | A"
+produits_fournisseur_a.csv,37600ABC56267,code-barres invalide,"37600ABC56267 | Pantalon tailleur solis camel | Vestia | vêtements | camel | 36 | 85,99 | oui | 30.0 | 85.99 | True | 60.19 | 36.0 | A"
+produits_fournisseur_a.csv,3760356468943,prix invalide,"3760356468943 | Jean slim jade vert olive | Vestia | vêtements | olive | 42 | -33,00 | non |  | -33.0 | False |  | 42.0 | A"
+produits_fournisseur_a.csv,3760209836141,taux de remise invalide,"3760209836141 | Sandales haze noir | Nordal | chaussures | noir | 45 | 137,50 | oui | 150.0 | 137.5 | True | -68.75 | 45.0 | A"
+produits_fournisseur_a.csv,3760879766144,doublon dans le fichier,3760879766144 | Bottines tundra camel | Kaori | chaussures | camel | 39 | 131.00 | non |  | 131.0 | False |  | 39.0 | A
+produits_fournisseur_a.csv,376063082164,code-barres invalide,"376063082164 | Chaussettes luna gris | Brisa | accessoires | gris |  | 56,90 | non |  | 56.9 | False |  |  | A"
+produits_fournisseur_a.csv,3760038276200,taille invalide,"3760038276200 | Pantalon chino luna bleu marine | Kaori | vêtements | marine | NC | 32,90 | non |  | 32.9 | False |  |  | A"
+produits_fournisseur_a.csv,3760251865014,doublon dans le fichier,"3760251865014 | Montre echo rouge | Nordal | accessoires | rouge | TU | 10,50 | non |  | 10.5 | False |  |  | A"
+produits_fournisseur_a.csv,3760454659038,taille invalide,"3760454659038 | Robe midi arca beige | Nordal | vêtements | beige |  | 54,50 | non |  | 54.5 | False |  |  | A"
+produits_fournisseur_a.csv,37600ABC61797,code-barres invalide,"37600ABC61797 | Short pulse rouge | Kaori | vêtements | rouge | 38 | 79,99 | non |  | 79.99 | False |  | 38.0 | A"
+produits_fournisseur_a.csv,3760960165559,doublon dans le fichier,"3760960165559 | Montre urban rouge | Brisa | accessoires | rouge |  | 40,99 | non |  | 40.99 | False |  |  | A"
+produits_fournisseur_a.csv,3760529265126,doublon dans le fichier,"3760529265126 | Portefeuille cobalt bleu marine | Nordal | accessoires | marine |  | 48,50 | non |  | 48.5 | False |  |  | A"
+produits_fournisseur_a.csv,3760576013718,taille invalide,"3760576013718 | Robe midi bora beige | Nordal | vêtements | beige | NC | 31,90 | non |  | 31.9 | False |  |  | A"
+produits_fournisseur_a.csv,3760972711003,doublon dans le fichier,"3760972711003 | Robe midi vega noir | Nordal | vêtements | noir | 36 | 22,50 | oui | 40.0 | 22.5 | True | 13.5 | 36.0 | A"
+produits_fournisseur_a.csv,3760965128986,libellé manquant,"3760965128986 |  | Kaori | chaussures | camel | 45 | 131,00 | non |  | 131.0 | False |  | 45.0 | A"
+produits_fournisseur_a.csv,3760538815800,doublon dans le fichier,"3760538815800 | Pantalon cargo arca gris | Nordal | vêtements | gris | 36 | 41,50 | non |  | 41.5 | False |  | 36.0 | A"
+produits_fournisseur_a.csv,3760917257870,doublon dans le fichier,"3760917257870 | Montre dune gris | Vestia | accessoires | gris | TU | 21,99 | non |  | 21.99 | False |  |  | A"
+produits_fournisseur_a.csv,3760117304541,doublon dans le fichier,3760117304541 | Bottines tundra camel | Kaori | chaussures | camel | 43 | 131.00 | non |  | 131.0 | False |  | 43.0 | A
+produits_fournisseur_a.csv,3760674205039,doublon dans le fichier,"3760674205039 | Bonnet quartz bleu marine | Brisa | accessoires | marine | TU | 13,99 | non |  | 13.99 | False |  |  | A"
+produits_fournisseur_a.csv,3760529697422,doublon dans le fichier,"3760529697422 | Short zephyr noir | Brisa | vêtements | noir | 44 | 57,00 | non |  | 57.0 | False |  | 44.0 | A"
+produits_fournisseur_a.csv,3760048845854,doublon dans le fichier,"3760048845854 | Gants prism blanc | Montclair | accessoires | blanc | TU | 25,99 | non |  | 25.99 | False |  |  | A"
+produits_fournisseur_a.csv,3760981326816,taille invalide,"3760981326816 | Jupe plissée kilo rouge | Vestia | vêtements | rouge | NC | 42,99 | non |  | 42.99 | False |  |  | A"
+produits_fournisseur_a.csv,3760631654023,taille invalide,3760631654023 | Sandales iris rouge | Vestia | chaussures | rouge |  | 90.90 | non |  | 90.9 | False |  |  | A
+produits_fournisseur_a.csv,3760897367743,libellé manquant,"3760897367743 |  | Nordal | vêtements | blanc | 34 | 70,99 | non |  | 70.99 | False |  | 34.0 | A"
+produits_fournisseur_a.csv,3760455125365,doublon dans le fichier,"3760455125365 | Bottines tundra camel | Kaori | chaussures | camel | 38 | 131,00 | non |  | 131.0 | False |  | 38.0 | A"
+produits_fournisseur_a.csv,3760801697942,doublon dans le fichier,"3760801697942 | Jean slim delta camel | Kaori | vêtements | camel | 40 | 60,00 | non |  | 60.0 | False |  | 40.0 | A"
+produits_fournisseur_a.csv,3760328406119,prix invalide,"3760328406119 | Ceinture tundra beige | Montclair | accessoires | beige | TU | 0,00 | oui | 10.0 | 0.0 | True | 0.0 |  | A"
+produits_fournisseur_a.csv,3760924581661,doublon dans le fichier,"3760924581661 | Montre haze noir | Montclair | accessoires | noir | TU | 12,90 | oui | 25.0 | 12.9 | True | 9.68 |  | A"
+produits_fournisseur_a.csv,3760433456856,doublon dans le fichier,"3760433456856 | Mocassins gala noir | Brisa | chaussures | noir | 43 | 60,99 | oui | 10.0 | 60.99 | True | 54.89 | 43.0 | A"
+produits_fournisseur_a.csv,3760131260649,doublon dans le fichier,"3760131260649 | Sneakers arca beige | Kaori | chaussures | beige | 45 | 128,50 | oui | 15.0 | 128.5 | True | 109.22 | 45.0 | A"
+produits_fournisseur_a.csv,3760921186456,prix invalide,"3760921186456 | Portefeuille orion vert olive | Vestia | accessoires | olive |  | 0,00 | non |  | 0.0 | False |  |  | A"
+produits_fournisseur_a.csv,3760270329849,taux de remise invalide,"3760270329849 | Mocassins gala rouge | Montclair | chaussures | rouge | 39 | 74,50 | oui |  | 74.5 | True |  | 39.0 | A"
+produits_fournisseur_a.csv,3760800444240,taux de remise invalide,"3760800444240 | Sneakers coda blanc | Nordal | chaussures | blanc | 43 | 119,99 | oui | 150.0 | 119.99 | True | -60.0 | 43.0 | A"
+produits_fournisseur_a.csv,37600ABC54270,code-barres invalide,"37600ABC54270 | Écharpe tundra vert olive | Nordal | accessoires | olive |  | 26,90 | non |  | 26.9 | False |  |  | A"
+produits_fournisseur_b.json,3760404385918,prix invalide,3760404385918 | Mocassins nox rouge | chaussures | 47 | -19.9 | False | B-19870 | -19.9 |  |  | False | 47.0 |  | B
+produits_fournisseur_b.json,376084473694,code-barres invalide,376084473694 | Mocassins gala rouge | chaussures | 44 | 74.50 | False | B-54241 | 74.5 |  |  | False | 44.0 |  | B
+produits_fournisseur_b.json,3760389232542,prix invalide,3760389232542 | Gants terra vert olive | accessoires |  |  | True | B-58141 |  |  |  | True |  |  | B
+produits_fournisseur_b.json,3760067279708,taille invalide,"3760067279708 | Jean slim jade vert olive | vêtements | NC | 33,00 | False | B-15918 | 33.0 |  |  | False |  |  | B"
+produits_fournisseur_b.json,3760025543292,taille invalide,3760025543292 | Jean slim nox blanc | vêtements |  | 36.50€ (-30%) | True | B-21656 | 36.5 | 30.0 | 25.55 | True |  |  | B
+produits_fournisseur_b.json,3760760488568,doublon dans le fichier,3760760488568 | Chaussures de running tundra gris | chaussures | 41 | 144.0 | False | B-62618 | 144.0 |  |  | False | 41.0 |  | B
+produits_fournisseur_b.json,3760416012215,doublon dans le fichier,3760416012215 | Chaussures de running fjord blanc | chaussures | 39 | 85.00 | False | B-40350 | 85.0 |  |  | False | 39.0 |  | B
+produits_fournisseur_b.json,3760957749175,taille invalide,3760957749175 | Pantalon tailleur prism beige | vêtements |  | 94.9 | False | B-93849 | 94.9 |  |  | False |  |  | B
+produits_fournisseur_b.json,3760783207689,taille invalide,"3760783207689 | Derbies mistral gris | chaussures | NC | 116,99 | False | B-86153 | 116.99 |  |  | False |  |  | B"
+produits_fournisseur_b.json,3760130420372,doublon dans le fichier,"3760130420372 | Gants luna camel | accessoires |  | 20,50 | False | B-35741 | 20.5 |  |  | False |  |  | B"
+produits_fournisseur_b.json,3760629878820,libellé manquant,"3760629878820 |  | vêtements | 42 | 54,50 | False | B-42049 | 54.5 |  |  | False | 42.0 |  | B"
+produits_fournisseur_b.json,3760850017036,doublon dans le fichier,3760850017036 | Pantalon cargo brio beige | vêtements | 46 | 19.9 | False | B-69220 | 19.9 |  |  | False | 46.0 |  | B
+produits_fournisseur_b.json,3760170971599,prix invalide,3760170971599 | Pantalon tailleur prism beige | vêtements | 38 | -19.9 | False | B-93939 | -19.9 |  |  | False | 38.0 |  | B
+produits_fournisseur_b.json,376081834572,code-barres invalide,376081834572 | Lunettes de soleil lumen gris | accessoires |  | 25.99 | False | B-96922 | 25.99 |  |  | False |  |  | B
+produits_fournisseur_b.json,376037195101,code-barres invalide,376037195101 | Sneakers arca beige | chaussures | 43 | 128.50€ (-15%) | True | B-54451 | 128.5 | 15.0 | 109.22 | True | 43.0 |  | B
+produits_fournisseur_b.json,3760377902952,doublon dans le fichier,"3760377902952 | Pantalon tailleur bora gris | vêtements | 44 | 76,00€ (-15%) | True | B-51045 | 76.0 | 15.0 | 64.6 | True | 44.0 |  | B"
+produits_fournisseur_b.json,3760809653698,libellé manquant,3760809653698 |  | chaussures | 39 | 50.00 | False | B-57766 | 50.0 |  |  | False | 39.0 |  | B
+produits_fournisseur_b.json,3760439516400,doublon dans le fichier,3760439516400 | Baskets cirrus blanc | chaussures | 42 | 65.99 | False | B-42178 | 65.99 |  |  | False | 42.0 |  | B
+produits_fournisseur_b.json,3760089127612,doublon dans le fichier,3760089127612 | Robe midi arca beige | vêtements | 44 | 54.50 | False | B-81706 | 54.5 |  |  | False | 44.0 |  | B
+produits_fournisseur_b.json,3760877265991,doublon dans le fichier,3760877265991 | Lunettes de soleil jade bleu marine | accessoires |  | 41.00 | False | B-91663 | 41.0 |  |  | False |  |  | B
+produits_fournisseur_b.json,3760056796285,doublon dans le fichier,3760056796285 | Derbies mistral gris | chaussures | 41 | 116.99 | False | B-13671 | 116.99 |  |  | False | 41.0 |  | B
+produits_fournisseur_b.json,3760915792205,taille invalide,"3760915792205 | Pantalon tailleur prism beige | vêtements |  | 94,90 | False | B-39167 | 94.9 |  |  | False |  |  | B"
+produits_fournisseur_b.json,3760890515691,libellé manquant,3760890515691 |  | vêtements | 34 | 43.50 € | False | B-71877 | 43.5 |  |  | False | 34.0 |  | B
+produits_fournisseur_b.json,3760818179837,taille invalide,3760818179837 | Pantalon cargo aero blanc | vêtements | NC | 70.99 € | False | B-60759 | 70.99 |  |  | False |  |  | B
+produits_fournisseur_b.json,3760411884039,doublon dans le fichier,3760411884039 | Short reef rouge | vêtements | 42 | 72.99 | False | B-21536 | 72.99 |  |  | False | 42.0 |  | B
+produits_fournisseur_b.json,3760375089037,doublon dans le fichier,3760375089037 | Lunettes de soleil gala blanc | accessoires |  | 12.99€ (-50%) | True | B-57923 | 12.99 | 50.0 | 6.5 | True |  |  | B
+produits_fournisseur_b.json,376081834572,code-barres invalide,376081834572 | Lunettes de soleil lumen gris | accessoires |  | 25.99 | False | B-96922 | 25.99 |  |  | False |  |  | B
+produits_fournisseur_b.json,376077130301,code-barres invalide,376077130301 | Pantalon chino coda beige | vêtements | 36 | 78.00€ (-30%) | True | B-89210 | 78.0 | 30.0 | 54.6 | True | 36.0 |  | B
+produits_fournisseur_b.json,3760394525110,doublon dans le fichier,"3760394525110 | Jean slim velvet rouge | vêtements | 40 | 21,00 | False | B-67031 | 21.0 |  |  | False | 40.0 |  | B"
+produits_fournisseur_b.json,3760560062432,doublon dans le fichier,3760560062432 | Gants cirrus bleu marine | accessoires |  | 53.90 € | False | B-84293 | 53.9 |  |  | False |  |  | B
+produits_fournisseur_b.json,3760369852623,doublon dans le fichier,3760369852623 | Jupe plissée zephyr vert olive | vêtements | 40 | 33.50 | False | B-79021 | 33.5 |  |  | False | 40.0 |  | B
+produits_fournisseur_b.json,3760991597923,taille invalide,"3760991597923 | Robe midi vega noir | vêtements | NC | 22,50€ (-40%) | True | B-44407 | 22.5 | 40.0 | 13.5 | True |  |  | B"
+produits_fournisseur_c.xlsx,376027107972,code-barres invalide,376027107972 | Short prism beige | Vestia | vêtements | 14.0 | 83.9 | 0 | 83.9 | False |  |  | 46.0 | C
+produits_fournisseur_c.xlsx,3760421204940,prix invalide,3760421204940 | Ceinture solis rouge | Brisa | accessoires |  |  | 1 |  | True |  |  |  | C
+produits_fournisseur_c.xlsx,3760421204940,prix invalide,3760421204940 | Ceinture solis rouge | Brisa | accessoires |  |  | 1 |  | True |  |  |  | C
+produits_fournisseur_c.xlsx,3760518371968,doublon dans le fichier,"3760518371968 | Chaussettes cirrus beige | Nordal | accessoires |  | 39,99 | 1 | 39.99 | True |  |  |  | C"
+produits_fournisseur_c.xlsx,376068568875,code-barres invalide,"376068568875 | Mocassins gala rouge | Montclair | chaussures | 13.0 | 74,50 | 0 | 74.5 | False |  |  | 46.0 | C"
+produits_fournisseur_c.xlsx,3760209121032,doublon dans le fichier,3760209121032 | Sandales haze noir | Nordal | chaussures | 8.0 | 137.5 | 1 | 137.5 | True |  |  | 41.0 | C
+produits_fournisseur_c.xlsx,3760524509102,doublon dans le fichier,"3760524509102 | Short mistral blanc | Brisa | vêtements | 6.0 | 23,00 | 0 | 23.0 | False |  |  | 38.0 | C"
+produits_fournisseur_c.xlsx,3760915792205,libellé manquant,3760915792205 |  | Nordal | vêtements | 2.0 | 94.9 | 0 | 94.9 | False |  |  | 34.0 | C
+produits_fournisseur_c.xlsx,3760792356682,prix invalide,3760792356682 | Lunettes de soleil echo beige | Kaori | accessoires |  |  | 0 |  | False |  |  |  | C
+produits_fournisseur_c.xlsx,3760321265171,prix invalide,3760321265171 | Pantalon tailleur prism beige | Nordal | vêtements | 2.0 | -29.9 | 0 | -29.9 | False |  |  | 34.0 | C
+produits_fournisseur_c.xlsx,3760696310117,libellé manquant,3760696310117 |  | Montclair | vêtements | 16.0 | 39.5 | 0 | 39.5 | False |  |  | 48.0 | C
+produits_fournisseur_c.xlsx,3760864531351,doublon dans le fichier,3760864531351 | Pantalon tailleur jade blanc | Kaori | vêtements | 6.0 | 33.5 | 0 | 33.5 | False |  |  | 38.0 | C
+produits_fournisseur_c.xlsx,3760270329849,doublon dans le fichier,"3760270329849 | Mocassins gala rouge | Montclair | chaussures | 6.0 | 74,50 | 0 | 74.5 | False |  |  | 39.0 | C"
+produits_fournisseur_c.xlsx,3760328406119,libellé manquant,"3760328406119 |  | Montclair | accessoires |  | 49,00 | 1 | 49.0 | True |  |  |  | C"
+produits_fournisseur_c.xlsx,376095774917,code-barres invalide,376095774917 | Pantalon tailleur prism beige | Nordal | vêtements | 14.0 | 94.9 | 0 | 94.9 | False |  |  | 46.0 | C
+produits_fournisseur_c.xlsx,3760235233310,doublon dans le fichier,3760235233310 | Short prism beige | Vestia | vêtements | 6.0 | 83.9 | 0 | 83.9 | False |  |  | 38.0 | C
+produits_fournisseur_c.xlsx,3760780107807,doublon dans le fichier,3760780107807 | Bonnet mistral noir | Kaori | accessoires |  | 44.99 | 0 | 44.99 | False |  |  |  | C
+produits_fournisseur_c.xlsx,3760227844562,doublon dans le fichier,3760227844562 | Casquette atlas beige | Brisa | accessoires |  | 36.9 | 0 | 36.9 | False |  |  |  | C
+produits_fournisseur_c.xlsx,3760890515691,doublon dans le fichier,3760890515691 | Bermuda arca bleu marine | Kaori | vêtements | 2.0 | 43.5 | 0 | 43.5 | False |  |  | 34.0 | C
+produits_fournisseur_c.xlsx,3760175434174,doublon dans le fichier,3760175434174 | Sac à dos alba vert olive | Vestia | accessoires |  | 43.5 | 0 | 43.5 | False |  |  |  | C
+produits_fournisseur_c.xlsx,3760447354285,doublon dans le fichier,3760447354285 | Short zenith camel | Nordal | vêtements | 6.0 | 84 | 1 | 84.0 | True |  |  | 38.0 | C
+produits_fournisseur_c.xlsx,3760164068366,prix invalide,3760164068366 | Jupe plissée ember bleu marine | Nordal | vêtements | 4.0 |  | 0 |  | False |  |  | 36.0 | C
+produits_fournisseur_c.xlsx,3760050434237,prix invalide,3760050434237 | Chaussures de running fjord blanc | Montclair | chaussures | 12.0 | -29.9 | 0 | -29.9 | False |  |  | 45.0 | C
+produits_fournisseur_c.xlsx,376018758789,code-barres invalide,376018758789 | Montre pulse rouge | Montclair | accessoires |  | 14 | 0 | 14.0 | False |  |  |  | C
+clients.csv,CL00758,doublon e-mail,CL00758 | Lucas | Fournier | lucas.fournier@gmail.com | 1976-05-27 00:00:00 | 2025-02-28 08:58:00 | 48.0 | 45+
+clients.csv,CL00769,doublon e-mail,CL00769 | Inès | Bonnet | ines.bonnet@hotmail.com | 2000-03-16 00:00:00 | 2025-02-28 11:21:00 | 24.0 | 20-30
+clients.csv,CL00774,doublon e-mail,CL00774 | Amélie | Bonnet | amelie.bonnet@free.fr | 1958-03-10 00:00:00 | 2025-02-28 13:11:00 | 67.0 | 45+
+clients.csv,CL00777,doublon e-mail,CL00777 | Claire | Colin | claire.colin@orange.fr | 1992-04-01 00:00:00 | 2025-02-28 18:06:00 | 32.0 | 30-45
+clients.csv,CL00753,doublon e-mail,CL00753 | Claire | Laurent | claire.laurent@outlook.fr | 2000-08-06 00:00:00 | 2025-02-28 18:20:00 | 24.0 | 20-30
+clients.csv,CL00768,doublon e-mail,CL00768 | Sophie | Colin | sophie.colin@hotmail.com | 1988-09-24 00:00:00 | 2025-03-01 01:21:00 | 36.0 | 30-45
+clients.csv,CL00151,doublon e-mail,CL00151 | Nadia | Durand | nadia.durand@yahoo.fr | 1973-11-15 00:00:00 | 2025-03-01 05:31:00 | 51.0 | 45+
+clients.csv,CL00076,e-mail invalide,CL00076 | Jean-Pierre | David | jean-pierre.davidyahoo.fr | 1995-07-21 00:00:00 | 2025-03-01 07:09:00 | 29.0 | 20-30
+clients.csv,CL00784,doublon e-mail,CL00784 | Clara | Faure | clara.faure@hotmail.com | 1967-04-11 00:00:00 | 2025-03-01 07:22:00 | 57.0 | 45+
+clients.csv,CL00707,doublon e-mail,CL00707 | Emma | Benali | emma.benali@hotmail.com | 1981-06-23 00:00:00 | 2025-03-01 07:35:00 | 43.0 | 30-45
+clients.csv,CL00737,e-mail invalide,CL00737 | Julien | Bernard | julien.bernardorange.fr | 2002-12-08 00:00:00 | 2025-03-01 07:49:00 | 22.0 | 20-30
+clients.csv,CL00362,date de naissance invalide,CL00362 | Inès | Clement | ines.clement@orange.fr |  | 2025-03-01 08:04:00 |  | 
+clients.csv,CL00569,e-mail invalide,CL00569 | Marie-Claire | Masson | marie-claire.massonoutlook.fr | 1993-12-10 00:00:00 | 2025-03-01 09:38:00 | 31.0 | 30-45
+clients.csv,CL00667,e-mail invalide,CL00667 | Anaïs | Robert | anais.robertlaposte.net | 1964-02-25 00:00:00 | 2025-03-01 10:24:00 | 61.0 | 45+
+clients.csv,CL00113,doublon e-mail,CL00113 | Marie | Perrin | marie.perrin@yahoo.fr | 1976-04-17 00:00:00 | 2025-03-01 11:45:00 | 48.0 | 45+
+clients.csv,CL00549,doublon e-mail,CL00549 | Inès | Nguyen | ines.nguyen@gmail.com | 1989-07-04 00:00:00 | 2025-03-01 13:08:00 | 35.0 | 30-45
+clients.csv,CL00770,doublon e-mail,CL00770 | Mathieu | Guerin | mathieu.guerin@laposte.net | 1953-11-26 00:00:00 | 2025-03-01 16:51:00 | 71.0 | 45+
+clients.csv,CL00164,e-mail invalide,CL00164 | Florian | Blanc | florian.blanc@ | 1996-05-15 00:00:00 | 2025-03-01 17:00:00 | 28.0 | 20-30
+clients.csv,CL00776,doublon e-mail,CL00776 | Maxime | David | maxime.david@gmail.com | 1961-12-22 00:00:00 | 2025-03-01 17:26:00 | 63.0 | 45+
+clients.csv,CL00782,doublon e-mail,CL00782 | Maxime | Legrand | maxime.legrand@outlook.fr | 1957-06-18 00:00:00 | 2025-03-01 17:51:00 | 67.0 | 45+
+clients.csv,CL00462,doublon e-mail,CL00462 | Yanis | Moreau | yanis.moreau@hotmail.com | 2006-11-22 00:00:00 | 2025-03-01 19:17:00 | 18.0 | moins de 20
+clients.csv,CL00291,e-mail manquant,CL00291 | Amélie | Garnier |  | 1997-09-17 00:00:00 | 2025-03-01 21:49:00 | 27.0 | 20-30
+clients.csv,CL00383,doublon e-mail,CL00383 | David | Nguyen | david.nguyen@laposte.net | 2002-08-02 00:00:00 | 2025-03-02 06:46:00 | 22.0 | 20-30
+clients.csv,CL00327,doublon e-mail,CL00327 | Fatima | Colin | fatima.colin@laposte.net | 1964-01-14 00:00:00 | 2025-03-02 08:43:00 | 61.0 | 45+
+clients.csv,CL00552,e-mail manquant,CL00552 | Sarah | Vincent |  | 1992-05-07 00:00:00 | 2025-03-02 10:17:00 | 32.0 | 30-45
+clients.csv,CL00565,date de naissance invalide,CL00565 | Laura | Garnier | laura.garnier@gmail.com |  | 2025-03-02 13:04:00 |  | 
+clients.csv,CL00085,e-mail invalide,CL00085 | Chloé | Rousseau | chloe.rousseau@ | 1978-12-16 00:00:00 | 2025-03-02 13:24:00 | 46.0 | 45+
+clients.csv,CL00640,e-mail manquant,CL00640 | Romain | Garnier |  | 2001-03-25 00:00:00 | 2025-03-02 13:39:00 | 23.0 | 20-30
+clients.csv,CL00762,doublon e-mail,CL00762 | Yanis | Perrin | yanis.perrin@free.fr | 1968-09-08 00:00:00 | 2025-03-02 15:58:00 | 56.0 | 45+
+clients.csv,CL00746,doublon e-mail,CL00746 | Maxime | Perrin | maxime.perrin@gmail.com | 1983-03-17 00:00:00 | 2025-03-02 16:32:00 | 41.0 | 30-45
+clients.csv,CL00756,doublon e-mail,CL00756 | Amélie | Mathieu | amelie.mathieu@gmail.com | 1996-05-23 00:00:00 | 2025-03-02 19:56:00 | 28.0 | 20-30
+clients.csv,CL00775,doublon e-mail,CL00775 | Romain | Clement | romain.clement@laposte.net | 1994-01-01 00:00:00 | 2025-03-02 20:10:00 | 31.0 | 30-45
+clients.csv,CL00193,e-mail invalide,CL00193 | Maxime | Bertrand | maxime bertrand@outlook.fr | 1956-04-21 00:00:00 | 2025-03-02 20:24:00 | 68.0 | 45+
+clients.csv,CL00323,e-mail invalide,CL00323 | Clara | Guerin | clara.guerin@ | 1992-03-11 00:00:00 | 2025-03-02 21:26:00 | 32.0 | 30-45
+clients.csv,CL00435,doublon e-mail,CL00435 | Julie | Rousseau | julie.rousseau@hotmail.com | 1984-11-26 00:00:00 | 2025-03-02 21:40:00 | 40.0 | 30-45
+clients.csv,CL00583,doublon e-mail,CL00583 | Inès | Dubois | ines.dubois@yahoo.fr | 1958-06-26 00:00:00 | 2025-03-02 22:31:00 | 66.0 | 45+
+clients.csv,CL00657,âge invalide,CL00657 | Thomas | Masson | thomas.masson@laposte.net | 2015-05-14 00:00:00 | 2025-03-02 23:53:00 | 9.0 | moins de 20
+clients.csv,CL00191,e-mail invalide,CL00191 | Maxime | Dubois | maxime.dubois@ | 1997-08-20 00:00:00 | 2025-03-03 00:30:00 | 27.0 | 20-30
+clients.csv,CL00523,date de naissance invalide,CL00523 | Léa | Picard | lea.picard@free.fr |  | 2025-03-03 00:35:00 |  | 
+clients.csv,CL00476,doublon e-mail,CL00476 | Hugo | Vidal | hugo.vidal@outlook.fr | 1967-12-11 00:00:00 | 2025-03-03 03:37:00 | 57.0 | 45+
+clients.csv,CL00296,date de naissance invalide,CL00296 | Sophie | Roux | sophie.roux@hotmail.com |  | 2025-03-03 07:12:00 |  | 
+clients.csv,CL00310,âge invalide,CL00310 | Nadia | Lefebvre | nadia.lefebvre@laposte.net | 1890-01-01 00:00:00 | 2025-03-03 07:12:00 | 135.0 | 45+
+clients.csv,CL00378,e-mail manquant,CL00378 | Laura | Lefebvre |  | 1965-03-17 00:00:00 | 2025-03-03 08:21:00 | 59.0 | 45+
+clients.csv,CL00587,e-mail manquant,CL00587 | Lucas | Bonnet |  | 1966-08-22 00:00:00 | 2025-03-03 10:04:00 | 58.0 | 45+
+clients.csv,CL00766,doublon e-mail,CL00766 | Hugo | Muller | hugo.muller@yahoo.fr | 1950-04-07 00:00:00 | 2025-03-03 14:16:00 | 74.0 | 45+
+clients.csv,CL00749,doublon e-mail,CL00749 | Clara | Petit | clara.petit@free.fr | 1992-11-21 00:00:00 | 2025-03-03 14:28:00 | 32.0 | 30-45
+clients.csv,CL00721,doublon e-mail,CL00721 | Hugo | Lopez | hugo.lopez@yahoo.fr | 1988-11-16 00:00:00 | 2025-03-03 17:48:00 | 36.0 | 30-45
+clients.csv,CL00794,doublon e-mail,CL00794 | Emma | Vidal | emma.vidal@gmail.com | 1983-03-22 00:00:00 | 2025-03-04 02:24:00 | 41.0 | 30-45
+clients.csv,CL00778,doublon e-mail,CL00778 | Inès | Morin | ines.morin@outlook.fr | 1999-09-08 00:00:00 | 2025-03-04 02:59:00 | 25.0 | 20-30
+clients.csv,CL00173,âge invalide,CL00173 | Karim | Garnier | karim.garnier@yahoo.fr | 2031-06-12 00:00:00 | 2025-03-04 04:15:00 | -7.0 | 
+clients.csv,CL00757,doublon e-mail,CL00757 | Julie | Legrand | julie.legrand@free.fr | 1993-01-02 00:00:00 | 2025-03-04 07:10:00 | 32.0 | 30-45
+clients.csv,CL00741,doublon e-mail,CL00741 | Alexandre | Martinez | alexandre.martinez@gmail.com | 1978-12-07 00:00:00 | 2025-03-04 09:49:00 | 46.0 | 45+
+clients.csv,CL00412,âge invalide,CL00412 | Lucas | Bernard | lucas.bernard@laposte.net | 1890-01-01 00:00:00 | 2025-03-04 10:17:00 | 135.0 | 45+
+clients.csv,CL00231,doublon e-mail,CL00231 | Manon | Leroy | manon.leroy@gmail.com | 1971-08-26 00:00:00 | 2025-03-04 10:51:00 | 53.0 | 45+
+clients.csv,CL00493,doublon e-mail,CL00493 | Clara | Bonnet | clara.bonnet@yahoo.fr | 1967-06-06 00:00:00 | 2025-03-04 11:58:00 | 57.0 | 45+
+clients.csv,CL00345,doublon e-mail,CL00345 | Samuel | Perrin | samuel.perrin@hotmail.com | 2002-01-03 00:00:00 | 2025-03-04 19:09:00 | 23.0 | 20-30
+clients.csv,CL00755,doublon e-mail,CL00755 | Léa | Blanc | lea.blanc@free.fr | 1988-09-11 00:00:00 | 2025-03-04 22:42:00 | 36.0 | 30-45
+clients.csv,CL00101,e-mail invalide,CL00101 | Sophie | Mathieu | sophie.mathieufree.fr | 2001-08-05 00:00:00 | 2025-03-04 22:48:00 | 23.0 | 20-30
+clients.csv,CL00575,doublon e-mail,CL00575 | Chloé | David | chloe.david@yahoo.fr | 1998-05-14 00:00:00 | 2025-03-05 01:02:00 | 26.0 | 20-30
+clients.csv,CL00771,doublon e-mail,CL00771 | Nicolas | Richard | nicolas.richard@outlook.fr | 1993-04-05 00:00:00 | 2025-03-05 01:08:00 | 31.0 | 30-45
+clients.csv,CL00765,doublon e-mail,CL00765 | Sarah | Blanc | sarah.blanc@gmail.com | 1972-07-14 00:00:00 | 2025-03-05 04:17:00 | 52.0 | 45+
+clients.csv,CL00750,doublon e-mail,CL00750 | Clara | Bernard | clara.bernard@free.fr | 1987-11-17 00:00:00 | 2025-03-05 04:55:00 | 37.0 | 30-45
+clients.csv,CL00284,e-mail invalide,CL00284 | Florian | Benali | florian.benalioutlook.fr | 1958-08-23 00:00:00 | 2025-03-05 05:53:00 | 66.0 | 45+
+clients.csv,CL00791,doublon e-mail,CL00791 | Sarah | Robin | sarah.robin@yahoo.fr | 1969-12-02 00:00:00 | 2025-03-05 07:23:00 | 55.0 | 45+
+clients.csv,CL00354,doublon e-mail,CL00354 | Sarah | Nicolas | sarah.nicolas@hotmail.com | 1961-11-15 00:00:00 | 2025-03-05 11:51:00 | 63.0 | 45+
+clients.csv,CL00790,doublon e-mail,CL00790 | Benoît | Dumont | benoit.dumont@hotmail.com | 1955-01-04 00:00:00 | 2025-03-05 15:22:00 | 70.0 | 45+
+clients.csv,CL00321,doublon e-mail,CL00321 | Élodie | Simon | elodie.simon@free.fr | 1952-02-17 00:00:00 | 2025-03-05 18:08:00 | 73.0 | 45+
+clients.csv,CL00374,âge invalide,CL00374 | Nicolas | Leroy | nicolas.leroy@free.fr | 2015-05-14 00:00:00 | 2025-03-05 18:30:00 | 9.0 | moins de 20
+clients.csv,CL00780,doublon e-mail,CL00780 | Océane | Lambert | oceane.lambert@free.fr | 2006-11-10 00:00:00 | 2025-03-05 19:51:00 | 18.0 | moins de 20
+clients.csv,CL00799,doublon e-mail,CL00799 | Paul | Dupont | paul.dupont@free.fr | 1968-06-15 00:00:00 | 2025-03-05 20:59:00 | 56.0 | 45+
+clients.csv,CL00336,âge invalide,CL00336 | David | Da Silva | david.da-silva@yahoo.fr | 2031-06-12 00:00:00 | 2025-03-05 21:13:00 | -7.0 | 
+clients.csv,CL00372,date de naissance invalide,CL00372 | Élodie | Dupont | elodie.dupont@orange.fr |  | 2025-03-05 22:08:00 |  | 
+clients.csv,CL00627,âge invalide,CL00627 | Lucas | Dumont | lucas.dumont@gmail.com | 2015-05-14 00:00:00 | 2025-03-05 22:20:00 | 9.0 | moins de 20
+clients.csv,CL00379,e-mail manquant,CL00379 | Océane | Lefebvre |  | 1980-01-01 00:00:00 | 2025-03-05 22:34:00 | 45.0 | 45+
+clients.csv,CL00244,e-mail invalide,CL00244 | Alexandre | Petit | alexandre.petitgmail.com | 2002-11-08 00:00:00 | 2025-03-05 22:48:00 | 22.0 | 20-30
+clients.csv,CL00798,doublon e-mail,CL00798 | Élodie | Haddad | elodie.haddad@laposte.net | 1954-11-14 00:00:00 | 2025-03-05 22:58:00 | 70.0 | 45+
+clients.csv,CL00613,e-mail invalide,CL00613 | David | Martin | david.martingmail.com | 1980-09-26 00:00:00 | 2025-03-06 02:16:00 | 44.0 | 30-45
+clients.csv,CL00621,âge invalide,CL00621 | Thomas | Bernard | thomas.bernard@laposte.net | 2015-05-14 00:00:00 | 2025-03-06 03:18:00 | 9.0 | moins de 20
+clients.csv,CL00093,doublon e-mail,CL00093 | Anaïs | Bernard | anais.bernard@orange.fr | 1994-04-14 00:00:00 | 2025-03-06 05:26:00 | 30.0 | 30-45
+clients.csv,CL00019,doublon e-mail,CL00019 | Amélie | Mercier | amelie.mercier@hotmail.com | 1954-07-20 00:00:00 | 2025-03-06 06:22:00 | 70.0 | 45+
+clients.csv,CL00793,doublon e-mail,CL00793 | Laura | Lambert | laura.lambert@yahoo.fr | 1973-09-13 00:00:00 | 2025-03-06 06:36:00 | 51.0 | 45+
+clients.csv,CL00042,doublon e-mail,CL00042 | David | Perrin | david.perrin@free.fr | 1953-06-18 00:00:00 | 2025-03-06 09:41:00 | 71.0 | 45+
+clients.csv,CL00783,doublon e-mail,CL00783 | Élodie | Simon | elodie.simon@yahoo.fr | 1965-10-18 00:00:00 | 2025-03-06 09:43:00 | 59.0 | 45+
+clients.csv,CL00054,e-mail manquant,CL00054 | Clara | Morel |  | 1969-12-20 00:00:00 | 2025-03-06 10:59:00 | 55.0 | 45+
+clients.csv,CL00788,doublon e-mail,CL00788 | Chloé | Morel | chloe.morel@outlook.fr | 1982-12-18 00:00:00 | 2025-03-06 15:06:00 | 42.0 | 30-45
+clients.csv,CL00367,e-mail invalide,CL00367 | Mathieu | Picard | mathieu.picardfree.fr | 1992-08-08 00:00:00 | 2025-03-06 16:47:00 | 32.0 | 30-45
+clients.csv,CL00752,doublon e-mail,CL00752 | Samuel | Caron | samuel.caron@laposte.net | 1993-10-03 00:00:00 | 2025-03-06 19:46:00 | 31.0 | 30-45
+clients.csv,CL00305,doublon e-mail,CL00305 | Marie-Claire | Henry | marie-claire.henry@outlook.fr | 1970-02-26 00:00:00 | 2025-03-06 22:23:00 | 55.0 | 45+
+clients.csv,CL00747,doublon e-mail,CL00747 | David | Fournier | david.fournier@outlook.fr | 1959-05-27 00:00:00 | 2025-03-07 09:22:00 | 65.0 | 45+
+clients.csv,CL00395,âge invalide,CL00395 | Claire | Girard | claire.girard@free.fr | 1890-01-01 00:00:00 | 2025-03-07 10:07:00 | 135.0 | 45+
+clients.csv,CL00614,doublon e-mail,CL00614 | Claire | Morel | claire.morel@yahoo.fr | 1955-07-25 00:00:00 | 2025-03-07 11:47:00 | 69.0 | 45+
+clients.csv,CL00767,doublon e-mail,CL00767 | Antoine | Lambert | antoine.lambert@gmail.com | 1960-07-01 00:00:00 | 2025-03-07 12:18:00 | 64.0 | 45+
+clients.csv,CL00460,doublon e-mail,CL00460 | Élodie | Bertrand | elodie.bertrand@yahoo.fr | 1969-02-25 00:00:00 | 2025-03-07 12:25:00 | 56.0 | 45+
+clients.csv,CL00120,âge invalide,CL00120 | Emma | Lopez | emma.lopez@laposte.net | 2015-05-14 00:00:00 | 2025-03-07 23:35:00 | 9.0 | moins de 20
+clients.csv,CL00561,e-mail manquant,CL00561 | Kevin | Fontaine |  | 1960-07-26 00:00:00 | 2025-03-08 00:22:00 | 64.0 | 45+
+clients.csv,CL00600,doublon e-mail,CL00600 | Sarah | Caron | sarah.caron@gmail.com | 1975-09-09 00:00:00 | 2025-03-08 03:16:00 | 49.0 | 45+
+clients.csv,CL00580,e-mail invalide,CL00580 | Mathieu | Dupont | mathieu dupont@orange.fr | 1990-06-27 00:00:00 | 2025-03-08 05:37:00 | 34.0 | 30-45
+clients.csv,CL00475,e-mail manquant,CL00475 | Yanis | Lefebvre |  | 1982-10-15 00:00:00 | 2025-03-08 07:19:00 | 42.0 | 30-45
+clients.csv,CL00748,doublon e-mail,CL00748 | Karim | Robin | karim.robin@orange.fr | 1961-10-13 00:00:00 | 2025-03-08 11:04:00 | 63.0 | 45+
+clients.csv,CL00650,e-mail invalide,CL00650 | Laura | Michel | laura michel@gmail.com | 1961-04-12 00:00:00 | 2025-03-08 11:12:00 | 63.0 | 45+
+clients.csv,CL00446,âge invalide,CL00446 | Yanis | Fournier | yanis.fournier@laposte.net | 2031-06-12 00:00:00 | 2025-03-08 21:42:00 | -7.0 | 
+clients.csv,CL00601,âge invalide,CL00601 | Alexandre | Fontaine | alexandre.fontaine@outlook.fr | 2031-06-12 00:00:00 | 2025-03-09 01:03:00 | -7.0 | 
+clients.csv,CL00773,doublon e-mail,CL00773 | Camille | Mathieu | camille.mathieu@laposte.net | 1955-02-23 00:00:00 | 2025-03-09 02:01:00 | 70.0 | 45+
+clients.csv,CL00387,e-mail invalide,CL00387 | Océane | Durand | oceane durand@free.fr | 1986-03-21 00:00:00 | 2025-03-09 09:00:00 | 38.0 | 30-45
+clients.csv,CL00077,e-mail invalide,CL00077 | Romain | Blanc | romain.blancyahoo.fr | 1997-01-08 00:00:00 | 2025-03-09 17:08:00 | 28.0 | 20-30
+clients.csv,CL00302,e-mail manquant,CL00302 | Lucas | Richard |  | 1972-11-24 00:00:00 | 2025-03-09 19:37:00 | 52.0 | 45+
+clients.csv,CL00227,doublon e-mail,CL00227 | Élodie | Muller | elodie.muller@outlook.fr | 1982-12-04 00:00:00 | 2025-03-09 20:22:00 | 42.0 | 30-45
+stock.csv,MAG125,doublon : version plus ancienne,MAG125 | 3760595179143 | 1.0 | 2025-03-10 05:11:00
+stock.csv,MAG014,doublon : version plus ancienne,MAG014 | 3760312683939 | 68.0 | 2025-03-10 05:11:00
+stock.csv,MAG043,doublon : version plus ancienne,MAG043 | 3760818179837 | 78.0 | 2025-03-10 05:14:00
+stock.csv,MAG288,doublon : version plus ancienne,MAG288 | 3760778124700 | 75.0 | 2025-03-10 05:16:00
+stock.csv,MAG022,stock négatif,MAG022 | 3760792887247 | -10.0 | 2025-03-10 05:24:00
+stock.csv,MAG050,doublon : version plus ancienne,MAG050 | 3760968069156 | 101.0 | 2025-03-10 05:37:00
+stock.csv,MAG202,doublon : version plus ancienne,MAG202 | 3760428457622 | 35.0 | 2025-03-10 05:38:00
+stock.csv,MAG270,stock négatif,MAG270 | 3760183409409 | -14.0 | 2025-03-10 06:03:00
+stock.csv,MAG296,quantité invalide,MAG296 | 3760444378604 |  | 2025-03-10 06:06:00
+stock.csv,MAG276,stock négatif,MAG276 | 3760085162440 | -2.0 | 2025-03-10 06:10:00
+stock.csv,MAG304,quantité invalide,MAG304 | 3760439516400 |  | 2025-03-10 06:16:00
+stock.csv,MAG204,doublon : version plus ancienne,MAG204 | 3760164068366 | 19.0 | 2025-03-10 06:17:00
+stock.csv,MAG258,doublon : version plus ancienne,MAG258 | 3760529392365 | 58.0 | 2025-03-10 06:26:00
+stock.csv,MAG170,stock négatif,MAG170 | 3760675359397 | -3.0 | 2025-03-10 06:29:00
+stock.csv,MAG231,stock négatif,MAG231 | 3760776196020 | -4.0 | 2025-03-10 06:37:00
+stock.csv,MAG094,stock négatif,MAG094 | 3760436587021 | -11.0 | 2025-03-10 06:49:00
+stock.csv,MAG157,stock négatif,MAG157 | 3760462785798 | -8.0 | 2025-03-10 06:50:00
+stock.csv,MAG298,doublon : version plus ancienne,MAG298 | 3760579429813 | 94.0 | 2025-03-10 06:51:00
+stock.csv,MAG074,doublon : version plus ancienne,MAG074 | 3760363221999 | 104.0 | 2025-03-10 06:52:00
+stock.csv,MAG280,produit inconnu,MAG280 | 3760478834237 | 25.0 | 2025-03-10 07:00:00
+stock.csv,MAG951,magasin inconnu,MAG951 | 3760137303722 | 7.0 | 2025-03-10 07:00:00
+stock.csv,MAG145,produit inconnu,MAG145 | 3760197472857 | 18.0 | 2025-03-10 07:00:00
+stock.csv,MAG162,produit inconnu,MAG162 | 3760521229973 | 50.0 | 2025-03-10 07:00:00
+stock.csv,MAG069,produit inconnu,MAG069 | 3760584516928 | 19.0 | 2025-03-10 07:00:00
+stock.csv,MAG914,magasin inconnu,MAG914 | 3760928329214 | 26.0 | 2025-03-10 07:00:00
+stock.csv,MAG131,produit inconnu,MAG131 | 3760262177915 | 17.0 | 2025-03-10 07:00:00
+stock.csv,MAG320,produit inconnu,MAG320 | 3760150822484 | 50.0 | 2025-03-10 07:00:00
+stock.csv,MAG005,produit inconnu,MAG005 | 3760534428929 | 42.0 | 2025-03-10 07:00:00
+stock.csv,MAG940,magasin inconnu,MAG940 | 3760122195882 | 4.0 | 2025-03-10 07:00:00
+stock.csv,MAG045,produit inconnu,MAG045 | 3760488533892 | 52.0 | 2025-03-10 07:00:00
+stock.csv,MAG294,produit inconnu,MAG294 | 3760498044425 | 7.0 | 2025-03-10 07:00:00
+stock.csv,MAG096,produit inconnu,MAG096 | 3760525211318 | 13.0 | 2025-03-10 07:00:00
+stock.csv,MAG977,magasin inconnu,MAG977 | 3760192974684 | 45.0 | 2025-03-10 07:00:00
+stock.csv,MAG973,magasin inconnu,MAG973 | 3760975389186 | 38.0 | 2025-03-10 07:00:00
+stock.csv,MAG942,magasin inconnu,MAG942 | 3760708349081 | 18.0 | 2025-03-10 07:00:00
+stock.csv,MAG006,produit inconnu,MAG006 | 3760011773641 | 29.0 | 2025-03-10 07:00:00
+stock.csv,MAG971,magasin inconnu,MAG971 | 3760455125365 | 54.0 | 2025-03-10 07:00:00
+stock.csv,MAG323,produit inconnu,MAG323 | 3760695382887 | 38.0 | 2025-03-10 07:00:00
+stock.csv,MAG004,produit inconnu,MAG004 | 3760313028357 | 35.0 | 2025-03-10 07:00:00
+stock.csv,MAG240,produit inconnu,MAG240 | 3760883963393 | 28.0 | 2025-03-10 07:00:00
+stock.csv,MAG132,produit inconnu,MAG132 | 3760780944112 | 50.0 | 2025-03-10 07:00:00
+stock.csv,MAG238,produit inconnu,MAG238 | 3760894905085 | 15.0 | 2025-03-10 07:00:00
+stock.csv,MAG252,produit inconnu,MAG252 | 3760421484885 | 1.0 | 2025-03-10 07:00:00
+stock.csv,MAG278,produit inconnu,MAG278 | 3760891623425 | 24.0 | 2025-03-10 07:00:00
+stock.csv,MAG134,produit inconnu,MAG134 | 3760640712073 | 34.0 | 2025-03-10 07:00:00
+stock.csv,MAG076,produit inconnu,MAG076 | 3760710814485 | 8.0 | 2025-03-10 07:00:00
+stock.csv,MAG904,magasin inconnu,MAG904 | 3760229837210 | 24.0 | 2025-03-10 07:00:00
+stock.csv,MAG068,produit inconnu,MAG068 | 3760751536827 | 30.0 | 2025-03-10 07:00:00
+stock.csv,MAG231,produit inconnu,MAG231 | 3760676111185 | 13.0 | 2025-03-10 07:00:00
+stock.csv,MAG079,produit inconnu,MAG079 | 3760504601239 | 54.0 | 2025-03-10 07:00:00
+stock.csv,MAG014,produit inconnu,MAG014 | 3760239054034 | 50.0 | 2025-03-10 07:00:00
+stock.csv,MAG082,produit inconnu,MAG082 | 3760479860426 | 48.0 | 2025-03-10 07:00:00
+stock.csv,MAG117,doublon : version plus ancienne,MAG117 | 3760990517441 | 23.0 | 2025-03-10 07:00:00
+stock.csv,MAG907,magasin inconnu,MAG907 | 3760428457622 | 5.0 | 2025-03-10 07:00:00
+stock.csv,MAG260,produit inconnu,MAG260 | 3760431301035 | 53.0 | 2025-03-10 07:00:00
+stock.csv,MAG981,magasin inconnu,MAG981 | 3760850251225 | 29.0 | 2025-03-10 07:00:00
+stock.csv,MAG957,magasin inconnu,MAG957 | 3760928329214 | 24.0 | 2025-03-10 07:00:00
+stock.csv,MAG992,magasin inconnu,MAG992 | 3760446651231 | 46.0 | 2025-03-10 07:00:00
+stock.csv,MAG121,produit inconnu,MAG121 | 3760785908652 | 38.0 | 2025-03-10 07:00:00
+stock.csv,MAG205,produit inconnu,MAG205 | 3760166558087 | 46.0 | 2025-03-10 07:00:00
+stock.csv,MAG163,produit inconnu,MAG163 | 3760569000886 | 27.0 | 2025-03-10 07:00:00
+stock.csv,MAG086,produit inconnu,MAG086 | 3760520814095 | 15.0 | 2025-03-10 07:00:00
+stock.csv,MAG064,doublon : version plus ancienne,MAG064 | 3760376864237 | 19.0 | 2025-03-10 07:20:00
+stock.csv,MAG236,stock négatif,MAG236 | 3760552687254 | -2.0 | 2025-03-10 07:30:00
+stock.csv,MAG256,stock négatif,MAG256 | 3760911470169 | -11.0 | 2025-03-10 07:33:00
+stock.csv,MAG157,quantité invalide,MAG157 | 3760949436892 |  | 2025-03-10 07:45:00
+stock.csv,MAG009,stock négatif,MAG009 | 3760221615199 | -6.0 | 2025-03-10 07:48:00
+stock.csv,MAG191,stock négatif,MAG191 | 3760221615199 | -5.0 | 2025-03-10 07:49:00
+stock.csv,MAG032,quantité invalide,MAG032 | 3760048845854 |  | 2025-03-10 07:52:00
+stock.csv,MAG044,stock négatif,MAG044 | 3760404111210 | -7.0 | 2025-03-10 08:19:00
+stock.csv,MAG278,quantité invalide,MAG278 | 3760856019348 |  | 2025-03-10 08:29:00
+stock.csv,MAG136,stock négatif,MAG136 | 3760462198765 | -8.0 | 2025-03-10 08:34:00
+stock.csv,MAG138,stock négatif,MAG138 | 3760972827339 | -5.0 | 2025-03-10 08:37:00
+stock.csv,MAG156,stock négatif,MAG156 | 3760210237029 | -10.0 | 2025-03-10 08:40:00
+stock.csv,MAG072,doublon : version plus ancienne,MAG072 | 3760425249688 | 79.0 | 2025-03-10 08:45:00
+stock.csv,MAG149,doublon : version plus ancienne,MAG149 | 3760626689634 | 112.0 | 2025-03-10 08:49:00
+stock.csv,MAG062,quantité invalide,MAG062 | 3760135379279 |  | 2025-03-10 08:54:00
+stock.csv,MAG093,doublon : version plus ancienne,MAG093 | 3760444378604 | 71.0 | 2025-03-10 08:54:00
+commandes.json,fatima_martin_fatima.martin.zz286@free.fr_1741507107,client inconnu,fatima_martin_fatima.martin.zz286@free.fr_1741507107 | 3760125415086 | 1 | 1741507107 | fatima.martin.zz286@free.fr | 2025-03-09 07:58:27+00:00 | 2025-03-09 | PLACED | commandée
+commandes.json,claire_da-silva_claire.da-silva.zz129@hotmail.com_1741514609,client inconnu,claire_da-silva_claire.da-silva.zz129@hotmail.com_1741514609 | 3760519307645 | 1 | 1741514609 | claire.da-silva.zz129@hotmail.com | 2025-03-09 10:03:29+00:00 | 2025-03-09 | DELIVERED | livrée
+commandes.json,kevin_mercier_kevin.mercier.zz261@hotmail.com_1741479845,client inconnu,kevin_mercier_kevin.mercier.zz261@hotmail.com_1741479845 | 3760856019348 | 1 | 1741479845 | kevin.mercier.zz261@hotmail.com | 2025-03-09 00:24:05+00:00 | 2025-03-09 | DELIVERED | livrée
+commandes.json,paul_dupont_paul.dupont@free.fr_1741564774,produit inconnu,paul_dupont_paul.dupont@free.fr_1741564774 | 3760097210047 | 3 | 1741564774 | paul.dupont@free.fr | 2025-03-09 23:59:34+00:00 | 2025-03-10 | SHIPPED | expédiée
+commandes.json,laura_laura.masson@free.fr_1741608485,numéro de commande mal formé,laura_laura.masson@free.fr_1741608485 | 3760637447384 | 1 | 1741608485 | 1741608485 | 2025-03-10 12:08:05+00:00 | 2025-03-10 | PAID | payée
+commandes.json,alexandre_alexandre.robert@orange.fr_1741569556,numéro de commande mal formé,alexandre_alexandre.robert@orange.fr_1741569556 | 3760660312666 | 1 | 1741569556 | 1741569556 | 2025-03-10 01:19:16+00:00 | 2025-03-10 | PAID | payée
+commandes.json,clara_da-silva_clara.da-silva.zz256@laposte.net_1741629366,client inconnu,clara_da-silva_clara.da-silva.zz256@laposte.net_1741629366 | 3760436043817 | 1 | 1741629366 | clara.da-silva.zz256@laposte.net | 2025-03-10 17:56:06+00:00 | 2025-03-10 | SHIPPED | expédiée
+commandes.json,sophie_colin_sophie.colin@hotmail.com_1741568746,doublon exact,sophie_colin_sophie.colin@hotmail.com_1741568746 | 3760544247770 | 2 | 1741568746 | sophie.colin@hotmail.com | 2025-03-10 01:05:46+00:00 | 2025-03-10 | PAID | payée
+commandes.json,nadia_bonnet_nadia.bonnet@outlook.fr_1741580987,produit inconnu,nadia_bonnet_nadia.bonnet@outlook.fr_1741580987 | 3760086139014 | 3 | 1741580987 | nadia.bonnet@outlook.fr | 2025-03-10 04:29:47+00:00 | 2025-03-10 | SHIPPED | expédiée
+commandes.json,lea_fontaine_lea.fontaine@free.fr_1741542551,produit inconnu,lea_fontaine_lea.fontaine@free.fr_1741542551 | 3760666526753 | 3 | 1741542551 | lea.fontaine@free.fr | 2025-03-09 17:49:11+00:00 | 2025-03-09 | SHIPPED | expédiée
+commandes.json,camille_morin_camille.morin.zz274@hotmail.com_1741465515,client inconnu,camille_morin_camille.morin.zz274@hotmail.com_1741465515 | 3760745595526 | 1 | 1741465515 | camille.morin.zz274@hotmail.com | 2025-03-08 20:25:15+00:00 | 2025-03-08 | PAID | payée
+commandes.json,clara_picard_clara.picard.zz178@orange.fr_1741550957,client inconnu,clara_picard_clara.picard.zz178@orange.fr_1741550957 | 3760644952932 | 1 | 1741550957 | clara.picard.zz178@orange.fr | 2025-03-09 20:09:17+00:00 | 2025-03-09 | DELIVERED | livrée
+commandes.json,julien_roux_julien.roux@laposte.net_1741560563,quantité invalide,julien_roux_julien.roux@laposte.net_1741560563 | 3760419172688 | 0 | 1741560563 | julien.roux@laposte.net | 2025-03-09 22:49:23+00:00 | 2025-03-09 | PAID | payée
+commandes.json,ines_dupont_ines.dupont.zz465@free.fr_1741392651,client inconnu,ines_dupont_ines.dupont.zz465@free.fr_1741392651 | 3760000218030 | 1 | 1741392651 | ines.dupont.zz465@free.fr | 2025-03-08 00:10:51+00:00 | 2025-03-08 | CANCELLED | annulée
+commandes.json,clara_lefebvre_clara.lefebvre@laposte.net_1741620692,produit inconnu,clara_lefebvre_clara.lefebvre@laposte.net_1741620692 | 3760386816837 | 2 | 1741620692 | clara.lefebvre@laposte.net | 2025-03-10 15:31:32+00:00 | 2025-03-10 | PAID | payée
+commandes.json,lucas_nguyen_lucas.nguyen@yahoo.fr_1741586268,doublon exact,lucas_nguyen_lucas.nguyen@yahoo.fr_1741586268 | 3760089127612 | 1 | 1741586268 | lucas.nguyen@yahoo.fr | 2025-03-10 05:57:48+00:00 | 2025-03-10 | CANCELLED | annulée
+commandes.json,kevin_richard_kevin.richard.zz196@orange.fr_1741625367,client inconnu,kevin_richard_kevin.richard.zz196@orange.fr_1741625367 | 3760303416041 | 1 | 1741625367 | kevin.richard.zz196@orange.fr | 2025-03-10 16:49:27+00:00 | 2025-03-10 | CANCELLED | annulée
+commandes.json,sophie_colin_sophie.colin@hotmail.com_1741840228,date dans le futur,sophie_colin_sophie.colin@hotmail.com_1741840228 | 3760818179837 | 1 | 1741840228 | sophie.colin@hotmail.com | 2025-03-13 04:30:28+00:00 | 2025-03-13 | PLACED | commandée
+commandes.json,paul_nguyen_paul.nguyen.zz886@gmail.com_1741528024,client inconnu,paul_nguyen_paul.nguyen.zz886@gmail.com_1741528024 | 3760009982987 | 1 | 1741528024 | paul.nguyen.zz886@gmail.com | 2025-03-09 13:47:04+00:00 | 2025-03-09 | PAID | payée
+commandes.json,thomas_garnier_thomas.garnier.zz196@free.fr_1741503367,client inconnu,thomas_garnier_thomas.garnier.zz196@free.fr_1741503367 | 3760792356682 | 1 | 1741503367 | thomas.garnier.zz196@free.fr | 2025-03-09 06:56:07+00:00 | 2025-03-09 | DELIVERED | livrée
+commandes.json,hugo_da-silva_hugo.da-silva.zz188@outlook.fr_1741417816,client inconnu,hugo_da-silva_hugo.da-silva.zz188@outlook.fr_1741417816 | 3760772909105 | 1 | 1741417816 | hugo.da-silva.zz188@outlook.fr | 2025-03-08 07:10:16+00:00 | 2025-03-08 | PAID | payée
+commandes.json,samuel_dumont_samuel.dumont@free.fr_1741630253,quantité invalide,samuel_dumont_samuel.dumont@free.fr_1741630253 | 3760930204066 | -2 | 1741630253 | samuel.dumont@free.fr | 2025-03-10 18:10:53+00:00 | 2025-03-10 | SHIPPED | expédiée
+commandes.json,sarah_robin_sarah.robin@yahoo.fr_1741786095,date dans le futur,sarah_robin_sarah.robin@yahoo.fr_1741786095 | 3760611179928 | 1 | 1741786095 | sarah.robin@yahoo.fr | 2025-03-12 13:28:15+00:00 | 2025-03-12 | PLACED | commandée
+commandes.json,emma_lemaire_emma.lemaire@yahoo.fr_1741423785,doublon exact,emma_lemaire_emma.lemaire@yahoo.fr_1741423785 | 3760975389186 | 2 | 1741423785 | emma.lemaire@yahoo.fr | 2025-03-08 08:49:45+00:00 | 2025-03-08 | DELIVERED | livrée
+commandes.json,samuel_dumont_samuel.dumont@free.fr_1741630253,doublon exact,samuel_dumont_samuel.dumont@free.fr_1741630253 | 3760930204066 | -2 | 1741630253 | samuel.dumont@free.fr | 2025-03-10 18:10:53+00:00 | 2025-03-10 | SHIPPED | expédiée
+commandes.json,julie_dupont_julie.dupont@outlook.fr_1741485386,doublon exact,julie_dupont_julie.dupont@outlook.fr_1741485386 | 3760844736943 | 1 | 1741485386 | julie.dupont@outlook.fr | 2025-03-09 01:56:26+00:00 | 2025-03-09 | PAID | payée
+commandes.json,emma_gauthier_emma.gauthier.zz957@outlook.fr_1741636466,client inconnu,emma_gauthier_emma.gauthier.zz957@outlook.fr_1741636466 | 3760841431698 | 1 | 1741636466 | emma.gauthier.zz957@outlook.fr | 2025-03-10 19:54:26+00:00 | 2025-03-10 | PLACED | commandée
+commandes.json,karim_fournier_karim.fournier.zz823@gmail.com_1741414590,client inconnu,karim_fournier_karim.fournier.zz823@gmail.com_1741414590 | 3760721571513 | 1 | 1741414590 | karim.fournier.zz823@gmail.com | 2025-03-08 06:16:30+00:00 | 2025-03-08 | PLACED | commandée
+commandes.json,camille_guerin_camille.guerin@hotmail.com_1741590898,doublon exact,camille_guerin_camille.guerin@hotmail.com_1741590898 | 3760928125304 | 2 | 1741590898 | camille.guerin@hotmail.com | 2025-03-10 07:14:58+00:00 | 2025-03-10 | CANCELLED | annulée
+commandes.json,chloe_chloe.simon@hotmail.com_1741563114,numéro de commande mal formé,chloe_chloe.simon@hotmail.com_1741563114 | 3760644952932 | 1 | 1741563114 | 1741563114 | 2025-03-09 23:31:54+00:00 | 2025-03-10 | PAID | payée
+commandes.json,elodie_picard_elodie.picard.zz871@yahoo.fr_1741401418,client inconnu,elodie_picard_elodie.picard.zz871@yahoo.fr_1741401418 | 3760515528761 | 1 | 1741401418 | elodie.picard.zz871@yahoo.fr | 2025-03-08 02:36:58+00:00 | 2025-03-08 | SHIPPED | expédiée
+commandes.json,pierre_vidal_pierre.vidal.zz794@yahoo.fr_1741515937,client inconnu,pierre_vidal_pierre.vidal.zz794@yahoo.fr_1741515937 | 3760390391917 | 1 | 1741515937 | pierre.vidal.zz794@yahoo.fr | 2025-03-09 10:25:37+00:00 | 2025-03-09 | PLACED | commandée
+commandes.json,clara_fontaine_clara.fontaine@hotmail.com_1741437472,statut inconnu,clara_fontaine_clara.fontaine@hotmail.com_1741437472 | 3760337526556 | 2 | 1741437472 | clara.fontaine@hotmail.com | 2025-03-08 12:37:52+00:00 | 2025-03-08 | UNKNOWN | 
+commandes.json,sophie_henry_sophie.henry@hotmail.com_1741575950,produit inconnu,sophie_henry_sophie.henry@hotmail.com_1741575950 | 3760913303144 | 2 | 1741575950 | sophie.henry@hotmail.com | 2025-03-10 03:05:50+00:00 | 2025-03-10 | SHIPPED | expédiée
+commandes.json,mathieu_leroy_mathieu.leroy@hotmail.com_1741613289,produit inconnu,mathieu_leroy_mathieu.leroy@hotmail.com_1741613289 | 3760901637800 | 1 | 1741613289 | mathieu.leroy@hotmail.com | 2025-03-10 13:28:09+00:00 | 2025-03-10 | SHIPPED | expédiée
+commandes.json,florian_morel_florian.morel@free.fr_1741606063,doublon exact,florian_morel_florian.morel@free.fr_1741606063 | 3760743034249 | 3 | 1741606063 | florian.morel@free.fr | 2025-03-10 11:27:43+00:00 | 2025-03-10 | PAID | payée
+commandes.json,marie-claire_marie-claire.faure@free.fr_1741551377,numéro de commande mal formé,marie-claire_marie-claire.faure@free.fr_1741551377 | 3760864531351 | 2 | 1741551377 | 1741551377 | 2025-03-09 20:16:17+00:00 | 2025-03-09 | SHIPPED | expédiée
+commandes.json,oceane_francois_oceane.francois@free.fr_1741783872,date dans le futur,oceane_francois_oceane.francois@free.fr_1741783872 | 3760246826129 | 1 | 1741783872 | oceane.francois@free.fr | 2025-03-12 12:51:12+00:00 | 2025-03-12 | PLACED | commandée
+commandes.json,laura_leroy_laura.leroy@gmail.com_1741562894,produit inconnu,laura_leroy_laura.leroy@gmail.com_1741562894 | 3760058421802 | 2 | 1741562894 | laura.leroy@gmail.com | 2025-03-09 23:28:14+00:00 | 2025-03-10 | CANCELLED | annulée
+commandes.json,marie-claire_clement_marie-claire.clement@gmail.com_1741478684,doublon exact,marie-claire_clement_marie-claire.clement@gmail.com_1741478684 | 3760850017036 | 1 | 1741478684 | marie-claire.clement@gmail.com | 2025-03-09 00:04:44+00:00 | 2025-03-09 | CANCELLED | annulée
+commandes.json,elodie_masson_elodie.masson.zz194@orange.fr_1741459029,client inconnu,elodie_masson_elodie.masson.zz194@orange.fr_1741459029 | 3760286169132 | 1 | 1741459029 | elodie.masson.zz194@orange.fr | 2025-03-08 18:37:09+00:00 | 2025-03-08 | PAID | payée
+commandes.json,mathieu_bertrand_mathieu.bertrand@yahoo.fr_1741561972,statut inconnu,mathieu_bertrand_mathieu.bertrand@yahoo.fr_1741561972 | 3760787907646 | 2 | 1741561972 | mathieu.bertrand@yahoo.fr | 2025-03-09 23:12:52+00:00 | 2025-03-10 | PENDING_REVIEW | 
+commandes.json,nicolas_thomas_nicolas.thomas@hotmail.com_1741611282,produit inconnu,nicolas_thomas_nicolas.thomas@hotmail.com_1741611282 | 3760821904495 | 1 | 1741611282 | nicolas.thomas@hotmail.com | 2025-03-10 12:54:42+00:00 | 2025-03-10 | SHIPPED | expédiée
+commandes.json,romain_lopez_romain.lopez.zz662@hotmail.com_1741602120,client inconnu,romain_lopez_romain.lopez.zz662@hotmail.com_1741602120 | 3760870092877 | 1 | 1741602120 | romain.lopez.zz662@hotmail.com | 2025-03-10 10:22:00+00:00 | 2025-03-10 | PAID | payée
+commandes.json,maxime_garnier_maxime.garnier@outlook.fr_1741614678,doublon exact,maxime_garnier_maxime.garnier@outlook.fr_1741614678 | 3760447683156 | 2 | 1741614678 | maxime.garnier@outlook.fr | 2025-03-10 13:51:18+00:00 | 2025-03-10 | DELIVERED | livrée
+commandes.json,manon_martinez_manon.martinez.zz406@gmail.com_1741519921,client inconnu,manon_martinez_manon.martinez.zz406@gmail.com_1741519921 | 3760568073355 | 1 | 1741519921 | manon.martinez.zz406@gmail.com | 2025-03-09 11:32:01+00:00 | 2025-03-09 | PAID | payée
+commandes.json,hugo_clement_hugo.clement@hotmail.com_1741585267,doublon exact,hugo_clement_hugo.clement@hotmail.com_1741585267 | 3760184991019 | 1 | 1741585267 | hugo.clement@hotmail.com | 2025-03-10 05:41:07+00:00 | 2025-03-10 | CANCELLED | annulée
+commandes.json,claire_fournier_claire.fournier.zz157@gmail.com_1741478647,client inconnu,claire_fournier_claire.fournier.zz157@gmail.com_1741478647 | 3760787907646 | 1 | 1741478647 | claire.fournier.zz157@gmail.com | 2025-03-09 00:04:07+00:00 | 2025-03-09 | PLACED | commandée
+commandes.json,elodie_robert_elodie.robert@gmail.com_1741622010,quantité invalide,elodie_robert_elodie.robert@gmail.com_1741622010 | 3760560103036 | -1 | 1741622010 | elodie.robert@gmail.com | 2025-03-10 15:53:30+00:00 | 2025-03-10 | PAID | payée
+commandes.json,antoine_vidal_antoine.vidal@orange.fr_1741867703,date dans le futur,antoine_vidal_antoine.vidal@orange.fr_1741867703 | 3760400571056 | 1 | 1741867703 | antoine.vidal@orange.fr | 2025-03-13 12:08:23+00:00 | 2025-03-13 | PLACED | commandée
+commandes.json,paul_michel_paul.michel@gmail.com_1741567540,quantité invalide,paul_michel_paul.michel@gmail.com_1741567540 | 3760342028021 | -1 | 1741567540 | paul.michel@gmail.com | 2025-03-10 00:45:40+00:00 | 2025-03-10 | SHIPPED | expédiée
+commandes.json,claire_claire.perrin@laposte.net_1741591887,numéro de commande mal formé,claire_claire.perrin@laposte.net_1741591887 | 3760544247770 | 3 | 1741591887 | 1741591887 | 2025-03-10 07:31:27+00:00 | 2025-03-10 | SHIPPED | expédiée
+commandes.json,emma_lemaire_emma.lemaire@yahoo.fr_1741593916,doublon exact,emma_lemaire_emma.lemaire@yahoo.fr_1741593916 | 3760954312716 | 2 | 1741593916 | emma.lemaire@yahoo.fr | 2025-03-10 08:05:16+00:00 | 2025-03-10 | CANCELLED | annulée
+commandes.json,clara_lemaire_clara.lemaire.zz289@yahoo.fr_1741394211,client inconnu,clara_lemaire_clara.lemaire.zz289@yahoo.fr_1741394211 | 3760706914212 | 1 | 1741394211 | clara.lemaire.zz289@yahoo.fr | 2025-03-08 00:36:51+00:00 | 2025-03-08 | DELIVERED | livrée
+commandes.json,jean-pierre_vincent_jean-pierre.vincent@gmail.com_1741505285,produit inconnu,jean-pierre_vincent_jean-pierre.vincent@gmail.com_1741505285 | 3760279689708 | 2 | 1741505285 | jean-pierre.vincent@gmail.com | 2025-03-09 07:28:05+00:00 | 2025-03-09 | SHIPPED | expédiée
+commandes.json,pierre_fournier_pierre.fournier@yahoo.fr_1741565106,doublon exact,pierre_fournier_pierre.fournier@yahoo.fr_1741565106 | 3760834101089 | 2 | 1741565106 | pierre.fournier@yahoo.fr | 2025-03-10 00:05:06+00:00 | 2025-03-10 | PAID | payée
+commandes.json,oceane_roux_oceane.roux.zz949@yahoo.fr_1741552373,client inconnu,oceane_roux_oceane.roux.zz949@yahoo.fr_1741552373 | 3760761258757 | 1 | 1741552373 | oceane.roux.zz949@yahoo.fr | 2025-03-09 20:32:53+00:00 | 2025-03-09 | PAID | payée
+commandes.json,sophie_moreau_sophie.moreau@laposte.net_1741597011,produit inconnu,sophie_moreau_sophie.moreau@laposte.net_1741597011 | 3760191193321 | 2 | 1741597011 | sophie.moreau@laposte.net | 2025-03-10 08:56:51+00:00 | 2025-03-10 | SHIPPED | expédiée
+commandes.json,marie_roussel_marie.roussel.zz966@yahoo.fr_1741402074,client inconnu,marie_roussel_marie.roussel.zz966@yahoo.fr_1741402074 | 3760767721071 | 1 | 1741402074 | marie.roussel.zz966@yahoo.fr | 2025-03-08 02:47:54+00:00 | 2025-03-08 | CANCELLED | annulée
+commandes.json,thomas_mercier_thomas.mercier@orange.fr_1741613795,doublon exact,thomas_mercier_thomas.mercier@orange.fr_1741613795 | 3760169910981 | 1 | 1741613795 | thomas.mercier@orange.fr | 2025-03-10 13:36:35+00:00 | 2025-03-10 | PAID | payée
+commandes.json,maxime_clement_maxime.clement@free.fr_1741572024,produit inconnu,maxime_clement_maxime.clement@free.fr_1741572024 | 3760501560225 | 1 | 1741572024 | maxime.clement@free.fr | 2025-03-10 02:00:24+00:00 | 2025-03-10 | SHIPPED | expédiée
+commandes.json,david_petit_david.petit.zz862@yahoo.fr_1741540164,client inconnu,david_petit_david.petit.zz862@yahoo.fr_1741540164 | 3760239866644 | 1 | 1741540164 | david.petit.zz862@yahoo.fr | 2025-03-09 17:09:24+00:00 | 2025-03-09 | CANCELLED | annulée
+commandes.json,manon_nguyen_manon.nguyen@orange.fr_1741417895,produit inconnu,manon_nguyen_manon.nguyen@orange.fr_1741417895 | 3760170024554 | 2 | 1741417895 | manon.nguyen@orange.fr | 2025-03-08 07:11:35+00:00 | 2025-03-08 | SHIPPED | expédiée
+commandes.json,manon_rousseau_manon.rousseau@hotmail.com_1741562552,doublon exact,manon_rousseau_manon.rousseau@hotmail.com_1741562552 | 3760338276498 | 2 | 1741562552 | manon.rousseau@hotmail.com | 2025-03-09 23:22:32+00:00 | 2025-03-10 | DELIVERED | livrée
+commandes.json,camille_mathieu_camille.mathieu@gmail.com_1741542429,statut inconnu,camille_mathieu_camille.mathieu@gmail.com_1741542429 | 3760388848744 | 2 | 1741542429 | camille.mathieu@gmail.com | 2025-03-09 17:47:09+00:00 | 2025-03-09 | PENDING_REVIEW | 
+commandes.json,fatima_morel_fatima.morel@gmail.com_1741629286,produit inconnu,fatima_morel_fatima.morel@gmail.com_1741629286 | 3760513991383 | 1 | 1741629286 | fatima.morel@gmail.com | 2025-03-10 17:54:46+00:00 | 2025-03-10 | DELIVERED | livrée
+commandes.json,claire_girard_claire.girard.zz827@gmail.com_1741418870,client inconnu,claire_girard_claire.girard.zz827@gmail.com_1741418870 | 3760685688753 | 1 | 1741418870 | claire.girard.zz827@gmail.com | 2025-03-08 07:27:50+00:00 | 2025-03-08 | SHIPPED | expédiée
+commandes.json,florian_masson_florian.masson@yahoo.fr_1741559070,doublon exact,florian_masson_florian.masson@yahoo.fr_1741559070 | 3760487335336 | 2 | 1741559070 | florian.masson@yahoo.fr | 2025-03-09 22:24:30+00:00 | 2025-03-09 | PAID | payée
+commandes.json,lucas_roussel_lucas.roussel@free.fr_1741568410,produit inconnu,lucas_roussel_lucas.roussel@free.fr_1741568410 | 3760383839990 | 3 | 1741568410 | lucas.roussel@free.fr | 2025-03-10 01:00:10+00:00 | 2025-03-10 | PAID | payée
+commandes.json,romain_clement_romain.clement@laposte.net_1741610901,quantité invalide,romain_clement_romain.clement@laposte.net_1741610901 | 3760585391029 | 0 | 1741610901 | romain.clement@laposte.net | 2025-03-10 12:48:21+00:00 | 2025-03-10 | CANCELLED | annulée
+commandes.json,anais_nguyen_anais.nguyen@hotmail.com_1741395481,produit inconnu,anais_nguyen_anais.nguyen@hotmail.com_1741395481 | 3760961916266 | 3 | 1741395481 | anais.nguyen@hotmail.com | 2025-03-08 00:58:01+00:00 | 2025-03-08 | PAID | payée
+commandes.json,sarah_caron_sarah.caron@gmail.com_1741578085,statut inconnu,sarah_caron_sarah.caron@gmail.com_1741578085 | 3760558360885 | 2 | 1741578085 | sarah.caron@gmail.com | 2025-03-10 03:41:25+00:00 | 2025-03-10 | PENDING_REVIEW | 
+commandes.json,claire_david_claire.david.zz720@free.fr_1741622496,client inconnu,claire_david_claire.david.zz720@free.fr_1741622496 | 3760258005918 | 1 | 1741622496 | claire.david.zz720@free.fr | 2025-03-10 16:01:36+00:00 | 2025-03-10 | DELIVERED | livrée
+commandes.json,paul_le-gall_paul.le-gall.zz916@orange.fr_1741647462,client inconnu,paul_le-gall_paul.le-gall.zz916@orange.fr_1741647462 | 3760454255179 | 1 | 1741647462 | paul.le-gall.zz916@orange.fr | 2025-03-10 22:57:42+00:00 | 2025-03-10 | CANCELLED | annulée
+commandes.json,mathieu_roux_mathieu.roux.zz661@outlook.fr_1741601659,client inconnu,mathieu_roux_mathieu.roux.zz661@outlook.fr_1741601659 | 3760928125304 | 1 | 1741601659 | mathieu.roux.zz661@outlook.fr | 2025-03-10 10:14:19+00:00 | 2025-03-10 | CANCELLED | annulée
+commandes.json,amelie_thomas_amelie.thomas@laposte.net_1741570781,doublon exact,amelie_thomas_amelie.thomas@laposte.net_1741570781 | 3760924581661 | 1 | 1741570781 | amelie.thomas@laposte.net | 2025-03-10 01:39:41+00:00 | 2025-03-10 | PAID | payée
+commandes.json,claire_vidal_claire.vidal2@outlook.fr_1741443390,doublon exact,claire_vidal_claire.vidal2@outlook.fr_1741443390 | 3760403397387 | 3 | 1741443390 | claire.vidal2@outlook.fr | 2025-03-08 14:16:30+00:00 | 2025-03-08 | SHIPPED | expédiée
+commandes.json,florian_haddad_florian.haddad@hotmail.com_1741774952,date dans le futur,florian_haddad_florian.haddad@hotmail.com_1741774952 | 3760660312666 | 1 | 1741774952 | florian.haddad@hotmail.com | 2025-03-12 10:22:32+00:00 | 2025-03-12 | PLACED | commandée
+commandes.json,maxime_durand_maxime.durand@orange.fr_1741392559,doublon exact,maxime_durand_maxime.durand@orange.fr_1741392559 | 3760721571513 | 1 | 1741392559 | maxime.durand@orange.fr | 2025-03-08 00:09:19+00:00 | 2025-03-08 | DELIVERED | livrée
+commandes.json,nadia_guerin_nadia.guerin@orange.fr_1741520469,quantité invalide,nadia_guerin_nadia.guerin@orange.fr_1741520469 | 3760322255249 | 0 | 1741520469 | nadia.guerin@orange.fr | 2025-03-09 11:41:09+00:00 | 2025-03-09 | DELIVERED | livrée
+commandes.json,claire_girard_claire.girard.zz787@free.fr_1741606742,client inconnu,claire_girard_claire.girard.zz787@free.fr_1741606742 | 3760519473548 | 1 | 1741606742 | claire.girard.zz787@free.fr | 2025-03-10 11:39:02+00:00 | 2025-03-10 | PAID | payée
+commandes.json,elodie_lopez_elodie.lopez@free.fr_1741561637,quantité invalide,elodie_lopez_elodie.lopez@free.fr_1741561637 | 3760745595526 | -2 | 1741561637 | elodie.lopez@free.fr | 2025-03-09 23:07:17+00:00 | 2025-03-10 | DELIVERED | livrée
+commandes.json,oceane_andre_oceane.andre@outlook.fr_1741634442,doublon exact,oceane_andre_oceane.andre@outlook.fr_1741634442 | 3760872304282 | 3 | 1741634442 | oceane.andre@outlook.fr | 2025-03-10 19:20:42+00:00 | 2025-03-10 | SHIPPED | expédiée
+commandes.json,paul_michel_paul.michel@gmail.com_1741567540,doublon exact,paul_michel_paul.michel@gmail.com_1741567540 | 3760342028021 | -1 | 1741567540 | paul.michel@gmail.com | 2025-03-10 00:45:40+00:00 | 2025-03-10 | SHIPPED | expédiée
+commandes.json,samuel_fontaine_samuel.fontaine@gmail.com_1741565934,doublon exact,samuel_fontaine_samuel.fontaine@gmail.com_1741565934 | 3760404111210 | 1 | 1741565934 | samuel.fontaine@gmail.com | 2025-03-10 00:18:54+00:00 | 2025-03-10 | SHIPPED | expédiée
+commandes.json,maxime_petit_maxime.petit@orange.fr_1741391905,doublon exact,maxime_petit_maxime.petit@orange.fr_1741391905 | 3760067279708 | 2 | 1741391905 | maxime.petit@orange.fr | 2025-03-07 23:58:25+00:00 | 2025-03-08 | DELIVERED | livrée
+commandes.json,clara_vincent_clara.vincent@free.fr_1741562955,quantité invalide,clara_vincent_clara.vincent@free.fr_1741562955 | 3760210237029 | -2 | 1741562955 | clara.vincent@free.fr | 2025-03-09 23:29:15+00:00 | 2025-03-10 | DELIVERED | livrée
+commandes.json,karim_dupont_karim.dupont@yahoo.fr_1741622759,quantité invalide,karim_dupont_karim.dupont@yahoo.fr_1741622759 | 3760303859428 | -1 | 1741622759 | karim.dupont@yahoo.fr | 2025-03-10 16:05:59+00:00 | 2025-03-10 | DELIVERED | livrée
+commandes.json,mathieu_haddad_mathieu.haddad@orange.fr_1741645576,doublon exact,mathieu_haddad_mathieu.haddad@orange.fr_1741645576 | 3760529392365 | 1 | 1741645576 | mathieu.haddad@orange.fr | 2025-03-10 22:26:16+00:00 | 2025-03-10 | SHIPPED | expédiée
+commandes.json,claire_fournier_claire.fournier.zz157@gmail.com_1741478647,doublon exact,claire_fournier_claire.fournier.zz157@gmail.com_1741478647 | 3760787907646 | 1 | 1741478647 | claire.fournier.zz157@gmail.com | 2025-03-09 00:04:07+00:00 | 2025-03-09 | PLACED | commandée
+commandes.json,sophie_vidal_sophie.vidal@outlook.fr_1741459364,doublon exact,sophie_vidal_sophie.vidal@outlook.fr_1741459364 | 3760246804943 | 2 | 1741459364 | sophie.vidal@outlook.fr | 2025-03-08 18:42:44+00:00 | 2025-03-08 | DELIVERED | livrée
+commandes.json,samuel_fontaine_samuel.fontaine.zz531@gmail.com_1741575738,client inconnu,samuel_fontaine_samuel.fontaine.zz531@gmail.com_1741575738 | 3760465305504 | 1 | 1741575738 | samuel.fontaine.zz531@gmail.com | 2025-03-10 03:02:18+00:00 | 2025-03-10 | PAID | payée
+commandes.json,alexandre_mercier_alexandre.mercier.zz195@gmail.com_1741592731,client inconnu,alexandre_mercier_alexandre.mercier.zz195@gmail.com_1741592731 | 3760414008227 | 1 | 1741592731 | alexandre.mercier.zz195@gmail.com | 2025-03-10 07:45:31+00:00 | 2025-03-10 | PLACED | commandée
+commandes.json,karim_fournier_karim.fournier.zz823@gmail.com_1741414590,doublon exact,karim_fournier_karim.fournier.zz823@gmail.com_1741414590 | 3760721571513 | 1 | 1741414590 | karim.fournier.zz823@gmail.com | 2025-03-08 06:16:30+00:00 | 2025-03-08 | PLACED | commandée
+commandes.json,sophie_girard_sophie.girard@laposte.net_1741569165,doublon exact,sophie_girard_sophie.girard@laposte.net_1741569165 | 3760727858328 | 2 | 1741569165 | sophie.girard@laposte.net | 2025-03-10 01:12:45+00:00 | 2025-03-10 | SHIPPED | expédiée
+commandes.json,david_robin_david.robin.zz578@yahoo.fr_1741551884,client inconnu,david_robin_david.robin.zz578@yahoo.fr_1741551884 | 3760930716231 | 1 | 1741551884 | david.robin.zz578@yahoo.fr | 2025-03-09 20:24:44+00:00 | 2025-03-09 | DELIVERED | livrée
+commandes.json,nadia_girard_nadia.girard@free.fr_1741513494,statut inconnu,nadia_girard_nadia.girard@free.fr_1741513494 | 3760661555741 | 1 | 1741513494 | nadia.girard@free.fr | 2025-03-09 09:44:54+00:00 | 2025-03-09 |  | 
+commandes.json,david_guerin_david.guerin.zz553@free.fr_1741456464,client inconnu,david_guerin_david.guerin.zz553@free.fr_1741456464 | 3760864531351 | 1 | 1741456464 | david.guerin.zz553@free.fr | 2025-03-08 17:54:24+00:00 | 2025-03-08 | CANCELLED | annulée
+commandes.json,lea_leroy_lea.leroy.zz798@free.fr_1741484543,client inconnu,lea_leroy_lea.leroy.zz798@free.fr_1741484543 | 3760463926008 | 1 | 1741484543 | lea.leroy.zz798@free.fr | 2025-03-09 01:42:23+00:00 | 2025-03-09 | CANCELLED | annulée
+commandes.json,oceane_morel_oceane.morel@orange.fr_1741634331,doublon exact,oceane_morel_oceane.morel@orange.fr_1741634331 | 3760879766144 | 2 | 1741634331 | oceane.morel@orange.fr | 2025-03-10 19:18:51+00:00 | 2025-03-10 | DELIVERED | livrée
+commandes.json,lucas_moreau_lucas.moreau.zz578@laposte.net_1741583798,client inconnu,lucas_moreau_lucas.moreau.zz578@laposte.net_1741583798 | 3760950092568 | 1 | 1741583798 | lucas.moreau.zz578@laposte.net | 2025-03-10 05:16:38+00:00 | 2025-03-10 | SHIPPED | expédiée
+commandes.json,lea_blanc_lea.blanc@yahoo.fr_1741473733,quantité invalide,lea_blanc_lea.blanc@yahoo.fr_1741473733 | 3760638109861 | 0 | 1741473733 | lea.blanc@yahoo.fr | 2025-03-08 22:42:13+00:00 | 2025-03-08 | DELIVERED | livrée
+commandes.json,elodie_roux_elodie.roux.zz957@laposte.net_1741458732,client inconnu,elodie_roux_elodie.roux.zz957@laposte.net_1741458732 | 3760694154775 | 1 | 1741458732 | elodie.roux.zz957@laposte.net | 2025-03-08 18:32:12+00:00 | 2025-03-08 | SHIPPED | expédiée
+commandes.json,jean-pierre_petit_jean-pierre.petit@yahoo.fr_1741574346,doublon exact,jean-pierre_petit_jean-pierre.petit@yahoo.fr_1741574346 | 3760629368291 | 1 | 1741574346 | jean-pierre.petit@yahoo.fr | 2025-03-10 02:39:06+00:00 | 2025-03-10 | PLACED | commandée
+commandes.json,oceane_nicolas_oceane.nicolas@laposte.net_1741641349,statut inconnu,oceane_nicolas_oceane.nicolas@laposte.net_1741641349 | 3760114520173 | 2 | 1741641349 | oceane.nicolas@laposte.net | 2025-03-10 21:15:49+00:00 | 2025-03-10 | UNKNOWN | 
+commandes.json,julien_muller_julien.muller@hotmail.com_1741641277,doublon exact,julien_muller_julien.muller@hotmail.com_1741641277 | 3760465305504 | 1 | 1741641277 | julien.muller@hotmail.com | 2025-03-10 21:14:37+00:00 | 2025-03-10 | PLACED | commandée
+commandes.json,camille_camille.durand@free.fr_1741500508,numéro de commande mal formé,camille_camille.durand@free.fr_1741500508 | 3760433456856 | 3 | 1741500508 | 1741500508 | 2025-03-09 06:08:28+00:00 | 2025-03-09 | PAID | payée
+retours.csv,RET000255,commande inconnue,RET000255 | julie_roux_julie.roux@hotmail.com_1741448433 | wrong_size | 1741538433 | 2025-03-09 16:40:33+00:00 |  | 
+retours.csv,RET000254,commande inconnue,RET000254 | oceane_caron_oceane.caron@yahoo.fr_1741450352 | changed_mind | 1741540352 | 2025-03-09 17:12:32+00:00 |  | 
+retours.csv,RET000261,date dans le futur,RET000261 | thomas_mercier_thomas.mercier@orange.fr_1741613795 | wrong_size | 1741648638 | 2025-03-10 23:17:18+00:00 | payée | 2025-03-10 13:36:35+00:00
+retours.csv,RET000246,commande inconnue,RET000246 | julie_mathieu_julie.mathieu@yahoo.fr_1741429268 | defective | 1741519268 | 2025-03-09 11:21:08+00:00 |  | 
+retours.csv,RET000269,date dans le futur,RET000269 | samuel_girard_samuel.girard@gmail.com_1741635929 | defective | 1741650162 | 2025-03-10 23:42:42+00:00 | payée | 2025-03-10 19:45:29+00:00
+retours.csv,RET000124,commande inconnue,RET000124 | chloe_chloe.dubois@hotmail.com_1741594566 | wrong_size | 1741624050 | 2025-03-10 16:27:30+00:00 |  | 
+retours.csv,RET000299,commande annulée,RET000299 | nicolas_haddad_nicolas.haddad@hotmail.com_1741564365 | defective | 1741588296 | 2025-03-10 06:31:36+00:00 | annulée | 2025-03-09 23:52:45+00:00
+retours.csv,RET000247,commande inconnue,RET000247 | clara_morel_clara.morel@yahoo.fr_1741431667 | defective | 1741521667 | 2025-03-09 12:01:07+00:00 |  | 
+retours.csv,RET000258,commande inconnue,RET000258 | lucas_faure_lucas.faure@laposte.net_1741445907 | defective | 1741535907 | 2025-03-09 15:58:27+00:00 |  | 
+retours.csv,RET000248,commande inconnue,RET000248 | oceane_benali_oceane.benali@outlook.fr_1741468809 | defective | 1741558809 | 2025-03-09 22:20:09+00:00 |  | 
+retours.csv,RET000236,commande inconnue,RET000236 | marie-claire_roussel_marie-claire.roussel@gmail.com_1741467043 | wrong_size | 1741557043 | 2025-03-09 21:50:43+00:00 |  | 
+retours.csv,RET000045,commande inconnue,RET000045 | ines_ines.blanc@hotmail.com_1741473427 | wrong_size | 1741501775 | 2025-03-09 06:29:35+00:00 |  | 
+retours.csv,RET000276,retour en double,RET000276 | elodie_bertrand_elodie.bertrand@yahoo.fr_1741556500 | not_as_described | 1741616630 | 2025-03-10 14:23:50+00:00 | livrée | 2025-03-09 21:41:40+00:00
+retours.csv,RET000270,retour en double,RET000270 | sophie_vidal_sophie.vidal@outlook.fr_1741459364 | changed_mind | 1741507352 | 2025-03-09 08:02:32+00:00 | livrée | 2025-03-08 18:42:44+00:00
+retours.csv,RET000279,retour en double,RET000279 | nicolas_martin_nicolas.martin@gmail.com_1741435469 | defective | 1741517876 | 2025-03-09 10:57:56+00:00 | payée | 2025-03-08 12:04:29+00:00
+retours.csv,RET000239,commande inconnue,RET000239 | laura_richard_laura.richard@hotmail.com_1741501207 | changed_mind | 1741591207 | 2025-03-10 07:20:07+00:00 |  | 
+retours.csv,RET000298,commande annulée,RET000298 | jean-pierre_petit_jean-pierre.petit@yahoo.fr_1741640680 | defective | 1741647540 | 2025-03-10 22:59:00+00:00 | annulée | 2025-03-10 21:04:40+00:00
+retours.csv,RET000252,commande inconnue,RET000252 | antoine_durand_antoine.durand@laposte.net_1741458057 | wrong_size | 1741548057 | 2025-03-09 19:20:57+00:00 |  | 
+retours.csv,RET000281,retour avant la commande,RET000281 | samuel_masson_samuel.masson@gmail.com_1741559122 | changed_mind | 1741554581 | 2025-03-09 21:09:41+00:00 | expédiée | 2025-03-09 22:25:22+00:00
+retours.csv,RET000293,commande annulée,RET000293 | karim_robin_karim.robin@hotmail.com_1741543742 | defective | 1741568495 | 2025-03-10 01:01:35+00:00 | annulée | 2025-03-09 18:09:02+00:00
+retours.csv,RET000242,commande inconnue,RET000242 | marie-claire_henry_marie-claire.henry@yahoo.fr_1741494964 | changed_mind | 1741584964 | 2025-03-10 05:36:04+00:00 |  | 
+retours.csv,RET000240,commande inconnue,RET000240 | antoine_fontaine_antoine.fontaine@yahoo.fr_1741456957 | wrong_size | 1741546957 | 2025-03-09 19:02:37+00:00 |  | 
+retours.csv,RET000283,retour avant la commande,RET000283 | marie-claire_robin_marie-claire.robin@free.fr_1741562291 | changed_mind | 1741560577 | 2025-03-09 22:49:37+00:00 | expédiée | 2025-03-09 23:18:11+00:00
+retours.csv,RET000290,retour avant la commande,RET000290 | antoine_simon_antoine.simon@gmail.com_1741402853 | changed_mind | 1741399019 | 2025-03-08 01:56:59+00:00 | expédiée | 2025-03-08 03:00:53+00:00
+retours.csv,RET000244,commande inconnue,RET000244 | amelie_gauthier_amelie.gauthier@free.fr_1741502816 | wrong_size | 1741592816 | 2025-03-10 07:46:56+00:00 |  | 
+retours.csv,RET000267,retour en double,RET000267 | jean-pierre_thomas_jean-pierre.thomas@hotmail.com_1741547056 | defective | 1741647175 | 2025-03-10 22:52:55+00:00 | expédiée | 2025-03-09 19:04:16+00:00
+retours.csv,RET000263,retour en double,RET000263 | manon_garnier_manon.garnier@laposte.net_1741408502 | not_as_described | 1741454323 | 2025-03-08 17:18:43+00:00 | payée | 2025-03-08 04:35:02+00:00
+retours.csv,RET000297,commande annulée,RET000297 | amelie_mathieu_amelie.mathieu@gmail.com_1741484357 | defective | 1741531310 | 2025-03-09 14:41:50+00:00 | annulée | 2025-03-09 01:39:17+00:00
+retours.csv,RET000273,retour en double,RET000273 | lucas_muller_lucas.muller@yahoo.fr_1741576715 | wrong_size | 1741617759 | 2025-03-10 14:42:39+00:00 | payée | 2025-03-10 03:18:35+00:00
+retours.csv,RET000271,retour en double,RET000271 | alexandre_fournier_alexandre.fournier@hotmail.com_1741591609 | defective | 1741644481 | 2025-03-10 22:08:01+00:00 | payée | 2025-03-10 07:26:49+00:00
+retours.csv,RET000257,commande inconnue,RET000257 | mathieu_thomas_mathieu.thomas@yahoo.fr_1741430499 | not_as_described | 1741520499 | 2025-03-09 11:41:39+00:00 |  | 
+retours.csv,RET000295,commande annulée,RET000295 | florian_thomas_florian.thomas@laposte.net_1741583252 | defective | 1741612627 | 2025-03-10 13:17:07+00:00 | annulée | 2025-03-10 05:07:32+00:00
+retours.csv,RET000285,retour avant la commande,RET000285 | nadia_roux_nadia.roux@gmail.com_1741550582 | changed_mind | 1741548383 | 2025-03-09 19:26:23+00:00 | livrée | 2025-03-09 20:03:02+00:00
+retours.csv,RET000237,commande inconnue,RET000237 | chloe_benali_chloe.benali@hotmail.com_1741483669 | defective | 1741573669 | 2025-03-10 02:27:49+00:00 |  | 
+retours.csv,RET000266,retour en double,RET000266 | fatima_andre_fatima.andre@yahoo.fr_1741562302 | defective | 1741622190 | 2025-03-10 15:56:30+00:00 | payée | 2025-03-09 23:18:22+00:00
+retours.csv,RET000256,commande inconnue,RET000256 | fatima_robert_fatima.robert@gmail.com_1741441931 | changed_mind | 1741531931 | 2025-03-09 14:52:11+00:00 |  | 
+retours.csv,RET000284,retour avant la commande,RET000284 | nadia_girard_nadia.girard@free.fr_1741630158 | changed_mind | 1741625162 | 2025-03-10 16:46:02+00:00 | expédiée | 2025-03-10 18:09:18+00:00
+retours.csv,RET000034,commande inconnue,RET000034 | samuel_samuel.masson@gmail.com_1741559122 | wrong_size | 1741629627 | 2025-03-10 18:00:27+00:00 |  | 
+retours.csv,RET000245,commande inconnue,RET000245 | maxime_vidal_maxime.vidal@gmail.com_1741478196 | defective | 1741568196 | 2025-03-10 00:56:36+00:00 |  | 
+retours.csv,RET000280,date dans le futur,RET000280 | karim_chevalier_karim.chevalier@hotmail.com_1741640519 | not_as_described | 1741652065 | 2025-03-11 00:14:25+00:00 | payée | 2025-03-10 21:01:59+00:00
+retours.csv,RET000259,commande inconnue,RET000259 | manon_legrand_manon.legrand@laposte.net_1741478178 | defective | 1741568178 | 2025-03-10 00:56:18+00:00 |  | 
+retours.csv,RET000243,commande inconnue,RET000243 | karim_dumont_karim.dumont@laposte.net_1741496505 | wrong_size | 1741586505 | 2025-03-10 06:01:45+00:00 |  | 
+retours.csv,RET000282,retour avant la commande,RET000282 | claire_vidal_claire.vidal@free.fr_1741606667 | changed_mind | 1741604048 | 2025-03-10 10:54:08+00:00 | livrée | 2025-03-10 11:37:47+00:00
+retours.csv,RET000264,date dans le futur,RET000264 | romain_petit_romain.petit@yahoo.fr_1741602162 | defective | 1741650507 | 2025-03-10 23:48:27+00:00 | livrée | 2025-03-10 10:22:42+00:00
+retours.csv,RET000238,commande inconnue,RET000238 | pierre_guerin_pierre.guerin@free.fr_1741454122 | wrong_size | 1741544122 | 2025-03-09 18:15:22+00:00 |  | 
+retours.csv,RET000251,commande inconnue,RET000251 | nadia_girard_nadia.girard@hotmail.com_1741474142 | not_as_described | 1741564142 | 2025-03-09 23:49:02+00:00 |  | 
+retours.csv,RET000291,commande annulée,RET000291 | alexandre_garcia_alexandre.garcia@orange.fr_1741556982 | defective | 1741601910 | 2025-03-10 10:18:30+00:00 | annulée | 2025-03-09 21:49:42+00:00
+retours.csv,RET000286,retour avant la commande,RET000286 | ines_petit_ines.petit@laposte.net_1741553145 | changed_mind | 1741552913 | 2025-03-09 20:41:53+00:00 | expédiée | 2025-03-09 20:45:45+00:00
+retours.csv,RET000288,retour avant la commande,RET000288 | benoit_martinez_benoit.martinez@yahoo.fr_1741502102 | changed_mind | 1741498202 | 2025-03-09 05:30:02+00:00 | payée | 2025-03-09 06:35:02+00:00
+retours.csv,RET000241,commande inconnue,RET000241 | kevin_bonnet_kevin.bonnet@hotmail.com_1741450744 | changed_mind | 1741540744 | 2025-03-09 17:19:04+00:00 |  | 
+retours.csv,RET000296,commande annulée,RET000296 | hugo_clement_hugo.clement@hotmail.com_1741585267 | defective | 1741622814 | 2025-03-10 16:06:54+00:00 | annulée | 2025-03-10 05:41:07+00:00
+retours.csv,RET000187,commande inconnue,RET000187 | fatima_fatima.chevalier@orange.fr_1741467445 | changed_mind | 1741491230 | 2025-03-09 03:33:50+00:00 |  | 
+retours.csv,RET000260,commande inconnue,RET000260 | yanis_clement_yanis.clement@free.fr_1741441812 | changed_mind | 1741531812 | 2025-03-09 14:50:12+00:00 |  | 
+retours.csv,RET000274,retour en double,RET000274 | thomas_bernard_thomas.bernard@hotmail.com_1741563160 | wrong_size | 1741621201 | 2025-03-10 15:40:01+00:00 | payée | 2025-03-09 23:32:40+00:00
+retours.csv,RET000253,commande inconnue,RET000253 | thomas_simon_thomas.simon@gmail.com_1741461107 | wrong_size | 1741551107 | 2025-03-09 20:11:47+00:00 |  | 
+retours.csv,RET000188,commande inconnue,RET000188 | lucas_lucas.petit@free.fr_1741645488 | defective | 1741647540 | 2025-03-10 22:59:00+00:00 |  | 
+retours.csv,RET000278,date dans le futur,RET000278 | lea_bernard_lea.bernard@gmail.com_1741635150 | changed_mind | 1741649138 | 2025-03-10 23:25:38+00:00 | payée | 2025-03-10 19:32:30+00:00
+retours.csv,RET000262,retour en double,RET000262 | romain_bertrand_romain.bertrand@laposte.net_1741563460 | changed_mind | 1741600838 | 2025-03-10 10:00:38+00:00 | livrée | 2025-03-09 23:37:40+00:00
+retours.csv,RET000268,retour en double,RET000268 | maxime_legrand_maxime.legrand@outlook.fr_1741519786 | defective | 1741594442 | 2025-03-10 08:14:02+00:00 | livrée | 2025-03-09 11:29:46+00:00
+retours.csv,RET000294,commande annulée,RET000294 | marie-claire_andre_marie-claire.andre@laposte.net_1741589123 | defective | 1741634896 | 2025-03-10 19:28:16+00:00 | annulée | 2025-03-10 06:45:23+00:00
+retours.csv,RET000275,retour en double,RET000275 | ines_nguyen_ines.nguyen@gmail.com_1741540322 | defective | 1741550182 | 2025-03-09 19:56:22+00:00 | expédiée | 2025-03-09 17:12:02+00:00
+retours.csv,RET000289,retour avant la commande,RET000289 | manon_nguyen_manon.nguyen@orange.fr_1741632531 | changed_mind | 1741632344 | 2025-03-10 18:45:44+00:00 | expédiée | 2025-03-10 18:48:51+00:00
+retours.csv,RET000250,commande inconnue,RET000250 | clara_bernard_clara.bernard@outlook.fr_1741431009 | defective | 1741521009 | 2025-03-09 11:50:09+00:00 |  | 
+retours.csv,RET000265,retour en double,RET000265 | clara_roux_clara.roux@yahoo.fr_1741426158 | wrong_size | 1741453278 | 2025-03-08 17:01:18+00:00 | livrée | 2025-03-08 09:29:18+00:00
+retours.csv,RET000249,commande inconnue,RET000249 | maxime_le-gall_maxime.le-gall@hotmail.com_1741463287 | defective | 1741553287 | 2025-03-09 20:48:07+00:00 |  | 
+retours.csv,RET000292,commande annulée,RET000292 | karim_blanc_karim.blanc@hotmail.com_1741518474 | defective | 1741523285 | 2025-03-09 12:28:05+00:00 | annulée | 2025-03-09 11:07:54+00:00
+retours.csv,RET000300,commande annulée,RET000300 | anais_chevalier_anais.chevalier@outlook.fr_1741575503 | defective | 1741600173 | 2025-03-10 09:49:33+00:00 | annulée | 2025-03-10 02:58:23+00:00
+retours.csv,RET000277,retour en double,RET000277 | lea_lambert_lea.lambert@gmail.com_1741570616 | not_as_described | 1741582837 | 2025-03-10 05:00:37+00:00 | payée | 2025-03-10 01:36:56+00:00
+retours.csv,RET000287,retour avant la commande,RET000287 | alexandre_robert_alexandre.robert@orange.fr_1741594005 | changed_mind | 1741589292 | 2025-03-10 06:48:12+00:00 | payée | 2025-03-10 08:06:45+00:00
+retours.csv,RET000272,retour en double,RET000272 | amelie_lambert_amelie.lambert@laposte.net_1741486893 | defective | 1741532305 | 2025-03-09 14:58:25+00:00 | payée | 2025-03-09 02:21:33+00:00
