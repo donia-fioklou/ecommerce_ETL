@@ -1,7 +1,7 @@
 # Pipeline ETL e-commerce
 
 ## Objectif
-
+Ce projet a pour objet la création d’un référentiel unique pour centraliser les données e-commerce et produire des indicateurs fiables sur les ventes, les retours, les stocks, les produits et les clients afin d’aider à la prise de décision.
 Ce projet charge des données e-commerce fournies en CSV, JSON et Excel dans
 PostgreSQL, puis les transforme avec dbt. Airflow orchestre les étapes du
 pipeline.
