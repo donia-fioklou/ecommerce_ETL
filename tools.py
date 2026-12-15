@@ -1,16 +1,24 @@
 """Fonctions fournies : connexion, marquage des rejets, chargement delta, alerte simulée."""
 import pandas as pd
-from sqlalchemy import create_engine, text
-
+from sqlalchemy import URL, create_engine, text
+import os
 # Adaptez le mot de passe à celui choisi lors de l'installation
-DB_URL = "postgresql+psycopg2://postgres:12345678@localhost:5433/ecommerce_etl"
+DB_URL = "postgresql+psycopg2://postgres:12345678@ecommerce_etl:5432/ecommerce_etl"
 
 # Jour traité : fixe, pour que toute la classe obtienne les mêmes chiffres
 DATE_REFERENCE = "2025-03-10"
 
 
 def get_engine():
-    return create_engine(DB_URL)
+    url = URL.create(
+        "postgresql+psycopg2",
+        username=os.environ["DB_USER"],
+        password=os.environ["DB_PASSWORD"],
+        host=os.environ["DB_HOST"],
+        port=int(os.environ.get("DB_PORT", "5432")),
+        database=os.environ["DB_NAME"],
+    )
+    return create_engine(url)
 
 
 def marquer(df, masque, raison):
